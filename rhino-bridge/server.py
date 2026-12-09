@@ -16,7 +16,7 @@ def read_json(path):
 clock=getattr(time,"monotonic",time.time)
 LOCK = threading.Lock()
 ORIGINS = {"https://privacy-without-isolation-study.vercel.app", "https://privacy-without-isolation-study-callista-fritzie.vercel.app", "http://localhost:5173", "http://127.0.0.1:5173"}
-RANGES = {"samplePosition":(0,50,1), "platformHeight":(1,3,.2), "platformRadius":(1,3,.2), "wallHeight":(.6,1.6,.1)}
+RANGES = {"samplePosition":(0,50,1), "platformHeight":(1,3,.2), "platformRadius":(1,3,.2), "wallHeight":(.6,1.2,.1)}
 class Handler(BaseHTTPRequestHandler):
  def allowed(self):
   origin=self.headers.get("Origin")
@@ -82,3 +82,4 @@ def create_server():
 if __name__=="__main__":
  print("Rhino bridge listening on http://127.0.0.1:8765")
  ThreadingHTTPServer(("127.0.0.1",8765),Handler).serve_forever()
+

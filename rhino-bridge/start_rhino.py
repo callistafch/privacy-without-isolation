@@ -75,6 +75,12 @@ def solve(job):
  points=list(item.Params.Output[0].VolatileData.AllData(True))
  if not points or not hasattr(points[0].Value,"X"):raise Exception("No pavilion location was calculated")
  point=points[0].Value
+ model=None
+ if os.path.exists(os.path.join(BASE,"runtime","export-models.flag")):
+  import sys
+  if BASE not in sys.path:sys.path.insert(0,BASE)
+  from export_glb import export_pavilion
+  model=export_pavilion(ghdoc,point,p,os.path.join(BASE,"..","public","datasets","approach1","models"))
  radius=p["platformRadius"]
  target=Rhino.Geometry.Point3d(point.X,point.Y,point.Z+p["platformHeight"]+1.8)
  inward=top.ActiveViewport.CameraTarget-target
@@ -88,7 +94,7 @@ def solve(job):
  # Site framing comes from the model's Top view, preserving its authored orientation.
  rhdoc.Views.Redraw()
  site=capture(top,1280,400)
- return {"id":job["id"],"parameters":p,"areas":areas,"images":{"pavilion":pavilion,"site":site},"calculatedAt":time.time(),"source":"APPROACH 1.gh"}
+ return {"id":job["id"],"parameters":p,"areas":areas,"images":{"pavilion":pavilion,"site":site},"calculatedAt":time.time(),"source":"APPROACH 1.gh","model":model}
 busy=False
 def tick(sender,args):
  global busy
@@ -124,3 +130,4 @@ if not sc.sticky.get("privacy_website_http"):
  worker.start()
  sc.sticky["privacy_website_http"]=http
 print("Website Rhino bridge started. Keep Rhino and Grasshopper open. Stop with scriptcontext.sticky['privacy_website_bridge'].Stop().")
+

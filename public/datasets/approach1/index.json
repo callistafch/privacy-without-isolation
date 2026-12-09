@@ -6,25 +6,94 @@
   "axes": {
     "samplePosition": [
       0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
       50
     ],
     "platformHeight": [
-      1,
-      2,
-      3
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.4,
+      2.6,
+      2.8,
+      3.0
     ],
     "platformRadius": [
-      1,
-      2,
-      3
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.4,
+      2.6,
+      2.8,
+      3.0
     ],
     "wallHeight": [
       0.6,
+      0.7,
       0.8,
-      1.6
+      0.9,
+      1.0,
+      1.1,
+      1.2
     ]
   },
+  "repositoryUrl": "https://github.com/callistafch/privacy-without-isolation/tree/main/public/datasets/approach1",
   "iterations": [
     {
       "id": "9-2-2-0_8",
@@ -43,207 +112,8 @@
         "pavilion": "/datasets/approach1/9-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843522.9276657,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-2-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 2,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1818.9997117378562,
-        "safe": 17.2858651084667
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-2-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843733.230606,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-2-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 2,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1890.0664190984155,
-        "safe": 17.2858651084667
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-2-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-2-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843743.909874,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-2-1_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 7.0685834705770345,
-        "playground": 20.618440163487854,
-        "safe": 17.2858651084667
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843747.4073563,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-3-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1937.7458931969402,
-        "safe": 43.70235762572328
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843757.2242432,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-3-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1698.9928442589567,
-        "safe": 43.70235762572328
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-3-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843766.7302399,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-1-3-1_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 11.75433111907112,
-        "playground": 45.66192230486969,
-        "safe": 43.70235762572328
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-1-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-1-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843769.1955566,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-1-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 758.4035432037108,
-        "playground": 1577.5794987096795,
-        "safe": 17.807194149058212
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-1-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843778.3832092,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-1-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 758.4035432037108,
-        "playground": 1613.3789481794274,
-        "safe": 81.24445846545092
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-1-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-1-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843787.1559677,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-1-1_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 7.0685834705770345,
-        "playground": 11.75433111907112,
-        "safe": 7.0685834705770345
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-1-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-1-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843790.2736282,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-2-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 2,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 679.933424602284,
-        "playground": 1704.506868008816,
-        "safe": 55.68042272983479
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-2-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843798.979805,
+      "model": "/datasets/approach1/models/9-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852947.1359634,
       "source": "APPROACH 1.gh"
     },
     {
@@ -263,447 +133,806 @@
         "pavilion": "/datasets/approach1/0-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843806.4949875,
+      "model": "/datasets/approach1/models/0-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852956.6095352,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "0-2-2-1_6",
+      "id": "1-2-2-0_8",
       "parameters": {
-        "samplePosition": 0,
+        "samplePosition": 1,
         "platformHeight": 2,
-        "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 29.907726796872936,
-        "playground": 45.66192230486969,
-        "safe": 27.40608849860567
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843809.3706207,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-3-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 562.6292764507309,
-        "playground": 1431.1530265934246,
-        "safe": 96.5273136712818
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843817.6217957,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-3-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 226.3011799383263,
-        "playground": 1290.6075038556341,
-        "safe": 345.5650244339786
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-3-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843825.088501,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-2-3-1_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 54.71617880925719,
-        "playground": 103.5074337177894,
-        "safe": 69.83407836075322
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-2-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-2-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843828.4034195,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-1-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 697.8781728403774,
-        "playground": 1441.2978347140768,
-        "safe": 69.83407836075322
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-1-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843836.51799,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-1-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 503.2285037497295,
-        "playground": 1521.9571073048385,
-        "safe": 324.52009452327655
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-1-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-1-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843844.3969269,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-2-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 2,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 463.4051161959739,
-        "playground": 1325.9945978151484,
-        "safe": 202.8394637196031
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-2-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843853.9246826,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-2-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
         "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 175.75668858366458,
-        "playground": 1200.4690209651228,
-        "safe": 411.08899157131737
+        "restricted": 278.83128238577484,
+        "playground": 832.5828543696657,
+        "safe": 148.47179685941236
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-2-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/1-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/1-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843860.6102295,
+      "model": "/datasets/approach1/models/1-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852962.9154968,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "0-3-2-1_6",
+      "id": "10-2-2-0_8",
       "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 65.49749813164365,
-        "playground": 88.06082336407995,
-        "safe": 40.07476079575131
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843863.2806015,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-3-0_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 333.52907810673696,
-        "playground": 1178.921883652194,
-        "safe": 203.83078973626604
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843870.5226364,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-3-0_8",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 159.2793062211291,
-        "playground": 1017.6395436990002,
-        "safe": 373.36794920969305
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-3-0_8-site.jpg"
-      },
-      "calculatedAt": 1796843877.1634827,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "0-3-3-1_6",
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 159.2793062211291,
-        "playground": 172.79123012614153,
-        "safe": 21.205750673421846
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/0-3-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/0-3-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843880.5694733,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-1-2-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 2,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1818.9997117378562,
-        "safe": 17.2858651084667
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-1-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-2-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843930.378357,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-1-2-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
+        "samplePosition": 10,
+        "platformHeight": 2,
         "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1890.0664190984155,
-        "safe": 17.2858651084667
+        "restricted": 456.5476671731675,
+        "playground": 1107.7038017579741,
+        "safe": 164.76945161604073
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-1-2-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-2-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/10-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/10-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843940.6871414,
+      "model": "/datasets/approach1/models/10-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852971.0360184,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-1-2-1_6",
+      "id": "11-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
+        "samplePosition": 11,
+        "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 7.0685834705770345,
-        "playground": 20.618440163487854,
-        "safe": 17.2858651084667
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-1-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843943.3324509,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-1-3-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1937.7458931969402,
-        "safe": 43.70235762572328
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-1-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843953.4021988,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-1-3-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 3,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 883.002038847004,
-        "playground": 1698.9928442589567,
-        "safe": 43.70235762572328
+        "restricted": 406.49679806667314,
+        "playground": 1302.5856205491648,
+        "safe": 132.0265806270319
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-1-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-3-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/11-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/11-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843962.8317719,
+      "model": "/datasets/approach1/models/11-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852979.803215,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-1-3-1_6",
+      "id": "12-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 11.75433111907112,
-        "playground": 45.66192230486969,
-        "safe": 43.70235762572328
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-1-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-1-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843965.4207764,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-1-0_6",
-      "parameters": {
-        "samplePosition": 50,
+        "samplePosition": 12,
         "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 758.4035432037108,
-        "playground": 1577.5794987096795,
-        "safe": 17.807194149058212
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-1-0_6-site.jpg"
-      },
-      "calculatedAt": 1796843974.3359756,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-1-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 2,
-        "platformRadius": 1,
+        "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 758.4035432037108,
-        "playground": 1613.3789481794274,
-        "safe": 81.24445846545092
+        "restricted": 497.1185203299857,
+        "playground": 1421.9989983171545,
+        "safe": 181.54437781846755
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-2-1-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-1-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/12-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/12-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843983.3799438,
+      "model": "/datasets/approach1/models/12-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852989.5075073,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-2-1-1_6",
+      "id": "13-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 7.0685834705770345,
-        "playground": 11.75433111907112,
-        "safe": 7.0685834705770345
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-1-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-1-1_6-site.jpg"
-      },
-      "calculatedAt": 1796843986.2264557,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-2-0_6",
-      "parameters": {
-        "samplePosition": 50,
+        "samplePosition": 13,
         "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 0.6
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 679.933424602284,
-        "playground": 1704.506868008816,
-        "safe": 55.68042272983479
+        "restricted": 277.88037074766424,
+        "playground": 449.8739981042413,
+        "safe": 193.2022572385794
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-2-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-2-0_6-site.jpg"
+        "pavilion": "/datasets/approach1/13-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/13-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796843995.0861664,
+      "model": "/datasets/approach1/models/13-2-2-0_8.glb.gz",
+      "calculatedAt": 1796852994.6737137,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "14-2-2-0_8",
+      "parameters": {
+        "samplePosition": 14,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 449.8173596640934,
+        "playground": 1338.0813021970148,
+        "safe": 235.19776269053048
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/14-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/14-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/14-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853003.1147537,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "15-2-2-0_8",
+      "parameters": {
+        "samplePosition": 15,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 429.70607401681656,
+        "playground": 1102.939525277039,
+        "safe": 176.26949285987584
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/15-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/15-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/15-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853011.0229492,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "17-2-2-0_8",
+      "parameters": {
+        "samplePosition": 17,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 476.8044890317092,
+        "playground": 1272.0841114528505,
+        "safe": 233.778532603544
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/17-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/17-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/17-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853021.131363,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "19-2-2-0_8",
+      "parameters": {
+        "samplePosition": 19,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 296.41485231527633,
+        "playground": 973.4846045585629,
+        "safe": 165.87527221986232
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/19-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/19-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/19-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853029.5375977,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "2-2-2-0_8",
+      "parameters": {
+        "samplePosition": 2,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 456.9205332386711,
+        "playground": 1188.799600656204,
+        "safe": 174.03548990885088
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/2-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/2-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/2-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853037.3099136,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "20-2-2-0_8",
+      "parameters": {
+        "samplePosition": 20,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 439.1028810288668,
+        "playground": 1061.4244899164469,
+        "safe": 127.29449992207441
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/20-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/20-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/20-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853044.8169632,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "21-2-2-0_8",
+      "parameters": {
+        "samplePosition": 21,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 438.93235931723774,
+        "playground": 1349.4112589485212,
+        "safe": 227.30748538386374
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/21-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/21-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/21-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853054.3878403,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "22-2-2-0_8",
+      "parameters": {
+        "samplePosition": 22,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 447.3574921422619,
+        "playground": 1483.6477549587896,
+        "safe": 554.7275979523517
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/22-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/22-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/22-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853062.5418777,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "24-2-2-0_8",
+      "parameters": {
+        "samplePosition": 24,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 367.9742950921161,
+        "playground": 1295.6843089611195,
+        "safe": 192.1300892054416
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/24-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/24-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/24-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853072.8401642,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "25-2-2-0_8",
+      "parameters": {
+        "samplePosition": 25,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 391.3910585702965,
+        "playground": 856.3490873760156,
+        "safe": 121.08857774098831
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/25-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/25-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/25-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853079.9720306,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "28-2-2-0_8",
+      "parameters": {
+        "samplePosition": 28,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 289.84320963418037,
+        "playground": 1356.8050759490338,
+        "safe": 189.54160774710928
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/28-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/28-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/28-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853091.7948685,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "29-2-2-0_8",
+      "parameters": {
+        "samplePosition": 29,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 406.8200162563128,
+        "playground": 1019.7123243913124,
+        "safe": 219.3169428953016
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/29-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/29-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/29-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853098.8264465,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "3-2-2-0_8",
+      "parameters": {
+        "samplePosition": 3,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 320.95512295454233,
+        "playground": 1233.3284745222338,
+        "safe": 117.75073375155071
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/3-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/3-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/3-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853106.5051422,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "30-2-2-0_8",
+      "parameters": {
+        "samplePosition": 30,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 469.0065096870313,
+        "playground": 926.3668476819481,
+        "safe": 184.0391989914824
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/30-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/30-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/30-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853113.3487244,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "31-2-2-0_8",
+      "parameters": {
+        "samplePosition": 31,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 294.44347285507627,
+        "playground": 1286.6315471947871,
+        "safe": 103.03634850829816
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/31-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/31-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/31-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853121.296669,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "32-2-2-0_8",
+      "parameters": {
+        "samplePosition": 32,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 352.9394162953056,
+        "playground": 1541.3931994476452,
+        "safe": 223.7134143886803
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/32-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/32-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/32-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853129.8807144,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "34-2-2-0_8",
+      "parameters": {
+        "samplePosition": 34,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 439.1488357387129,
+        "playground": 1120.2407517306533,
+        "safe": 139.64500500804849
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/34-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/34-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/34-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853139.5267715,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "35-2-2-0_8",
+      "parameters": {
+        "samplePosition": 35,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 515.8707538343065,
+        "playground": 1326.824885717036,
+        "safe": 187.77017769667182
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/35-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/35-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/35-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853148.1394272,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "36-2-2-0_8",
+      "parameters": {
+        "samplePosition": 36,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 500.7363063058638,
+        "playground": 1351.416315938734,
+        "safe": 142.69758740028777
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/36-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/36-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/36-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853157.315651,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "37-2-2-0_8",
+      "parameters": {
+        "samplePosition": 37,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 389.22873227602724,
+        "playground": 1218.620964385083,
+        "safe": 136.90555696719372
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/37-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/37-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/37-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853165.7192612,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "38-2-2-0_8",
+      "parameters": {
+        "samplePosition": 38,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 427.1658531894742,
+        "playground": 1026.3758320421582,
+        "safe": 160.70075974761673
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/38-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/38-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/38-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853172.7783813,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "39-2-2-0_8",
+      "parameters": {
+        "samplePosition": 39,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 432.7647307480517,
+        "playground": 1463.486288851746,
+        "safe": 218.22560677618537
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/39-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/39-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/39-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853181.9977493,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "4-2-2-0_8",
+      "parameters": {
+        "samplePosition": 4,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 488.6645378266724,
+        "playground": 1251.1773001020624,
+        "safe": 164.77658074901348
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/4-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/4-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/4-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853190.715889,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "40-2-2-0_8",
+      "parameters": {
+        "samplePosition": 40,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 523.7152850124972,
+        "playground": 1494.7453197323796,
+        "safe": 182.0877175059192
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/40-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/40-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/40-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853200.5615005,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "41-2-2-0_8",
+      "parameters": {
+        "samplePosition": 41,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 264.4506318879696,
+        "playground": 538.207910118957,
+        "safe": 197.9546334380004
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/41-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/41-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/41-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853206.2364807,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "42-2-2-0_8",
+      "parameters": {
+        "samplePosition": 42,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 427.15197319409504,
+        "playground": 1609.2172621410596,
+        "safe": 553.2078255735341
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/42-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/42-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/42-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853215.2697449,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "43-2-2-0_8",
+      "parameters": {
+        "samplePosition": 43,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 462.1471788249194,
+        "playground": 1271.2572295935531,
+        "safe": 223.67231285961472
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/43-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/43-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/43-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853224.1252365,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "44-2-2-0_8",
+      "parameters": {
+        "samplePosition": 44,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 418.3876943556147,
+        "playground": 1074.4955890417223,
+        "safe": 232.74703559396883
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/44-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/44-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/44-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853232.0083313,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "46-2-2-0_8",
+      "parameters": {
+        "samplePosition": 46,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 464.6333131693512,
+        "playground": 1010.1694606495201,
+        "safe": 242.43397450389358
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/46-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/46-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/46-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853242.211647,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "47-2-2-0_8",
+      "parameters": {
+        "samplePosition": 47,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 437.46781835877846,
+        "playground": 1168.279675823025,
+        "safe": 131.47751865376347
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/47-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/47-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/47-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853250.231453,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "48-2-2-0_8",
+      "parameters": {
+        "samplePosition": 48,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 422.7914141169891,
+        "playground": 1357.2706422263361,
+        "safe": 175.318609248086
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/48-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/48-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/48-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853259.0666351,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "49-2-2-0_8",
+      "parameters": {
+        "samplePosition": 49,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 312.4009426794631,
+        "playground": 1096.5595978660508,
+        "safe": 158.48571895147882
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/49-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/49-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/49-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853267.1205368,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "5-2-2-0_8",
+      "parameters": {
+        "samplePosition": 5,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 462.52664503201424,
+        "playground": 1350.0358409815062,
+        "safe": 191.37194257447723
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/5-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/5-2-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/5-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853276.3206558,
       "source": "APPROACH 1.gh"
     },
     {
@@ -723,274 +952,78 @@
         "pavilion": "/datasets/approach1/50-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/50-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844003.828392,
+      "model": "/datasets/approach1/models/50-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853285.82016,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-2-2-1_6",
+      "id": "6-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
+        "samplePosition": 6,
         "platformHeight": 2,
-        "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 29.907726796872936,
-        "playground": 45.66192230486969,
-        "safe": 27.40608849860567
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844006.3108063,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-3-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 562.6292764507309,
-        "playground": 1431.1530265934246,
-        "safe": 96.5273136712818
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844014.5613022,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-3-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 226.3011799383263,
-        "playground": 1290.6075038556341,
-        "safe": 345.5650244339786
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-3-0_8-site.jpg"
-      },
-      "calculatedAt": 1796844021.82135,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-2-3-1_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 54.71617880925719,
-        "playground": 103.5074337177894,
-        "safe": 69.83407836075322
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-2-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-2-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844024.5012589,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-1-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 697.8781728403774,
-        "playground": 1441.2978347140768,
-        "safe": 69.83407836075322
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-1-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844033.0794525,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-1-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 503.2285037497295,
-        "playground": 1521.9571073048385,
-        "safe": 324.52009452327655
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-1-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-1-0_8-site.jpg"
-      },
-      "calculatedAt": 1796844041.4767761,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-2-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 2,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 463.4051161959739,
-        "playground": 1325.9945978151484,
-        "safe": 202.8394637196031
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-2-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844050.8530197,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-2-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
         "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 175.75668858366458,
-        "playground": 1200.4690209651228,
-        "safe": 411.08899157131737
+        "restricted": 453.1041747099439,
+        "playground": 1128.001760416754,
+        "safe": 161.9688822344733
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-3-2-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-2-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/6-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/6-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844057.5524597,
+      "model": "/datasets/approach1/models/6-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853293.2451553,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-3-2-1_6",
+      "id": "7-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
+        "samplePosition": 7,
+        "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 65.49749813164365,
-        "playground": 88.06082336407995,
-        "safe": 40.07476079575131
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844060.6696548,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-3-0_6",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 333.52907810673696,
-        "playground": 1178.921883652194,
-        "safe": 203.83078973626604
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844067.4305038,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "50-3-3-0_8",
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 3,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 159.2793062211291,
-        "playground": 1017.6395436990002,
-        "safe": 373.36794920969305
+        "restricted": 406.8445613217649,
+        "playground": 1180.6803508975213,
+        "safe": 192.52488128344
       },
       "images": {
-        "pavilion": "/datasets/approach1/50-3-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-3-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/7-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/7-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844074.497078,
+      "model": "/datasets/approach1/models/7-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853301.4514084,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "50-3-3-1_6",
+      "id": "8-2-2-0_8",
       "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 159.2793062211291,
-        "playground": 172.79123012614153,
-        "safe": 21.205750673421846
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/50-3-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/50-3-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844077.701477,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-1-2-0_6",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
+        "samplePosition": 8,
+        "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 0.6
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 699.6167394312115,
-        "playground": 1777.3345812564116,
-        "safe": 22.686021014127093
+        "restricted": 342.74164609342307,
+        "playground": 901.252826742261,
+        "safe": 137.80064134363522
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-1-2-0_6-site.jpg"
+        "pavilion": "/datasets/approach1/8-2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/8-2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844106.151245,
+      "model": "/datasets/approach1/models/8-2-2-0_8.glb.gz",
+      "calculatedAt": 1796853308.1783524,
       "source": "APPROACH 1.gh"
     },
     {
       "id": "9-1-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 1,
+        "platformHeight": 1.0,
         "platformRadius": 2,
         "wallHeight": 0.8
       },
@@ -1003,87 +1036,92 @@
         "pavilion": "/datasets/approach1/9-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844115.735054,
+      "model": "/datasets/approach1/models/9-1-2-0_8.glb.gz",
+      "calculatedAt": 1796853319.568756,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-1-3-0_6",
+      "id": "9-1_2-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 699.6167394312115,
-        "playground": 1898.24892875618,
-        "safe": 30.540734448857293
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-1-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-1-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844127.010086,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-1-3-0_8",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 3,
+        "platformHeight": 1.2,
+        "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 699.6167394312115,
-        "playground": 1957.4393300766465,
-        "safe": 30.540734448857293
+        "restricted": 686.1379571800178,
+        "playground": 1734.6173164406712,
+        "safe": 19.410310404244473
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/9-1-3-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/9-1_2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-1_2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844135.1909637,
+      "model": "/datasets/approach1/models/9-1_2-2-0_8.glb.gz",
+      "calculatedAt": 1796853330.0993118,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-1-3-1_6",
+      "id": "9-1_4-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 3,
-        "wallHeight": 1.6
+        "platformHeight": 1.4,
+        "platformRadius": 2,
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 13.62370546796152,
-        "playground": 37.46116119266031,
-        "safe": 30.540734448857293
+        "restricted": 541.4642938384982,
+        "playground": 1699.9616904363083,
+        "safe": 79.72494467792201
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-1-3-1_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-1_4-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-1_4-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844138.5153275,
+      "model": "/datasets/approach1/models/9-1_4-2-0_8.glb.gz",
+      "calculatedAt": 1796853340.822464,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-2-1-0_6",
+      "id": "9-1_6-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 0.6
+        "platformHeight": 1.6,
+        "platformRadius": 2,
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 617.72640211133,
-        "playground": 1560.327685190362,
-        "safe": 20.545978821227713
+        "restricted": 480.62065882133413,
+        "playground": 1779.1279875592631,
+        "safe": 105.33102910024171
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-2-1-0_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-1_6-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-1_6-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844146.8743439,
+      "model": "/datasets/approach1/models/9-1_6-2-0_8.glb.gz",
+      "calculatedAt": 1796853349.986084,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-1_8-2-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 1.8,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 416.9232913919954,
+        "playground": 1457.213987999546,
+        "safe": 168.6057768887902
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-1_8-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-1_8-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-1_8-2-0_8.glb.gz",
+      "calculatedAt": 1796853359.6368027,
       "source": "APPROACH 1.gh"
     },
     {
@@ -1091,7 +1129,7 @@
       "parameters": {
         "samplePosition": 9,
         "platformHeight": 2,
-        "platformRadius": 1,
+        "platformRadius": 1.0,
         "wallHeight": 0.8
       },
       "areas": {
@@ -1103,27 +1141,92 @@
         "pavilion": "/datasets/approach1/9-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1-0_8-site.jpg"
       },
-      "calculatedAt": 1796844155.1311111,
+      "model": "/datasets/approach1/models/9-2-1-0_8.glb.gz",
+      "calculatedAt": 1796853369.0574112,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-2-1-1_6",
+      "id": "9-2-1_2-0_8",
       "parameters": {
         "samplePosition": 9,
         "platformHeight": 2,
-        "platformRadius": 1,
-        "wallHeight": 1.6
+        "platformRadius": 1.2,
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 7.0685834705770345,
-        "playground": 13.62370546796152,
-        "safe": 7.0685834705770345
+        "restricted": 501.19110446537115,
+        "playground": 1560.3276851903343,
+        "safe": 128.99285595833757
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-2-1-1_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-2-1_2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-1_2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844158.2855453,
+      "model": "/datasets/approach1/models/9-2-1_2-0_8.glb.gz",
+      "calculatedAt": 1796853379.5032425,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-1_4-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 1.4,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 484.71602330101854,
+        "playground": 1560.3276851903343,
+        "safe": 125.51849630528274
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-1_4-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-1_4-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-1_4-0_8.glb.gz",
+      "calculatedAt": 1796853389.3041916,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-1_6-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 1.6,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 437.44235615974947,
+        "playground": 1488.8490420772262,
+        "safe": 151.86898677915568
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-1_6-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-1_6-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-1_6-0_8.glb.gz",
+      "calculatedAt": 1796853399.2243042,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-1_8-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 1.8,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 390.0271352176439,
+        "playground": 1455.6155405926622,
+        "safe": 180.32160463528407
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-1_8-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-1_8-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-1_8-0_8.glb.gz",
+      "calculatedAt": 1796853409.5492249,
       "source": "APPROACH 1.gh"
     },
     {
@@ -1143,47 +1246,197 @@
         "pavilion": "/datasets/approach1/9-2-2-0_6-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2-0_6-site.jpg"
       },
-      "calculatedAt": 1796844167.1084442,
+      "model": "/datasets/approach1/models/9-2-2-0_6.glb.gz",
+      "calculatedAt": 1796853418.9758606,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-2-2-1_6",
+      "id": "9-2-2-0_7",
       "parameters": {
         "samplePosition": 9,
         "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 1.6
+        "wallHeight": 0.7
       },
       "areas": {
-        "restricted": 22.686021014119298,
-        "playground": 37.46116119266031,
-        "safe": 21.205750673421754
+        "restricted": 456.7189483595927,
+        "playground": 1468.9141878619787,
+        "safe": 119.46819621585627
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-2-2-1_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-2-2-0_7-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2-0_7-site.jpg"
       },
-      "calculatedAt": 1796844169.3700333,
+      "model": "/datasets/approach1/models/9-2-2-0_7.glb.gz",
+      "calculatedAt": 1796853427.6411514,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-2-3-0_6",
+      "id": "9-2-2-0_9",
       "parameters": {
         "samplePosition": 9,
         "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 0.6
+        "platformRadius": 2,
+        "wallHeight": 0.9
       },
       "areas": {
-        "restricted": 436.8864057995678,
-        "playground": 1431.8517120069178,
-        "safe": 110.86267263062018
+        "restricted": 128.65295115801808,
+        "playground": 1371.1545300549205,
+        "safe": 395.9706202108024
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-2-3-0_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-2-2-0_9-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2-0_9-site.jpg"
       },
-      "calculatedAt": 1796844177.287178,
+      "model": "/datasets/approach1/models/9-2-2-0_9.glb.gz",
+      "calculatedAt": 1796853436.5194092,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2-1",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 1.0
+      },
+      "areas": {
+        "restricted": 22.686021014119298,
+        "playground": 1235.850030864863,
+        "safe": 627.6829951188914
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2-1-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2-1-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2-1.glb.gz",
+      "calculatedAt": 1796853445.4847107,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2-1_1",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 1.1
+      },
+      "areas": {
+        "restricted": 22.686021014119298,
+        "playground": 1115.1514476333646,
+        "safe": 1098.896037114126
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2-1_1-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2-1_1-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2-1_1.glb.gz",
+      "calculatedAt": 1796853455.9218674,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2-1_2",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 1.2
+      },
+      "areas": {
+        "restricted": 22.686021014119298,
+        "playground": 961.3055174596185,
+        "safe": 945.0501069403804
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2-1_2-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2-1_2-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2-1_2.glb.gz",
+      "calculatedAt": 1796853464.5862656,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2_2-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2.2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 293.4539628702719,
+        "playground": 1402.6448505324945,
+        "safe": 252.8934989294076
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2_2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2_2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2_2-0_8.glb.gz",
+      "calculatedAt": 1796853473.5432587,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2_4-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2.4,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 261.67291829853883,
+        "playground": 1366.352219445665,
+        "safe": 264.05106900663634
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2_4-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2_4-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2_4-0_8.glb.gz",
+      "calculatedAt": 1796853482.0795364,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2_6-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2.6,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 222.11231923360646,
+        "playground": 1341.866727228522,
+        "safe": 257.7634814066269
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2_6-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2_6-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2_6-0_8.glb.gz",
+      "calculatedAt": 1796853491.0156708,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2-2_8-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2,
+        "platformRadius": 2.8,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 187.23824155875388,
+        "playground": 1277.450446146257,
+        "safe": 241.24209166772883
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2-2_8-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2-2_8-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2-2_8-0_8.glb.gz",
+      "calculatedAt": 1796853500.0874786,
       "source": "APPROACH 1.gh"
     },
     {
@@ -1191,7 +1444,7 @@
       "parameters": {
         "samplePosition": 9,
         "platformHeight": 2,
-        "platformRadius": 3,
+        "platformRadius": 3.0,
         "wallHeight": 0.8
       },
       "areas": {
@@ -1203,94 +1456,99 @@
         "pavilion": "/datasets/approach1/9-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-3-0_8-site.jpg"
       },
-      "calculatedAt": 1796844184.719246,
+      "model": "/datasets/approach1/models/9-2-3-0_8.glb.gz",
+      "calculatedAt": 1796853509.4918747,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-2-3-1_6",
+      "id": "9-2_2-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 2,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 69.5452915960432,
-        "playground": 98.15834314467224,
-        "safe": 43.627198028799484
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-2-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-2-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844187.3441162,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-1-0_6",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 543.0635131067507,
-        "playground": 1369.7543817436713,
-        "safe": 43.627198028799484
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-3-1-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-1-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844195.4044647,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-1-0_8",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 1,
+        "platformHeight": 2.2,
+        "platformRadius": 2,
         "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 415.18418197712316,
-        "playground": 1369.7543817436278,
-        "safe": 317.88903561881864
+        "restricted": 289.4724174784385,
+        "playground": 1334.61948247796,
+        "safe": 250.47848674120632
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-1-0_8-site.jpg"
+        "pavilion": "/datasets/approach1/9-2_2-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2_2-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844203.349594,
+      "model": "/datasets/approach1/models/9-2_2-2-0_8.glb.gz",
+      "calculatedAt": 1796853518.3233948,
       "source": "APPROACH 1.gh"
     },
     {
-      "id": "9-3-2-0_6",
+      "id": "9-2_4-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 3,
+        "platformHeight": 2.4,
         "platformRadius": 2,
-        "wallHeight": 0.6
+        "wallHeight": 0.8
       },
       "areas": {
-        "restricted": 382.74915476562404,
-        "playground": 1238.3400668255279,
-        "safe": 132.60473173288437
+        "restricted": 228.94857072393955,
+        "playground": 1292.8371036232054,
+        "safe": 279.20940778318385
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-2-0_6-site.jpg"
+        "pavilion": "/datasets/approach1/9-2_4-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2_4-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844212.7936249,
+      "model": "/datasets/approach1/models/9-2_4-2-0_8.glb.gz",
+      "calculatedAt": 1796853527.2278366,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2_6-2-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2.6,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 198.26266394963983,
+        "playground": 1209.9819355621378,
+        "safe": 274.8391289928709
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2_6-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2_6-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2_6-2-0_8.glb.gz",
+      "calculatedAt": 1796853535.6972961,
+      "source": "APPROACH 1.gh"
+    },
+    {
+      "id": "9-2_8-2-0_8",
+      "parameters": {
+        "samplePosition": 9,
+        "platformHeight": 2.8,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "areas": {
+        "restricted": 159.40267408801256,
+        "playground": 1192.3687845725121,
+        "safe": 312.19417504632213
+      },
+      "images": {
+        "pavilion": "/datasets/approach1/9-2_8-2-0_8-pavilion.jpg",
+        "site": "/datasets/approach1/9-2_8-2-0_8-site.jpg"
+      },
+      "model": "/datasets/approach1/models/9-2_8-2-0_8.glb.gz",
+      "calculatedAt": 1796853543.5075607,
       "source": "APPROACH 1.gh"
     },
     {
       "id": "9-3-2-0_8",
       "parameters": {
         "samplePosition": 9,
-        "platformHeight": 3,
+        "platformHeight": 3.0,
         "platformRadius": 2,
         "wallHeight": 0.8
       },
@@ -1303,208 +1561,74 @@
         "pavilion": "/datasets/approach1/9-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2-0_8-site.jpg"
       },
-      "calculatedAt": 1796844219.140747,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-2-1_6",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 2,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 69.5452915960432,
-        "playground": 75.99828907803895,
-        "safe": 7.0685834705770345
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-3-2-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-2-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844221.4918137,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-3-0_6",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 0.6
-      },
-      "areas": {
-        "restricted": 265.62850365549934,
-        "playground": 1169.4069301059592,
-        "safe": 176.34527562971638
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-3-3-0_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-3-0_6-site.jpg"
-      },
-      "calculatedAt": 1796844228.310501,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-3-0_8",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 0.8
-      },
-      "areas": {
-        "restricted": 162.83067357208316,
-        "playground": 1019.2571076440978,
-        "safe": 273.13910834494834
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-3-3-0_8-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-3-0_8-site.jpg"
-      },
-      "calculatedAt": 1796844234.8093338,
-      "source": "APPROACH 1.gh"
-    },
-    {
-      "id": "9-3-3-1_6",
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 3,
-        "wallHeight": 1.6
-      },
-      "areas": {
-        "restricted": 162.83067357208316,
-        "playground": 175.73426622337647,
-        "safe": 7.0685834705770345
-      },
-      "images": {
-        "pavilion": "/datasets/approach1/9-3-3-1_6-pavilion.jpg",
-        "site": "/datasets/approach1/9-3-3-1_6-site.jpg"
-      },
-      "calculatedAt": 1796844237.790657,
+      "model": "/datasets/approach1/models/9-3-2-0_8.glb.gz",
+      "calculatedAt": 1796853551.3254242,
       "source": "APPROACH 1.gh"
     }
   ],
   "failed": [
     {
       "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 1,
+        "samplePosition": 16,
+        "platformHeight": 2,
+        "platformRadius": 2,
         "wallHeight": 0.8
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 0,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 0.8
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 50,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 1.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 0.6
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 0.8
-      },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
-    },
-    {
-      "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
-        "platformRadius": 1,
-        "wallHeight": 1.6
       },
       "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
     },
     {
       "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 1,
+        "samplePosition": 18,
+        "platformHeight": 2,
         "platformRadius": 2,
-        "wallHeight": 1.6
+        "wallHeight": 0.8
       },
-      "error": "Expected one calculated area from RESTRICTED AREA FOR PUBLIC, received 0"
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
     },
     {
       "parameters": {
-        "samplePosition": 9,
-        "platformHeight": 3,
-        "platformRadius": 1,
-        "wallHeight": 1.6
+        "samplePosition": 23,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
       },
-      "error": "Expected one calculated area from SAFE ZONE, received 0"
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
+    },
+    {
+      "parameters": {
+        "samplePosition": 26,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
+    },
+    {
+      "parameters": {
+        "samplePosition": 27,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
+    },
+    {
+      "parameters": {
+        "samplePosition": 33,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
+    },
+    {
+      "parameters": {
+        "samplePosition": 45,
+        "platformHeight": 2,
+        "platformRadius": 2,
+        "wallHeight": 0.8
+      },
+      "error": "Grasshopper errors: CurveShatter: Solution exception:Object reference not set to an instance of an object.; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve; Interpolate: Insufficient interpolation points for a curve"
     }
-  ],
-  "repositoryUrl": "https://github.com/callistafch/privacy-without-isolation/tree/main/public/datasets/approach1"
+  ]
 }

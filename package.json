@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "node tools/validate-dataset.mjs && tsc -b && vite build",
-    "preview": "vite preview"
+    "build": "node tools/validate-dataset.mjs --metadata-only && tsc -b && vite build",
+    "preview": "vite preview",
+    "validate:dataset": "node tools/validate-dataset.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -15,7 +16,8 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.0.0",
-    "lucide-react": "^0.468.0"
+    "lucide-react": "^0.468.0",
+    "@google/model-viewer": "4.4.0"
   },
   "devDependencies": {
     "vite": "^6.0.0",

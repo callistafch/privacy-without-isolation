@@ -4,7 +4,7 @@
   "framework": "vite",
   "rewrites": [
     {
-      "destination": "https://raw.githubusercontent.com/callistafch/privacy-without-isolation/main/public/datasets/approach1/:path*",
+      "destination": "https://raw.githubusercontent.com/callistafch/privacy-without-isolation/b53bccd21df4d41bde298a60c73266590d29f6f3/public/datasets/approach1/:path*",
       "source": "/datasets/approach1/:path*"
     },
     {

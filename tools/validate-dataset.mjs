@@ -34,3 +34,13 @@ for(const row of data.iterations){
  if(!scene.meshes?.[0]?.primitives?.length)throw Error('Empty pavilion geometry');
 }
 console.log('Validated '+data.iterations.length+' iterations'+(metadataOnly?' (metadata)':': exact ranges, areas, images, and actual 3D geometry')+'.');
+
+if(data.complete){
+ const samples=[0,2,3,6,9,12,19,22,42,48],sizes=[1,1.5,2,2.5,3],walls=[.8,1,1.2];
+ const all=[...data.iterations,...(data.failed??[])];
+ const keys=new Set(all.map(row=>JSON.stringify([row.parameters.samplePosition,row.parameters.platformHeight,row.parameters.platformRadius,row.parameters.wallHeight])));
+ if(all.length!==750||keys.size!==750||data.totalCombinations!==750)throw Error('Incomplete 750-combination coverage');
+ for(const sample of samples)for(const height of sizes)for(const radius of sizes)for(const wall of walls){if(!keys.has(JSON.stringify([sample,height,radius,wall])))throw Error('Missing requested combination');}
+ for(const row of data.failed??[])if(!row.error)throw Error('Missing Grasshopper error explanation');
+ console.log('Verified all 750 requested combinations are accounted for.');
+}

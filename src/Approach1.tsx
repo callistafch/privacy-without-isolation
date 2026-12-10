@@ -4,7 +4,7 @@ const PavilionViewer=lazy(()=>import('./PavilionViewer'));
 
 type Parameters = {samplePosition:number;platformHeight:number;platformRadius:number;wallHeight:number};
 type Iteration = {id:string;parameters:Parameters;areas:{playground:number;restricted:number;safe:number};images:{pavilion:string;site:string};model?:string;calculatedAt:number;source:string};
-type Dataset = {schemaVersion:number;iterations:Iteration[];repositoryUrl?:string};
+type Dataset = {schemaVersion:number;iterations:Iteration[];failed?:{parameters:Parameters;error:string}[];totalCombinations?:number;complete?:boolean;repositoryUrl?:string};
 const samplePositions=[0,2,3,6,9,12,19,22,42,48];
 const controls:{key:keyof Parameters;label:string;unit:string;min:number;max:number;step:number}[]=[
  {key:'samplePosition',label:'Sample Position',unit:'',min:0,max:48,step:1},
@@ -75,7 +75,8 @@ export default function Approach1(){
   const next=rows.reduce<Iteration|null>((best,row)=>!best||distance(row)<distance(best)?row:best,null);
   if(!next)return;
   const adjusted=controls.filter(control=>next.parameters[control.key]!==wanted[control.key]);
-  setNotice(adjusted.length?'Nearest saved option shown. This requested combination has not been computed.':'Exact saved option shown.');
+  const invalid=dataset?.failed?.find(row=>controls.every(c=>row.parameters[c.key]===wanted[c.key]));
+  setNotice(adjusted.length?(invalid?'Grasshopper returned no complete result for this combination. Nearest valid saved option shown.':'Nearest saved option shown. This requested combination has not been computed.'):'Exact saved option shown.');
   setSelected(next);
  }
  const visited=history.map(id=>rows.find(row=>row.id===id)).filter((row):row is Iteration=>!!row);
@@ -105,7 +106,7 @@ export default function Approach1(){
      {displayed&&<div className="displayed-parameters"><strong>{controls.every(c=>displayed.parameters[c.key]===requested[c.key])?'Exact saved parameters':'Nearest saved parameters'}</strong><dl>{controls.map(control=><div key={control.key}><dt>{control.label}</dt><dd>{displayed.parameters[control.key]}{control.unit}</dd></div>)}</dl></div>}
      <dl>{([{key:'playground',label:'Possible Playground Area'},{key:'restricted',label:'Restricted Area for Public'},{key:'safe',label:'Safe Zone'}] as const).map(area=><div className="area-row" key={area.key}><dt>{area.label}</dt><dd className={'area-value '+area.key}>{displayed?displayed.areas[area.key].toLocaleString(undefined,{maximumFractionDigits:3}):'—'}{displayed&&<span>m²</span>}</dd></div>)}</dl>
     </section>
-    <div className="dataset-status"><p role="status">{error|| (loading?'Loading selected iteration…':rows.length+' saved combinations · calculated from APPROACH 1.gh')}</p>{notice&&<p>{notice}</p>}{error&&<Button onClick={()=>{setReload(n=>n+1);if(selected)setSelected({...selected});}}>Retry loading</Button>}<p className="dataset-explanation">Sliders show your requested values. The model, top view, and areas use the saved parameters listed above. Unsaved combinations load the nearest saved option.</p>{dataset?.repositoryUrl&&<a href={dataset.repositoryUrl} target="_blank" rel="noreferrer">View dataset on GitHub</a>}</div>
+    <div className="dataset-status"><p role="status">{error|| (loading?'Loading selected iteration…':(dataset?.complete?'All '+dataset.totalCombinations+' combinations processed · ':'')+rows.length+' valid saved combinations'+(dataset?.failed?.length?' · '+dataset.failed.length+' combinations without a complete Grasshopper result':'')+' · calculated from APPROACH 1.gh')}</p>{notice&&<p>{notice}</p>}{error&&<Button onClick={()=>{setReload(n=>n+1);if(selected)setSelected({...selected});}}>Retry loading</Button>}<p className="dataset-explanation">Sliders show your requested values. The model, top view, and areas use the saved parameters listed above. Unsaved combinations load the nearest saved option.</p>{dataset?.complete&&<a href="/datasets/approach1/combinations.csv" download>Download all 750 calculation records (CSV)</a>}{dataset?.repositoryUrl&&<a href={dataset.repositoryUrl} target="_blank" rel="noreferrer">View dataset on GitHub</a>}</div>
    </aside>
   </div>
   <section className="iteration-history" aria-labelledby="iterations-title"><div className="iteration-header"><h2 id="iterations-title">Viewed iterations</h2><Button variant="ghost" disabled={!visited.length} onClick={exportCsv}>Export CSV</Button></div>{visited.length?<div className="iteration-table-scroll"><table><thead><tr><th>Iteration</th>{controls.map(c=><th key={c.key}>{c.label}</th>)}<th>Playground (m²)</th><th>Restricted (m²)</th><th>Safe (m²)</th><th>View</th></tr></thead><tbody>{visited.map(row=><tr key={row.id}><td>{rows.findIndex(item=>item.id===row.id)+1}</td>{controls.map(c=><td key={c.key}>{row.parameters[c.key]}{c.unit}</td>)}<td>{row.areas.playground.toFixed(3)}</td><td>{row.areas.restricted.toFixed(3)}</td><td>{row.areas.safe.toFixed(3)}</td><td><Button variant="ghost" onClick={()=>{setSelected(row);setRequested(row.parameters);setNotice('Exact saved option shown.');}}>Load iteration</Button></td></tr>)}</tbody></table></div>:<p>Select a saved combination to begin. Export viewed iterations as CSV to keep a separate copy.</p>}</section>

@@ -16,7 +16,20 @@ KEYS=list(AXES)
 def write_json(path,value):
     temp=path.with_suffix(path.suffix+'.tmp')
     temp.write_text(json.dumps(value,indent=2),encoding='utf-8')
-    temp.replace(path)
+    for attempt in range(100):
+        try:
+            temp.replace(path)
+            break
+        except PermissionError:
+            if attempt==99:raise
+            time.sleep(.05)
+
+def read_json(path):
+    for attempt in range(100):
+        try:return json.loads(path.read_text(encoding="utf-8"))
+        except (FileNotFoundError,PermissionError,json.JSONDecodeError):
+            if attempt==99:raise
+            time.sleep(.05)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -50,7 +63,7 @@ def main():
             saved=database.execute('SELECT status,job FROM iterations WHERE id=?',(identity,)).fetchone()
             if saved and saved[0] in ('ready','invalid'):continue
             if args.limit is not None and count>=args.limit:break
-            heartbeat=json.loads((QUEUE/'heartbeat.json').read_text())
+            heartbeat=read_json(QUEUE/'heartbeat.json')
             if time.time()-heartbeat.get('time',0)>20:raise RuntimeError('Rhino bridge is offline. Open SITE.3dm and run start_rhino.py, then resume.')
             job=saved[1] if saved else str(uuid.uuid4())
             request=QUEUE/(job+'.request.json')
@@ -60,7 +73,7 @@ def main():
             deadline=time.monotonic()+300
             while not response.exists() and time.monotonic()<deadline:time.sleep(.5)
             if not response.exists():raise RuntimeError('Rhino timed out; the pending job is checkpointed. Check Rhino, then resume.')
-            result=json.loads(response.read_text())
+            result=read_json(response)
             if result.get('error'):
                 record={'id':identity,'parameters':parameters,'status':'invalid','error':result['error']}
             else:

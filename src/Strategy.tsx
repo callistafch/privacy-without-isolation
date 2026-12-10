@@ -18,6 +18,7 @@ export default function Strategy() {
           <p>A kinetic screen creates an adjustable visual boundary, allowing mothers to control their privacy according to changing spatial needs while maintaining essential visual connections.</p>
         </section>
       </div>
+      <p className="diagram-hint">Tap a detailed diagram to view it full size.</p>
       <div className="strategy-studies">
         <section className="site-scenarios" aria-labelledby="scenario-title">
           <h2 id="scenario-title">Site scenario</h2>
@@ -28,15 +29,15 @@ export default function Strategy() {
         </section>
         <section className="approach-platform" aria-labelledby="platform-title">
           <h2 id="platform-title">Approach strategy 1 : elevated platform, distance, spatial buffer</h2>
-          <div className="strategy-diagram-scroll" tabIndex={0} role="region" aria-label="Elevated platform design studies">
-            <img className="iteration-diagram" src={asset('iterations')} alt="Six design stages: site sampling, visibility analysis, privacy zone, visual comfort, playground position, and playground design iteration" />
-            <img className="platform-diagram" src={asset('platform')} alt="Elevated timber pavilion section showing visual comfort rays, a privacy buffer around the mother, the raised platform, and a buffer separating the playground" />
+          <div className="strategy-diagram-scroll" role="region" aria-label="Elevated platform design studies">
+            <a className="diagram-image-link" href={asset('iterations')} target="_blank" rel="noreferrer" aria-label="Open iterations diagram at full size"><img className="iteration-diagram" src={asset('iterations')} alt="Six design stages: site sampling, visibility analysis, privacy zone, visual comfort, playground position, and playground design iteration" /></a>
+            <a className="diagram-image-link" href={asset('platform')} target="_blank" rel="noreferrer" aria-label="Open platform diagram at full size"><img className="platform-diagram" src={asset('platform')} alt="Elevated timber pavilion section showing visual comfort rays, a privacy buffer around the mother, the raised platform, and a buffer separating the playground" /></a>
           </div>
         </section>
         <section className="approach-screen" aria-labelledby="screen-title">
           <h2 id="screen-title">Approach strategy 2 : perforated surface, spatial buffer, kinetic screen</h2>
-          <div className="strategy-diagram-scroll" tabIndex={0} role="region" aria-label="Perforated surface and kinetic screen studies">
-            <img src={asset('perforated')} alt="Kinetic screen moves vertically. A woven panel has gradually increasing spacing towards the top, offering partial visual permeability. Pavilion sections show peripheral views, visual comfort, and a spatial buffer, alongside a three-dimensional visibility analysis." />
+          <div className="strategy-diagram-scroll" role="region" aria-label="Perforated surface and kinetic screen studies">
+            <a className="diagram-image-link" href={asset('perforated')} target="_blank" rel="noreferrer" aria-label="Open perforated diagram at full size"><img src={asset('perforated')} alt="Kinetic screen moves vertically. A woven panel has gradually increasing spacing towards the top, offering partial visual permeability. Pavilion sections show peripheral views, visual comfort, and a spatial buffer, alongside a three-dimensional visibility analysis." /></a>
           </div>
         </section>
         <section className="strategy-results" aria-label="Playground design simulations">

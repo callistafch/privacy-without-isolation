@@ -11,11 +11,12 @@ export default function Background() {
       <div className="background-columns">
         <section className="conflict-study" aria-labelledby="conflict-heading">
           <h2 id="conflict-heading">A conflicting situation, where</h2>
-          <div className="diagram-scroll" tabIndex={0} role="region" aria-label="Privacy and visibility relationship diagram">
-            <img className="conflict-diagram" src="/background/conflict.png" alt="When a mother needs privacy to breastfeed: privacy increases, enclosure increases, visibility decreases. When she needs to see her child: visibility increases, openness increases, privacy decreases. Overlapping enclosure and visibility create privacy without isolation, balancing separation and retreat with visual access and supervision." />
+          <div className="diagram-scroll" role="region" aria-label="Privacy and visibility relationship diagram">
+            <a className="diagram-image-link" href="/background/conflict.png" target="_blank" rel="noreferrer" aria-label="Open privacy and visibility diagram at full size"><img className="conflict-diagram" src="/background/conflict.png" alt="When a mother needs privacy to breastfeed: privacy increases, enclosure increases, visibility decreases. When she needs to see her child: visibility increases, openness increases, privacy decreases. Overlapping enclosure and visibility create privacy without isolation, balancing separation and retreat with visual access and supervision." /></a>
           </div>
+          <p className="diagram-hint">Tap a diagram to view it full size.</p>
           <p className="sightline-question">Who can see whom, from where, at what height, and with what degree of visual privacy?</p>
-          <img className="sightline-diagram" src="/background/sightlines.png" alt="Four landscape sections explore sightlines through tree canopies, over low planting, against dense shrubs, and above planting at an angle." />
+          <a className="diagram-image-link" href="/background/sightlines.png" target="_blank" rel="noreferrer" aria-label="Open sightline diagram at full size"><img className="sightline-diagram" src="/background/sightlines.png" alt="Four landscape sections explore sightlines through tree canopies, over low planting, against dense shrubs, and above planting at an angle." /></a>
           <p className="study-statement">a computational exploration of safe public space for women and children</p>
           <p className="research-process">human need → spatial conflict → measurable relationship → spatial rule → multiple spatial &amp; geometry possibilities → evaluation</p>
         </section>

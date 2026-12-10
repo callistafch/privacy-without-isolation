@@ -1,0 +1,2449 @@
+{
+  "schemaVersion": 1,
+  "source": "APPROACH 2.gh",
+  "units": "meters",
+  "areaUnits": "m2",
+  "totalCombinations": 60,
+  "complete": true,
+  "axes": {
+    "capacity": [
+      1,
+      2,
+      3
+    ],
+    "radius": [
+      1.8,
+      2,
+      2.2,
+      2.4
+    ],
+    "screenDegree": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "iterations": [
+    {
+      "model": "/datasets/approach2/models/1-1_8-5.glb.gz",
+      "feasiblePlaygroundArea": 20.77817323201257,
+      "parameters": {
+        "capacity": 1,
+        "radius": 1.8,
+        "screenDegree": 5
+      },
+      "id": "1-1_8-5",
+      "rawAreaValues": [
+        20.77817323201257
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935295.4673004,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770704,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179384
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-1_8-10.glb.gz",
+      "feasiblePlaygroundArea": 20.77817323201257,
+      "parameters": {
+        "capacity": 1,
+        "radius": 1.8,
+        "screenDegree": 10
+      },
+      "id": "1-1_8-10",
+      "rawAreaValues": [
+        20.77817323201257
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935350.348877,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770704,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179384
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-1_8-15.glb.gz",
+      "feasiblePlaygroundArea": 2.5983299588214845,
+      "parameters": {
+        "capacity": 1,
+        "radius": 1.8,
+        "screenDegree": 15
+      },
+      "id": "1-1_8-15",
+      "rawAreaValues": [
+        2.5983299588214845
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935405.0252914,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770704,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179384
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-1_8-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 1.8,
+        "screenDegree": 20
+      },
+      "id": "1-1_8-20",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935459.198555,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770704,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179328
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-1_8-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 1.8,
+        "screenDegree": 25
+      },
+      "id": "1-1_8-25",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935512.7294998,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770704,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179328
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2-5.glb.gz",
+      "feasiblePlaygroundArea": 20.93076652308334,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.0,
+        "screenDegree": 5
+      },
+      "id": "1-2-5",
+      "rawAreaValues": [
+        20.93076652308334
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935557.564621,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 177516
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2-10.glb.gz",
+      "feasiblePlaygroundArea": 20.93076652308334,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.0,
+        "screenDegree": 10
+      },
+      "id": "1-2-10",
+      "rawAreaValues": [
+        20.93076652308334
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935601.663681,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 177516
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2-15.glb.gz",
+      "feasiblePlaygroundArea": 3.849888677462186,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.0,
+        "screenDegree": 15
+      },
+      "id": "1-2-15",
+      "rawAreaValues": [
+        3.849888677462186
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935645.265358,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 177516
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.0,
+        "screenDegree": 20
+      },
+      "id": "1-2-20",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935689.9573135,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 177458
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.0,
+        "screenDegree": 25
+      },
+      "id": "1-2-25",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935734.6134949,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 177458
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_2-5.glb.gz",
+      "feasiblePlaygroundArea": 17.643709135616504,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.2,
+        "screenDegree": 5
+      },
+      "id": "1-2_2-5",
+      "rawAreaValues": [
+        17.643709135616504
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935797.6758652,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770757,
+        0.0,
+        -13.729259377877312
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170538
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_2-10.glb.gz",
+      "feasiblePlaygroundArea": 17.643709135616504,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.2,
+        "screenDegree": 10
+      },
+      "id": "1-2_2-10",
+      "rawAreaValues": [
+        17.643709135616504
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935860.9415588,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770757,
+        0.0,
+        -13.729259377877312
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170538
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_2-15.glb.gz",
+      "feasiblePlaygroundArea": 0.127886679074122,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.2,
+        "screenDegree": 15
+      },
+      "id": "1-2_2-15",
+      "rawAreaValues": [
+        0.127886679074122
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935929.3082504,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770757,
+        0.0,
+        -13.729259377877312
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170538
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.2,
+        "screenDegree": 20
+      },
+      "id": "1-2_2-20",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796935995.0910568,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770757,
+        0.0,
+        -13.729259377877312
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170480
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.2,
+        "screenDegree": 25
+      },
+      "id": "1-2_2-25",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936069.9786148,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770757,
+        0.0,
+        -13.729259377877312
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170480
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_4-5.glb.gz",
+      "feasiblePlaygroundArea": 15.31485121954309,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.4,
+        "screenDegree": 5
+      },
+      "id": "1-2_4-5",
+      "rawAreaValues": [
+        15.31485121954309
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936124.493515,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770722,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171646
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_4-10.glb.gz",
+      "feasiblePlaygroundArea": 15.31485121954309,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.4,
+        "screenDegree": 10
+      },
+      "id": "1-2_4-10",
+      "rawAreaValues": [
+        15.31485121954309
+      ],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936179.4073334,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770722,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171646
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_4-15.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.4,
+        "screenDegree": 15
+      },
+      "id": "1-2_4-15",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936231.20475,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770722,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171646
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_4-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.4,
+        "screenDegree": 20
+      },
+      "id": "1-2_4-20",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936283.5806046,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770722,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171590
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/1-2_4-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 1,
+        "radius": 2.4,
+        "screenDegree": 25
+      },
+      "id": "1-2_4-25",
+      "rawAreaValues": [],
+      "geometryCount": 302,
+      "status": "ready",
+      "calculatedAt": 1796936335.7744675,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770722,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171590
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-1_8-5.glb.gz",
+      "feasiblePlaygroundArea": 31.04022629059496,
+      "parameters": {
+        "capacity": 2,
+        "radius": 1.8,
+        "screenDegree": 5
+      },
+      "id": "2-1_8-5",
+      "rawAreaValues": [
+        31.04022629059496
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936406.2133408,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476255,
+        -1.442687883175966e-17,
+        -13.729259377878016
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 183884
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-1_8-10.glb.gz",
+      "feasiblePlaygroundArea": 31.04022629059496,
+      "parameters": {
+        "capacity": 2,
+        "radius": 1.8,
+        "screenDegree": 10
+      },
+      "id": "2-1_8-10",
+      "rawAreaValues": [
+        31.04022629059496
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936476.33992,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476255,
+        -1.442687883175966e-17,
+        -13.729259377878016
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 183884
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-1_8-15.glb.gz",
+      "feasiblePlaygroundArea": 8.451514936980189,
+      "parameters": {
+        "capacity": 2,
+        "radius": 1.8,
+        "screenDegree": 15
+      },
+      "id": "2-1_8-15",
+      "rawAreaValues": [
+        8.451514936980189
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936545.7637253,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476255,
+        -1.442687883175966e-17,
+        -13.729259377878016
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 183884
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-1_8-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 1.8,
+        "screenDegree": 20
+      },
+      "id": "2-1_8-20",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936617.906845,
+      "areaWasNull": true,
+      "position": [
+        1.917148101476255,
+        -1.442687883175966e-17,
+        -13.729259377878016
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 183768
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-1_8-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 1.8,
+        "screenDegree": 25
+      },
+      "id": "2-1_8-25",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936688.9016342,
+      "areaWasNull": true,
+      "position": [
+        1.917148101476255,
+        -1.442687883175966e-17,
+        -13.729259377878016
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 183768
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2-5.glb.gz",
+      "feasiblePlaygroundArea": 27.883512158556155,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.0,
+        "screenDegree": 5
+      },
+      "id": "2-2-5",
+      "rawAreaValues": [
+        27.883512158556155
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936748.837349,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014761662,
+        0.0,
+        -13.729259377878087
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179524
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2-10.glb.gz",
+      "feasiblePlaygroundArea": 27.883512158556155,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.0,
+        "screenDegree": 10
+      },
+      "id": "2-2-10",
+      "rawAreaValues": [
+        27.883512158556155
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936809.2171555,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014761662,
+        0.0,
+        -13.729259377878087
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179524
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2-15.glb.gz",
+      "feasiblePlaygroundArea": 3.169584838201928,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.0,
+        "screenDegree": 15
+      },
+      "id": "2-2-15",
+      "rawAreaValues": [
+        3.169584838201928
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936871.126564,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014761662,
+        0.0,
+        -13.729259377878087
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179524
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.0,
+        "screenDegree": 20
+      },
+      "id": "2-2-20",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936931.6946335,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014761662,
+        0.0,
+        -13.729259377878087
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179408
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.0,
+        "screenDegree": 25
+      },
+      "id": "2-2-25",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796936992.0105972,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014761662,
+        0.0,
+        -13.729259377878087
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 179408
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_2-5.glb.gz",
+      "feasiblePlaygroundArea": 27.51284619081442,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.2,
+        "screenDegree": 5
+      },
+      "id": "2-2_2-5",
+      "rawAreaValues": [
+        27.51284619081442
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937051.3995132,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476072,
+        -1.561553822429994e-17,
+        -13.729259377878172
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178584
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_2-10.glb.gz",
+      "feasiblePlaygroundArea": 27.51284619081442,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.2,
+        "screenDegree": 10
+      },
+      "id": "2-2_2-10",
+      "rawAreaValues": [
+        27.51284619081442
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937109.4304352,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476072,
+        -1.561553822429994e-17,
+        -13.729259377878172
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178584
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_2-15.glb.gz",
+      "feasiblePlaygroundArea": 3.8499669627840127,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.2,
+        "screenDegree": 15
+      },
+      "id": "2-2_2-15",
+      "rawAreaValues": [
+        3.8499669627840127
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937167.2545395,
+      "areaWasNull": false,
+      "position": [
+        1.917148101476072,
+        -1.561553822429994e-17,
+        -13.729259377878172
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178584
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.2,
+        "screenDegree": 20
+      },
+      "id": "2-2_2-20",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937223.3787766,
+      "areaWasNull": true,
+      "position": [
+        1.917148101476072,
+        -1.561553822429994e-17,
+        -13.729259377878172
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178468
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.2,
+        "screenDegree": 25
+      },
+      "id": "2-2_2-25",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937280.3160172,
+      "areaWasNull": true,
+      "position": [
+        1.917148101476072,
+        -1.561553822429994e-17,
+        -13.729259377878172
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178468
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_4-5.glb.gz",
+      "feasiblePlaygroundArea": 23.878539389637588,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.4,
+        "screenDegree": 5
+      },
+      "id": "2-2_4-5",
+      "rawAreaValues": [
+        23.878539389637588
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937326.4309082,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014759797,
+        -1.442687935049185e-17,
+        -13.729259377878243
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 169654
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_4-10.glb.gz",
+      "feasiblePlaygroundArea": 23.878539389637588,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.4,
+        "screenDegree": 10
+      },
+      "id": "2-2_4-10",
+      "rawAreaValues": [
+        23.878539389637588
+      ],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937372.029953,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014759797,
+        -1.442687935049185e-17,
+        -13.729259377878243
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 169654
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_4-15.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.4,
+        "screenDegree": 15
+      },
+      "id": "2-2_4-15",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937417.6810913,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014759797,
+        -1.442687935049185e-17,
+        -13.729259377878243
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 169654
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_4-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.4,
+        "screenDegree": 20
+      },
+      "id": "2-2_4-20",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937462.6354523,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014759797,
+        -1.442687935049185e-17,
+        -13.729259377878243
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 169540
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/2-2_4-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 2,
+        "radius": 2.4,
+        "screenDegree": 25
+      },
+      "id": "2-2_4-25",
+      "rawAreaValues": [],
+      "geometryCount": 370,
+      "status": "ready",
+      "calculatedAt": 1796937506.0800018,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014759797,
+        -1.442687935049185e-17,
+        -13.729259377878243
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 169540
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-1_8-5.glb.gz",
+      "feasiblePlaygroundArea": 35.92331662332356,
+      "parameters": {
+        "capacity": 3,
+        "radius": 1.8,
+        "screenDegree": 5
+      },
+      "id": "3-1_8-5",
+      "rawAreaValues": [
+        35.92331662332356
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937572.8466187,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770864,
+        -1.4426878831756483e-17,
+        -13.729259377877291
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178388
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-1_8-10.glb.gz",
+      "feasiblePlaygroundArea": 35.92331662332356,
+      "parameters": {
+        "capacity": 3,
+        "radius": 1.8,
+        "screenDegree": 10
+      },
+      "id": "3-1_8-10",
+      "rawAreaValues": [
+        35.92331662332356
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937642.4164124,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770864,
+        -1.4426878831756483e-17,
+        -13.729259377877291
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178388
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-1_8-15.glb.gz",
+      "feasiblePlaygroundArea": 9.592458384581672,
+      "parameters": {
+        "capacity": 3,
+        "radius": 1.8,
+        "screenDegree": 15
+      },
+      "id": "3-1_8-15",
+      "rawAreaValues": [
+        9.592458384581672
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796935240.963005,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770864,
+        -1.4426878831756483e-17,
+        -13.729259377877291
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178388
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-1_8-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 1.8,
+        "screenDegree": 20
+      },
+      "id": "3-1_8-20",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937709.8394241,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770864,
+        -1.4426878831756483e-17,
+        -13.729259377877291
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178214
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-1_8-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 1.8,
+        "screenDegree": 25
+      },
+      "id": "3-1_8-25",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937776.5923615,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770864,
+        -1.4426878831756483e-17,
+        -13.729259377877291
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 178214
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2-5.glb.gz",
+      "feasiblePlaygroundArea": 33.899822301050754,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.0,
+        "screenDegree": 5
+      },
+      "id": "3-2-5",
+      "rawAreaValues": [
+        33.899822301050754
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937838.218216,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 174588
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2-10.glb.gz",
+      "feasiblePlaygroundArea": 33.899822301050754,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.0,
+        "screenDegree": 10
+      },
+      "id": "3-2-10",
+      "rawAreaValues": [
+        33.899822301050754
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937899.8339233,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 174588
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2-15.glb.gz",
+      "feasiblePlaygroundArea": 7.144697380648502,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.0,
+        "screenDegree": 15
+      },
+      "id": "3-2-15",
+      "rawAreaValues": [
+        7.144697380648502
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796937961.8550644,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 174588
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.0,
+        "screenDegree": 20
+      },
+      "id": "3-2-20",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938027.7430496,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 174416
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.0,
+        "screenDegree": 25
+      },
+      "id": "3-2-25",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938092.6205444,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 174416
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_2-5.glb.gz",
+      "feasiblePlaygroundArea": 32.89126951515506,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.2,
+        "screenDegree": 5
+      },
+      "id": "3-2_2-5",
+      "rawAreaValues": [
+        32.89126951515506
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938147.9126663,
+      "areaWasNull": false,
+      "position": [
+        1.917148101477074,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170756
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_2-10.glb.gz",
+      "feasiblePlaygroundArea": 32.89126951515506,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.2,
+        "screenDegree": 10
+      },
+      "id": "3-2_2-10",
+      "rawAreaValues": [
+        32.89126951515506
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938201.3529587,
+      "areaWasNull": false,
+      "position": [
+        1.917148101477074,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170758
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_2-15.glb.gz",
+      "feasiblePlaygroundArea": 3.8742907722041595,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.2,
+        "screenDegree": 15
+      },
+      "id": "3-2_2-15",
+      "rawAreaValues": [
+        3.8742907722041595
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938254.6195602,
+      "areaWasNull": false,
+      "position": [
+        1.917148101477074,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170756
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_2-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.2,
+        "screenDegree": 20
+      },
+      "id": "3-2_2-20",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938307.8239365,
+      "areaWasNull": true,
+      "position": [
+        1.917148101477074,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170586
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_2-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.2,
+        "screenDegree": 25
+      },
+      "id": "3-2_2-25",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938361.025856,
+      "areaWasNull": true,
+      "position": [
+        1.917148101477074,
+        0.0,
+        -13.72925937787732
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170586
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_4-5.glb.gz",
+      "feasiblePlaygroundArea": 32.22508717128164,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.4,
+        "screenDegree": 5
+      },
+      "id": "3-2_4-5",
+      "rawAreaValues": [
+        32.22508717128164
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938414.280548,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171152
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_4-10.glb.gz",
+      "feasiblePlaygroundArea": 32.22508717128164,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.4,
+        "screenDegree": 10
+      },
+      "id": "3-2_4-10",
+      "rawAreaValues": [
+        32.22508717128164
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938468.6707687,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171152
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_4-15.glb.gz",
+      "feasiblePlaygroundArea": 0.6071958116111307,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.4,
+        "screenDegree": 15
+      },
+      "id": "3-2_4-15",
+      "rawAreaValues": [
+        0.6071958116111307
+      ],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938521.5842667,
+      "areaWasNull": false,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc"
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 171150
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_4-20.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.4,
+        "screenDegree": 20
+      },
+      "id": "3-2_4-20",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938574.579216,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170980
+      }
+    },
+    {
+      "model": "/datasets/approach2/models/3-2_4-25.glb.gz",
+      "feasiblePlaygroundArea": 0,
+      "parameters": {
+        "capacity": 3,
+        "radius": 2.4,
+        "screenDegree": 25
+      },
+      "id": "3-2_4-25",
+      "rawAreaValues": [],
+      "geometryCount": 438,
+      "status": "ready",
+      "calculatedAt": 1796938628.1585693,
+      "areaWasNull": true,
+      "position": [
+        1.9171481014770793,
+        0.0,
+        -13.729259377877305
+      ],
+      "source": "APPROACH 2.gh",
+      "audit": {
+        "pavilionComponent": "b89e55c6-b69a-42a2-9805-4c5db98a259f",
+        "warnings": [
+          "Circular Arc: Data conversion failed from Curve to Arc",
+          "Delaunay Mesh: Insufficient points for triangulation. You need at least 3."
+        ],
+        "sliders": {
+          "radius": "2de714dc-a215-4279-b4ae-56e1fa1c516e",
+          "screenDegree": "d42ce7bd-a486-4d3b-a147-c028a28e01ff",
+          "capacity": "77774b2b-e8ff-478e-9bc3-9658ea649e7c"
+        },
+        "areaComponent": "e1dfcaf0-4782-453d-953b-df8a848a8401"
+      },
+      "displayMesh": {
+        "maximumSimplificationErrorMeters": 0.003,
+        "coordinateRoundingMeters": 0.001,
+        "triangles": 170980
+      }
+    }
+  ],
+  "failed": [],
+  "surroundings": {
+    "origin": [
+      7.676157061668252,
+      42.94173301133731,
+      0.0
+    ],
+    "source": "SITE.3dm",
+    "vertices": 139716,
+    "materials": 8,
+    "skippedCurves": 7,
+    "siteCamera": {
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "distance": 150
+    },
+    "model": "/datasets/approach1/models/site-context.glb.gz",
+    "samplePositions": {
+      "42": [
+        1.3447123022285004,
+        0.0,
+        7.350928989575415
+      ],
+      "12": [
+        -3.8605908198282712,
+        0.0,
+        15.113483817452227
+      ],
+      "48": [
+        0.00350541115923253,
+        0.0,
+        -20.026016344476986
+      ],
+      "19": [
+        -10.691330578565896,
+        0.0,
+        -25.82988897797268
+      ],
+      "22": [
+        2.5952404681288614,
+        0.0,
+        25.844371071265066
+      ],
+      "6": [
+        -9.393177558548912,
+        0.0,
+        -8.405116420816128
+      ],
+      "0": [
+        -0.21874069769753834,
+        0.0,
+        21.63684313852904
+      ],
+      "3": [
+        8.522007463221115,
+        0.0,
+        35.45098529511353
+      ],
+      "2": [
+        3.2109273638630436,
+        0.0,
+        -4.961457260171052
+      ],
+      "9": [
+        0.13447788618840217,
+        0.0,
+        31.902855209061332
+      ]
+    },
+    "triangles": 230637,
+    "objects": 602
+  },
+  "repositoryUrl": "https://github.com/callistafch/privacy-without-isolation/tree/main/public/datasets/approach2"
+}

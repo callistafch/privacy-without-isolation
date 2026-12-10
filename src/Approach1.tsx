@@ -1,10 +1,11 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Button } from './components/ui/button';
+import type {SiteContext} from './gltfContext';
 const PavilionViewer=lazy(()=>import('./PavilionViewer'));
 
 type Parameters = {samplePosition:number;platformHeight:number;platformRadius:number;wallHeight:number};
-type Iteration = {id:string;parameters:Parameters;areas:{playground:number;restricted:number;safe:number};images:{pavilion:string;site:string};model?:string;calculatedAt:number;source:string};
-type Dataset = {schemaVersion:number;iterations:Iteration[];failed?:{parameters:Parameters;error:string}[];totalCombinations?:number;complete?:boolean;repositoryUrl?:string};
+type Iteration = {id:string;parameters:Parameters;areas:{playground:number;restricted:number;safe:number};images:{site:string};model:string;calculatedAt:number;source:string};
+type Dataset = {schemaVersion:number;iterations:Iteration[];surroundings:SiteContext;failed?:{parameters:Parameters;error:string}[];totalCombinations?:number;complete?:boolean;repositoryUrl?:string};
 const samplePositions=[0,2,3,6,9,12,19,22,42,48];
 const controls:{key:keyof Parameters;label:string;unit:string;min:number;max:number;step:number}[]=[
  {key:'samplePosition',label:'Sample Position',unit:'',min:0,max:48,step:1},
@@ -16,9 +17,10 @@ const defaults:Parameters={samplePosition:9,platformHeight:2,platformRadius:2,wa
 const historyKey='privacy-approach1-dataset-history-requested-grid-v2';
 function validateDataset(value:Dataset):Dataset {
  if(value.schemaVersion!==1||!Array.isArray(value.iterations)||!value.iterations.length)throw new Error('No saved iterations are available.');
+ if(!value.surroundings?.model||!samplePositions.every(i=>value.surroundings.samplePositions?.[i]?.length===3&&value.surroundings.samplePositions[i].every(Number.isFinite)))throw new Error('The shared site surroundings are incomplete.');
  const seen=new Set<string>();
  for(const row of value.iterations){
-  if(!row.id||seen.has(row.id)||!controls.every(c=>Number.isFinite(row.parameters?.[c.key]))||!['playground','restricted','safe'].every(key=>Number.isFinite(row.areas?.[key as keyof Iteration['areas']]))||!row.images?.pavilion||!row.images?.site)throw new Error('The iteration dataset is incomplete.');
+  if(!row.id||seen.has(row.id)||!controls.every(c=>Number.isFinite(row.parameters?.[c.key]))||!['playground','restricted','safe'].every(key=>Number.isFinite(row.areas?.[key as keyof Iteration['areas']]))||!row.model||!row.images?.site)throw new Error('The iteration dataset is incomplete.');
   seen.add(row.id);
  }
  return value;
@@ -57,7 +59,7 @@ export default function Approach1(){
   const current=++serial.current;
   let cancelled=false;
   setLoading(true);setError('');
-  Promise.all([preload(selected.images.pavilion),preload(selected.images.site)]).then(()=>{
+  preload(selected.images.site).then(()=>{
    if(cancelled||current!==serial.current)return;
    setDisplayed(selected);setLoading(false);
    setHistory(previous=>{const next=[...previous.filter(id=>id!==selected.id),selected.id].slice(-100);try{localStorage.setItem(historyKey,JSON.stringify(next));}catch{/* Viewing remains available without browser storage. */}return next;});
@@ -90,7 +92,8 @@ export default function Approach1(){
  return <article className="approach-one" aria-label="Approach 1 parametric study">
   <div className="approach-workspace">
    <div className="rhino-views" aria-busy={loading}>
-    {(['pavilion','site'] as const).map(view=><figure key={view}>{displayed?(view==='pavilion'&&displayed.model?<Suspense fallback={<img src={displayed.images.pavilion} alt="Loading rotatable pavilion"/>}><PavilionViewer key={displayed.id} model={displayed.model} poster={displayed.images.pavilion} iteration={iterationNumber}/></Suspense>:<img src={displayed.images[view]} alt={view==='pavilion'?'Calculated pavilion perspective for saved iteration '+iterationNumber:'Calculated site top view for saved iteration '+iterationNumber}/>):<div className={'dataset-view-placeholder '+view}>{error?'Viewport unavailable':'Loading saved viewport…'}</div>}<figcaption>{view==='pavilion'?'Pavilion perspective':'Site top view'}{displayed?' · iteration '+iterationNumber:''}{loading&&displayed?' · loading selection…':''}</figcaption></figure>)}
+    <figure>{displayed&&dataset?<Suspense fallback={<div className="dataset-view-placeholder pavilion">Loading interactive 3D site…</div>}><PavilionViewer key={displayed.id} model={displayed.model} context={dataset.surroundings} position={dataset.surroundings.samplePositions[displayed.parameters.samplePosition]} height={displayed.parameters.platformHeight} radius={displayed.parameters.platformRadius} iteration={iterationNumber}/></Suspense>:<div className="dataset-view-placeholder pavilion">{error?'3D view unavailable':'Loading interactive 3D site…'}</div>}<figcaption>Pavilion and surroundings{displayed?' · iteration '+iterationNumber:''}{loading&&displayed?' · loading selection…':''}</figcaption></figure>
+    <figure>{displayed?<img src={displayed.images.site} alt={'Calculated site top view for saved iteration '+iterationNumber}/>:<div className="dataset-view-placeholder site">{error?'Top view unavailable':'Loading site top view…'}</div>}<figcaption>Site top view{displayed?' · iteration '+iterationNumber:''}</figcaption></figure>
    </div>
    <aside className="parameter-panel">
     <section aria-labelledby="parameters-title">

@@ -97,11 +97,10 @@ def solve(job):
  perspective.ActiveViewport.SetCameraLocations(target,camera)
  perspective.ActiveViewport.ChangeToPerspectiveProjection(True,35)
  rhdoc.Views.Redraw()
- pavilion=capture(perspective,1280,700)
  # Site framing comes from the model's Top view, preserving its authored orientation.
  rhdoc.Views.Redraw()
  site=capture(top,1280,400)
- return {"id":job["id"],"parameters":p,"areas":areas,"images":{"pavilion":pavilion,"site":site},"calculatedAt":time.time(),"source":"APPROACH 1.gh","model":model}
+ return {"id":job["id"],"parameters":p,"areas":areas,"images":{"site":site},"calculatedAt":time.time(),"source":"APPROACH 1.gh","model":model}
 busy=False
 def tick(sender,args):
  global busy

@@ -55,7 +55,6 @@
         "safe": 158.01594414976915
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-1-1.glb.gz",
@@ -77,7 +76,6 @@
         "safe": 1892.0839708921058
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-1-1_2.glb.gz",
@@ -99,7 +97,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-1_5-0_8.glb.gz",
@@ -121,7 +118,6 @@
         "safe": 366.6836849112057
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-1_5-1.glb.gz",
@@ -143,7 +139,6 @@
         "safe": 1608.9861435661587
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-1_5-1_2.glb.gz",
@@ -165,7 +160,6 @@
         "safe": 17.2858651084667
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2-0_8.glb.gz",
@@ -187,7 +181,6 @@
         "safe": 621.073302463365
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2-1.glb.gz",
@@ -209,7 +202,6 @@
         "safe": 1449.723853944057
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2-1_2.glb.gz",
@@ -231,7 +223,6 @@
         "safe": 26.062352562605746
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2_5-0_8.glb.gz",
@@ -253,7 +244,6 @@
         "safe": 493.3185400865231
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2_5-1.glb.gz",
@@ -275,7 +265,6 @@
         "safe": 1268.3111689565956
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-2_5-1_2.glb.gz",
@@ -297,7 +286,6 @@
         "safe": 43.70235762572328
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-3-0_8.glb.gz",
@@ -319,7 +307,6 @@
         "safe": 571.3057539976264
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-3-1.glb.gz",
@@ -341,7 +328,6 @@
         "safe": 1124.7541050633106
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1-3-1_2.glb.gz",
@@ -363,7 +349,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1-0_8.glb.gz",
@@ -385,7 +370,6 @@
         "safe": 449.75756229519715
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1-1.glb.gz",
@@ -407,7 +391,6 @@
         "safe": 1535.2463032830549
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1-1_2.glb.gz",
@@ -429,7 +412,6 @@
         "safe": 42.41150134684361
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1_5-0_8.glb.gz",
@@ -451,7 +433,6 @@
         "safe": 877.2507197938128
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1_5-1.glb.gz",
@@ -473,7 +454,6 @@
         "safe": 1343.3942378558822
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-1_5-1_2.glb.gz",
@@ -495,7 +475,6 @@
         "safe": 100.9196354789479
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2-0_8.glb.gz",
@@ -517,7 +496,6 @@
         "safe": 765.2507219896934
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2-1.glb.gz",
@@ -539,7 +517,6 @@
         "safe": 1141.3510382743123
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2-1_2.glb.gz",
@@ -561,7 +538,6 @@
         "safe": 130.19279620915458
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2_5-0_8.glb.gz",
@@ -583,7 +559,6 @@
         "safe": 761.0142206342953
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2_5-1.glb.gz",
@@ -605,7 +580,6 @@
         "safe": 924.5871824242927
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-2_5-1_2.glb.gz",
@@ -627,7 +601,6 @@
         "safe": 181.55084905781803
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-3-0_8.glb.gz",
@@ -649,7 +622,6 @@
         "safe": 758.595201028779
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-3-1.glb.gz",
@@ -671,7 +643,6 @@
         "safe": 773.6813963358974
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-1_5-3-1_2.glb.gz",
@@ -693,7 +664,6 @@
         "safe": 81.24445846545092
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1-0_8.glb.gz",
@@ -715,7 +685,6 @@
         "safe": 763.9975688001217
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1-1.glb.gz",
@@ -737,7 +706,6 @@
         "safe": 1330.683055836895
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1-1_2.glb.gz",
@@ -759,7 +727,6 @@
         "safe": 327.2141496327037
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1_5-0_8.glb.gz",
@@ -781,7 +748,6 @@
         "safe": 785.0249198832058
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1_5-1.glb.gz",
@@ -803,7 +769,6 @@
         "safe": 1073.7850299523213
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-1_5-1_2.glb.gz",
@@ -825,7 +790,6 @@
         "safe": 235.4705907888124
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2-0_8.glb.gz",
@@ -847,7 +811,6 @@
         "safe": 807.6627626444911
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2-1.glb.gz",
@@ -869,7 +832,6 @@
         "safe": 850.1915009700664
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2-1_2.glb.gz",
@@ -891,7 +853,6 @@
         "safe": 283.1807079705828
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2_5-0_8.glb.gz",
@@ -913,7 +874,6 @@
         "safe": 795.7186265128296
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2_5-1.glb.gz",
@@ -935,7 +895,6 @@
         "safe": 659.5837151077455
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-2_5-1_2.glb.gz",
@@ -957,7 +916,6 @@
         "safe": 345.5650244339786
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-3-0_8.glb.gz",
@@ -979,7 +937,6 @@
         "safe": 855.0714304866539
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-3-1.glb.gz",
@@ -1001,7 +958,6 @@
         "safe": 622.7457649417008
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2-3-1_2.glb.gz",
@@ -1023,7 +979,6 @@
         "safe": 228.7485447291205
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1-0_8.glb.gz",
@@ -1045,7 +1000,6 @@
         "safe": 977.0100234948449
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1-1.glb.gz",
@@ -1067,7 +1021,6 @@
         "safe": 1145.3472316700534
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1-1_2.glb.gz",
@@ -1089,7 +1042,6 @@
         "safe": 510.5244849385232
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1_5-0_8.glb.gz",
@@ -1111,7 +1063,6 @@
         "safe": 844.6574829985237
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1_5-1.glb.gz",
@@ -1133,7 +1084,6 @@
         "safe": 871.4311207177514
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-1_5-1_2.glb.gz",
@@ -1155,7 +1105,6 @@
         "safe": 328.7430847624744
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2-0_8.glb.gz",
@@ -1177,7 +1126,6 @@
         "safe": 810.9413483759654
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2-1.glb.gz",
@@ -1199,7 +1147,6 @@
         "safe": 626.9961014081277
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2-1_2.glb.gz",
@@ -1221,7 +1168,6 @@
         "safe": 380.44208986941345
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2_5-0_8.glb.gz",
@@ -1243,7 +1189,6 @@
         "safe": 831.7839244567015
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2_5-1.glb.gz",
@@ -1265,7 +1210,6 @@
         "safe": 532.1327968715876
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-2_5-1_2.glb.gz",
@@ -1287,7 +1231,6 @@
         "safe": 382.831817240273
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-3-0_8.glb.gz",
@@ -1309,7 +1252,6 @@
         "safe": 734.0410495930445
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-3-1.glb.gz",
@@ -1331,7 +1273,6 @@
         "safe": 438.8240307908011
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-2_5-3-1_2.glb.gz",
@@ -1353,7 +1294,6 @@
         "safe": 324.52009452327655
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1-0_8.glb.gz",
@@ -1375,7 +1315,6 @@
         "safe": 779.8632174273913
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1-1.glb.gz",
@@ -1397,7 +1336,6 @@
         "safe": 1006.1306535260426
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1-1_2.glb.gz",
@@ -1419,7 +1357,6 @@
         "safe": 296.70921051338485
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1_5-0_8.glb.gz",
@@ -1441,7 +1378,6 @@
         "safe": 815.6037661992456
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1_5-1.glb.gz",
@@ -1463,7 +1399,6 @@
         "safe": 712.1371388980468
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-1_5-1_2.glb.gz",
@@ -1485,7 +1420,6 @@
         "safe": 411.08899157131737
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2-0_8.glb.gz",
@@ -1507,7 +1441,6 @@
         "safe": 875.6380983949863
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2-1.glb.gz",
@@ -1529,7 +1462,6 @@
         "safe": 557.9873144085387
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2-1_2.glb.gz",
@@ -1551,7 +1483,6 @@
         "safe": 404.8037479873241
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2_5-0_8.glb.gz",
@@ -1573,7 +1504,6 @@
         "safe": 726.2743060136955
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2_5-1.glb.gz",
@@ -1595,7 +1525,6 @@
         "safe": 442.8529764140448
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-2_5-1_2.glb.gz",
@@ -1617,7 +1546,6 @@
         "safe": 373.36794920969305
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/0-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-3-0_8.glb.gz",
@@ -1639,7 +1567,6 @@
         "safe": 597.9709230181761
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/0-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-3-1.glb.gz",
@@ -1661,7 +1588,6 @@
         "safe": 338.32194455159424
       },
       "images": {
-        "pavilion": "/datasets/approach1/0-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/0-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/0-3-3-1_2.glb.gz",
@@ -1683,7 +1609,6 @@
         "safe": 163.45829846039064
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-1-1.glb.gz",
@@ -1705,7 +1630,6 @@
         "safe": 11.48754193563289
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-1_5-0_8.glb.gz",
@@ -1727,7 +1651,6 @@
         "safe": 200.92206906496682
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-1_5-1.glb.gz",
@@ -1749,7 +1672,6 @@
         "safe": 17.99868559642793
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-2-0_8.glb.gz",
@@ -1771,7 +1693,6 @@
         "safe": 270.86313273190916
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-2-1.glb.gz",
@@ -1793,7 +1714,6 @@
         "safe": 18.72805238549588
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-2_5-0_8.glb.gz",
@@ -1815,7 +1735,6 @@
         "safe": 362.6408300858999
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-2_5-1.glb.gz",
@@ -1837,7 +1756,6 @@
         "safe": 1153.271650938483
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-2_5-1_2.glb.gz",
@@ -1859,7 +1777,6 @@
         "safe": 43.14208611773609
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-3-0_8.glb.gz",
@@ -1881,7 +1798,6 @@
         "safe": 494.680850071391
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-3-1.glb.gz",
@@ -1903,7 +1819,6 @@
         "safe": 1029.7868667459675
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1-3-1_2.glb.gz",
@@ -1925,7 +1840,6 @@
         "safe": 26.626072093121465
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-1-0_8.glb.gz",
@@ -1947,7 +1861,6 @@
         "safe": 390.95137564176423
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-1-1.glb.gz",
@@ -1969,7 +1882,6 @@
         "safe": 33.09535195521194
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-1_5-0_8.glb.gz",
@@ -1991,7 +1903,6 @@
         "safe": 482.3929691940688
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-1_5-1.glb.gz",
@@ -2013,7 +1924,6 @@
         "safe": 1099.0773640095222
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-1_5-1_2.glb.gz",
@@ -2035,7 +1945,6 @@
         "safe": 77.11548457149536
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2-0_8.glb.gz",
@@ -2057,7 +1966,6 @@
         "safe": 676.9096492447817
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2-1.glb.gz",
@@ -2079,7 +1987,6 @@
         "safe": 923.3924450062576
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2-1_2.glb.gz",
@@ -2101,7 +2008,6 @@
         "safe": 108.77021186576852
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2_5-0_8.glb.gz",
@@ -2123,7 +2029,6 @@
         "safe": 852.678217025989
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2_5-1.glb.gz",
@@ -2145,7 +2050,6 @@
         "safe": 751.3473256090542
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-2_5-1_2.glb.gz",
@@ -2167,7 +2071,6 @@
         "safe": 127.82863372223942
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-3-0_8.glb.gz",
@@ -2189,7 +2092,6 @@
         "safe": 895.5885629698488
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-3-1.glb.gz",
@@ -2211,7 +2113,6 @@
         "safe": 583.0926523516854
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-1_5-3-1_2.glb.gz",
@@ -2233,7 +2134,6 @@
         "safe": 74.9533990123389
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1-0_8.glb.gz",
@@ -2255,7 +2155,6 @@
         "safe": 472.9132579773907
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1-1.glb.gz",
@@ -2277,7 +2176,6 @@
         "safe": 1084.7043083203032
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1-1_2.glb.gz",
@@ -2299,7 +2197,6 @@
         "safe": 128.86544976173096
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1_5-0_8.glb.gz",
@@ -2321,7 +2218,6 @@
         "safe": 749.5402379631793
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1_5-1.glb.gz",
@@ -2343,7 +2239,6 @@
         "safe": 916.3815334959551
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-1_5-1_2.glb.gz",
@@ -2365,7 +2260,6 @@
         "safe": 174.03548990885088
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2-0_8.glb.gz",
@@ -2387,7 +2281,6 @@
         "safe": 911.6413465410495
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2-1.glb.gz",
@@ -2409,7 +2302,6 @@
         "safe": 717.8995782224755
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2-1_2.glb.gz",
@@ -2431,7 +2323,6 @@
         "safe": 214.6516171836511
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2_5-0_8.glb.gz",
@@ -2453,7 +2344,6 @@
         "safe": 887.2584348048166
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2_5-1.glb.gz",
@@ -2475,7 +2365,6 @@
         "safe": 492.1560966249815
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-2_5-1_2.glb.gz",
@@ -2497,7 +2386,6 @@
         "safe": 296.246731007111
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-3-0_8.glb.gz",
@@ -2519,7 +2407,6 @@
         "safe": 836.5708995239883
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-3-1.glb.gz",
@@ -2541,7 +2428,6 @@
         "safe": 367.3669073443637
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2-3-1_2.glb.gz",
@@ -2563,7 +2449,6 @@
         "safe": 82.05698913365602
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1-0_8.glb.gz",
@@ -2585,7 +2470,6 @@
         "safe": 642.7771778397342
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1-1.glb.gz",
@@ -2607,7 +2491,6 @@
         "safe": 914.9024836085456
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1-1_2.glb.gz",
@@ -2629,7 +2512,6 @@
         "safe": 165.3114717132786
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1_5-0_8.glb.gz",
@@ -2651,7 +2533,6 @@
         "safe": 859.9814078828491
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1_5-1.glb.gz",
@@ -2673,7 +2554,6 @@
         "safe": 714.8726014467458
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-1_5-1_2.glb.gz",
@@ -2695,7 +2575,6 @@
         "safe": 211.19891121384688
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2-0_8.glb.gz",
@@ -2717,7 +2596,6 @@
         "safe": 806.3316256909778
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2-1.glb.gz",
@@ -2739,7 +2617,6 @@
         "safe": 439.2784300079461
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2-1_2.glb.gz",
@@ -2761,7 +2638,6 @@
         "safe": 354.58246611908453
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2_5-0_8.glb.gz",
@@ -2783,7 +2659,6 @@
         "safe": 742.3127023759404
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2_5-1.glb.gz",
@@ -2805,7 +2680,6 @@
         "safe": 286.6886813812482
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-2_5-1_2.glb.gz",
@@ -2827,7 +2701,6 @@
         "safe": 429.9864603505441
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-3-0_8.glb.gz",
@@ -2849,7 +2722,6 @@
         "safe": 568.8022313327333
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-3-1.glb.gz",
@@ -2871,7 +2743,6 @@
         "safe": 152.529088946491
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-2_5-3-1_2.glb.gz",
@@ -2893,7 +2764,6 @@
         "safe": 125.44546507139607
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1-0_8.glb.gz",
@@ -2915,7 +2785,6 @@
         "safe": 720.367968418099
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1-1.glb.gz",
@@ -2937,7 +2806,6 @@
         "safe": 743.5968816773138
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1-1_2.glb.gz",
@@ -2959,7 +2827,6 @@
         "safe": 203.4053111373633
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1_5-0_8.glb.gz",
@@ -2981,7 +2848,6 @@
         "safe": 792.763154939922
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1_5-1.glb.gz",
@@ -3003,7 +2869,6 @@
         "safe": 476.3362724765826
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-1_5-1_2.glb.gz",
@@ -3025,7 +2890,6 @@
         "safe": 345.27707619591337
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2-0_8.glb.gz",
@@ -3047,7 +2911,6 @@
         "safe": 689.119501064321
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2-1.glb.gz",
@@ -3069,7 +2932,6 @@
         "safe": 295.8614900615871
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2-1_2.glb.gz",
@@ -3091,7 +2953,6 @@
         "safe": 383.6071106325879
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2_5-0_8.glb.gz",
@@ -3113,7 +2974,6 @@
         "safe": 483.40485603438987
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2_5-1.glb.gz",
@@ -3135,7 +2995,6 @@
         "safe": 83.40895370755955
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-2_5-1_2.glb.gz",
@@ -3157,7 +3016,6 @@
         "safe": 437.4628220660099
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/2-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-3-0_8.glb.gz",
@@ -3179,7 +3037,6 @@
         "safe": 359.4799072577566
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/2-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-3-1.glb.gz",
@@ -3201,7 +3058,6 @@
         "safe": 39.896057864573145
       },
       "images": {
-        "pavilion": "/datasets/approach1/2-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/2-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/2-3-3-1_2.glb.gz",
@@ -3223,7 +3079,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-1-0_8.glb.gz",
@@ -3245,7 +3100,6 @@
         "safe": 95.17804633988229
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-1-1.glb.gz",
@@ -3267,7 +3121,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-1_5-0_8.glb.gz",
@@ -3289,7 +3142,6 @@
         "safe": 138.27365376219862
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-1_5-1.glb.gz",
@@ -3311,7 +3163,6 @@
         "safe": 183.04781197562735
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-2-1.glb.gz",
@@ -3333,7 +3184,6 @@
         "safe": 1332.2124224130105
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-2-1_2.glb.gz",
@@ -3355,7 +3205,6 @@
         "safe": 20.87040859463743
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-2_5-0_8.glb.gz",
@@ -3377,7 +3226,6 @@
         "safe": 251.4536030856107
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-2_5-1.glb.gz",
@@ -3399,7 +3247,6 @@
         "safe": 1254.4784179016235
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-2_5-1_2.glb.gz",
@@ -3421,7 +3268,6 @@
         "safe": 34.05463996416145
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-3-0_8.glb.gz",
@@ -3443,7 +3289,6 @@
         "safe": 336.05699628236687
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-3-1.glb.gz",
@@ -3465,7 +3310,6 @@
         "safe": 1165.9748205307365
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1-3-1_2.glb.gz",
@@ -3487,7 +3331,6 @@
         "safe": 11.368946045957854
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1-0_8.glb.gz",
@@ -3509,7 +3352,6 @@
         "safe": 224.5328504538438
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1-1.glb.gz",
@@ -3531,7 +3373,6 @@
         "safe": 1307.7274951693723
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1-1_2.glb.gz",
@@ -3553,7 +3394,6 @@
         "safe": 18.901454848272238
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1_5-0_8.glb.gz",
@@ -3575,7 +3415,6 @@
         "safe": 344.0628123513178
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1_5-1.glb.gz",
@@ -3597,7 +3436,6 @@
         "safe": 1213.7627445170115
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-1_5-1_2.glb.gz",
@@ -3619,7 +3457,6 @@
         "safe": 76.3615261128494
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2-0_8.glb.gz",
@@ -3641,7 +3478,6 @@
         "safe": 480.926816026083
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2-1.glb.gz",
@@ -3663,7 +3499,6 @@
         "safe": 1102.7756370467268
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2-1_2.glb.gz",
@@ -3685,7 +3520,6 @@
         "safe": 74.12665115723374
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2_5-0_8.glb.gz",
@@ -3707,7 +3541,6 @@
         "safe": 581.4540916967604
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2_5-1.glb.gz",
@@ -3729,7 +3562,6 @@
         "safe": 970.6712063290274
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-2_5-1_2.glb.gz",
@@ -3751,7 +3583,6 @@
         "safe": 109.8428891195805
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-3-0_8.glb.gz",
@@ -3773,7 +3604,6 @@
         "safe": 650.4641375975667
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-3-1.glb.gz",
@@ -3795,7 +3625,6 @@
         "safe": 873.0552464023535
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-1_5-3-1_2.glb.gz",
@@ -3817,7 +3646,6 @@
         "safe": 41.697284803083136
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1-0_8.glb.gz",
@@ -3839,7 +3667,6 @@
         "safe": 356.0223889686952
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1-1.glb.gz",
@@ -3861,7 +3688,6 @@
         "safe": 1163.9761778083966
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1-1_2.glb.gz",
@@ -3883,7 +3709,6 @@
         "safe": 112.47920801660234
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1_5-0_8.glb.gz",
@@ -3905,7 +3730,6 @@
         "safe": 513.0574801198619
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1_5-1.glb.gz",
@@ -3927,7 +3751,6 @@
         "safe": 1046.8316112806808
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-1_5-1_2.glb.gz",
@@ -3949,7 +3772,6 @@
         "safe": 117.75073375155071
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2-0_8.glb.gz",
@@ -3971,7 +3793,6 @@
         "safe": 652.9146699985483
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2-1.glb.gz",
@@ -3993,7 +3814,6 @@
         "safe": 889.6796408746966
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2-1_2.glb.gz",
@@ -4015,7 +3835,6 @@
         "safe": 172.57127773696297
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2_5-0_8.glb.gz",
@@ -4037,7 +3856,6 @@
         "safe": 719.7701192700059
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2_5-1.glb.gz",
@@ -4059,7 +3877,6 @@
         "safe": 767.6637732722494
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-2_5-1_2.glb.gz",
@@ -4081,7 +3898,6 @@
         "safe": 215.42329759200246
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-3-0_8.glb.gz",
@@ -4103,7 +3919,6 @@
         "safe": 780.2731233954336
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-3-1.glb.gz",
@@ -4125,7 +3940,6 @@
         "safe": 653.706466441568
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2-3-1_2.glb.gz",
@@ -4147,7 +3961,6 @@
         "safe": 72.73229200959322
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1-0_8.glb.gz",
@@ -4169,7 +3982,6 @@
         "safe": 458.58129679926293
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1-1.glb.gz",
@@ -4191,7 +4003,6 @@
         "safe": 1051.0776241305955
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1-1_2.glb.gz",
@@ -4213,7 +4024,6 @@
         "safe": 108.92542426652945
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1_5-0_8.glb.gz",
@@ -4235,7 +4045,6 @@
         "safe": 630.8585408605492
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1_5-1.glb.gz",
@@ -4257,7 +4066,6 @@
         "safe": 883.1438424368105
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-1_5-1_2.glb.gz",
@@ -4279,7 +4087,6 @@
         "safe": 185.9573079944258
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2-0_8.glb.gz",
@@ -4301,7 +4108,6 @@
         "safe": 770.0721415554276
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2-1.glb.gz",
@@ -4323,7 +4129,6 @@
         "safe": 725.5414015565227
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2-1_2.glb.gz",
@@ -4345,7 +4150,6 @@
         "safe": 264.3420710208136
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2_5-0_8.glb.gz",
@@ -4367,7 +4171,6 @@
         "safe": 799.4386291754402
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2_5-1.glb.gz",
@@ -4389,7 +4192,6 @@
         "safe": 600.6591645809503
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-2_5-1_2.glb.gz",
@@ -4411,7 +4213,6 @@
         "safe": 287.56658747108196
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-3-0_8.glb.gz",
@@ -4433,7 +4234,6 @@
         "safe": 764.2080773111776
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-3-1.glb.gz",
@@ -4455,7 +4255,6 @@
         "safe": 470.72304439916104
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-2_5-3-1_2.glb.gz",
@@ -4477,7 +4276,6 @@
         "safe": 85.94579418315905
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1-0_8.glb.gz",
@@ -4499,7 +4297,6 @@
         "safe": 554.3744834793084
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1-1.glb.gz",
@@ -4521,7 +4318,6 @@
         "safe": 943.4823653164195
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1-1_2.glb.gz",
@@ -4543,7 +4339,6 @@
         "safe": 161.1318894787418
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1_5-0_8.glb.gz",
@@ -4565,7 +4360,6 @@
         "safe": 721.3182341081315
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1_5-1.glb.gz",
@@ -4587,7 +4381,6 @@
         "safe": 725.3155069501418
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-1_5-1_2.glb.gz",
@@ -4609,7 +4402,6 @@
         "safe": 253.29087293624823
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2-0_8.glb.gz",
@@ -4631,7 +4423,6 @@
         "safe": 757.9504118197949
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2-1.glb.gz",
@@ -4653,7 +4444,6 @@
         "safe": 560.4348889790421
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2-1_2.glb.gz",
@@ -4675,7 +4465,6 @@
         "safe": 321.1498682132325
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2_5-0_8.glb.gz",
@@ -4697,7 +4486,6 @@
         "safe": 719.6455038128057
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2_5-1.glb.gz",
@@ -4719,7 +4507,6 @@
         "safe": 454.86233115947135
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-2_5-1_2.glb.gz",
@@ -4741,7 +4528,6 @@
         "safe": 318.0695016116922
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/3-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-3-0_8.glb.gz",
@@ -4763,7 +4549,6 @@
         "safe": 628.8505023031381
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/3-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-3-1.glb.gz",
@@ -4785,7 +4570,6 @@
         "safe": 317.56124555250165
       },
       "images": {
-        "pavilion": "/datasets/approach1/3-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/3-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/3-3-3-1_2.glb.gz",
@@ -4807,7 +4591,6 @@
         "safe": 104.50195413699696
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-1-1.glb.gz",
@@ -4829,7 +4612,6 @@
         "safe": 1514.8299157337356
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-1-1_2.glb.gz",
@@ -4851,7 +4633,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-1_5-0_8.glb.gz",
@@ -4873,7 +4654,6 @@
         "safe": 182.9331430402375
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-1_5-1.glb.gz",
@@ -4895,7 +4675,6 @@
         "safe": 1382.9982712173946
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-1_5-1_2.glb.gz",
@@ -4917,7 +4696,6 @@
         "safe": 25.423640030233877
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2-0_8.glb.gz",
@@ -4939,7 +4717,6 @@
         "safe": 296.11623845851676
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2-1.glb.gz",
@@ -4961,7 +4738,6 @@
         "safe": 1286.1718291140023
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2-1_2.glb.gz",
@@ -4983,7 +4759,6 @@
         "safe": 25.423640030233877
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2_5-0_8.glb.gz",
@@ -5005,7 +4780,6 @@
         "safe": 384.13311404352737
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2_5-1.glb.gz",
@@ -5027,7 +4801,6 @@
         "safe": 1148.507807999223
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-2_5-1_2.glb.gz",
@@ -5049,7 +4822,6 @@
         "safe": 40.72860612103711
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-3-0_8.glb.gz",
@@ -5071,7 +4843,6 @@
         "safe": 522.5618886085915
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-3-1.glb.gz",
@@ -5093,7 +4864,6 @@
         "safe": 989.4191315878033
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1-3-1_2.glb.gz",
@@ -5115,7 +4885,6 @@
         "safe": 14.137167115614517
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1-0_8.glb.gz",
@@ -5137,7 +4906,6 @@
         "safe": 244.6379744641707
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1-1.glb.gz",
@@ -5159,7 +4927,6 @@
         "safe": 1242.6612102149818
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1-1_2.glb.gz",
@@ -5181,7 +4948,6 @@
         "safe": 25.991979227302316
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1_5-0_8.glb.gz",
@@ -5203,7 +4969,6 @@
         "safe": 514.0863255446956
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1_5-1.glb.gz",
@@ -5225,7 +4990,6 @@
         "safe": 1110.7822448088693
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-1_5-1_2.glb.gz",
@@ -5247,7 +5011,6 @@
         "safe": 71.9756011381767
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2-0_8.glb.gz",
@@ -5269,7 +5032,6 @@
         "safe": 681.6590053667477
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2-1.glb.gz",
@@ -5291,7 +5053,6 @@
         "safe": 943.9866329331669
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2-1_2.glb.gz",
@@ -5313,7 +5074,6 @@
         "safe": 107.31672137996406
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2_5-0_8.glb.gz",
@@ -5335,7 +5095,6 @@
         "safe": 771.8513020804239
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2_5-1.glb.gz",
@@ -5357,7 +5116,6 @@
         "safe": 735.7640374381156
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-2_5-1_2.glb.gz",
@@ -5379,7 +5137,6 @@
         "safe": 132.9196295672616
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-3-0_8.glb.gz",
@@ -5401,7 +5158,6 @@
         "safe": 775.0355972425006
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-3-1.glb.gz",
@@ -5423,7 +5179,6 @@
         "safe": 584.8793815073097
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-1_5-3-1_2.glb.gz",
@@ -5445,7 +5200,6 @@
         "safe": 60.31720259768395
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1-0_8.glb.gz",
@@ -5467,7 +5221,6 @@
         "safe": 464.71199122332735
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1-1.glb.gz",
@@ -5489,7 +5242,6 @@
         "safe": 1042.244541929729
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1-1_2.glb.gz",
@@ -5511,7 +5263,6 @@
         "safe": 102.45225182003716
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1_5-0_8.glb.gz",
@@ -5533,7 +5284,6 @@
         "safe": 711.8731092244976
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1_5-1.glb.gz",
@@ -5555,7 +5305,6 @@
         "safe": 851.6903488185083
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-1_5-1_2.glb.gz",
@@ -5577,7 +5326,6 @@
         "safe": 161.9688822344733
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2-0_8.glb.gz",
@@ -5599,7 +5347,6 @@
         "safe": 736.352168845522
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2-1.glb.gz",
@@ -5621,7 +5368,6 @@
         "safe": 648.8145420177312
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2-1_2.glb.gz",
@@ -5643,7 +5389,6 @@
         "safe": 222.0839834004345
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2_5-0_8.glb.gz",
@@ -5665,7 +5410,6 @@
         "safe": 722.1847581526878
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2_5-1.glb.gz",
@@ -5687,7 +5431,6 @@
         "safe": 456.1632989274181
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-2_5-1_2.glb.gz",
@@ -5709,7 +5452,6 @@
         "safe": 300.63377179370957
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/6-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-3-0_8.glb.gz",
@@ -5731,7 +5473,6 @@
         "safe": 721.910986304178
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/6-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-3-1.glb.gz",
@@ -5753,7 +5494,6 @@
         "safe": 363.84963780377916
       },
       "images": {
-        "pavilion": "/datasets/approach1/6-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/6-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/6-2-3-1_2.glb.gz",
@@ -5775,7 +5515,6 @@
         "safe": 159.34600641141353
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-1-1.glb.gz",
@@ -5797,7 +5536,6 @@
         "safe": 13.62370546796152
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-1_5-0_8.glb.gz",
@@ -5819,7 +5557,6 @@
         "safe": 367.63541444963863
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-1_5-1.glb.gz",
@@ -5841,7 +5578,6 @@
         "safe": 22.686021014127093
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-2-0_8.glb.gz",
@@ -5863,7 +5599,6 @@
         "safe": 600.7897272846064
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-2-1.glb.gz",
@@ -5885,7 +5620,6 @@
         "safe": 19.410310404244473
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-2_5-0_8.glb.gz",
@@ -5907,7 +5641,6 @@
         "safe": 415.1090380987777
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-2_5-1.glb.gz",
@@ -5929,7 +5662,6 @@
         "safe": 1268.6235734519485
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-2_5-1_2.glb.gz",
@@ -5951,7 +5683,6 @@
         "safe": 30.540734448857293
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-3-0_8.glb.gz",
@@ -5973,7 +5704,6 @@
         "safe": 407.60315142501366
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-3-1.glb.gz",
@@ -5995,7 +5725,6 @@
         "safe": 1167.9964295859986
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1-3-1_2.glb.gz",
@@ -6017,7 +5746,6 @@
         "safe": 32.84016216982649
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-1-0_8.glb.gz",
@@ -6039,7 +5767,6 @@
         "safe": 464.7937560436882
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-1-1.glb.gz",
@@ -6061,7 +5788,6 @@
         "safe": 74.82524974895928
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-1_5-0_8.glb.gz",
@@ -6083,7 +5809,6 @@
         "safe": 785.8819241111084
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-1_5-1.glb.gz",
@@ -6105,7 +5830,6 @@
         "safe": 1306.9560255983201
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-1_5-1_2.glb.gz",
@@ -6127,7 +5851,6 @@
         "safe": 74.1587916474263
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2-0_8.glb.gz",
@@ -6149,7 +5872,6 @@
         "safe": 559.347620161889
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2-1.glb.gz",
@@ -6171,7 +5893,6 @@
         "safe": 1127.3194450615676
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2-1_2.glb.gz",
@@ -6193,7 +5914,6 @@
         "safe": 153.56383280823172
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2_5-0_8.glb.gz",
@@ -6215,7 +5935,6 @@
         "safe": 594.6201327841743
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2_5-1.glb.gz",
@@ -6237,7 +5956,6 @@
         "safe": 1028.2003948443657
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-2_5-1_2.glb.gz",
@@ -6259,7 +5977,6 @@
         "safe": 198.4397155233665
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-3-0_8.glb.gz",
@@ -6281,7 +5998,6 @@
         "safe": 587.3146645041498
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-3-1.glb.gz",
@@ -6303,7 +6019,6 @@
         "safe": 941.4113206165962
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-1_5-3-1_2.glb.gz",
@@ -6325,7 +6040,6 @@
         "safe": 63.56592606079626
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1-0_8.glb.gz",
@@ -6347,7 +6061,6 @@
         "safe": 683.7368050124628
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1-1.glb.gz",
@@ -6369,7 +6082,6 @@
         "safe": 1336.8605756750235
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1-1_2.glb.gz",
@@ -6391,7 +6103,6 @@
         "safe": 313.62696144356977
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1_5-0_8.glb.gz",
@@ -6413,7 +6124,6 @@
         "safe": 612.378889334761
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1_5-1.glb.gz",
@@ -6435,7 +6145,6 @@
         "safe": 1077.6902864407045
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-1_5-1_2.glb.gz",
@@ -6457,7 +6166,6 @@
         "safe": 233.81790761490234
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2-0_8.glb.gz",
@@ -6479,7 +6187,6 @@
         "safe": 627.6829951188914
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2-1.glb.gz",
@@ -6501,7 +6208,6 @@
         "safe": 945.0501069403804
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2-1_2.glb.gz",
@@ -6523,7 +6229,6 @@
         "safe": 282.0497191356761
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2_5-0_8.glb.gz",
@@ -6545,7 +6250,6 @@
         "safe": 650.2625228819201
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2_5-1.glb.gz",
@@ -6567,7 +6271,6 @@
         "safe": 831.2410750682159
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-2_5-1_2.glb.gz",
@@ -6589,7 +6292,6 @@
         "safe": 253.26330485279954
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-3-0_8.glb.gz",
@@ -6611,7 +6313,6 @@
         "safe": 684.8170769182167
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-3-1.glb.gz",
@@ -6633,7 +6334,6 @@
         "safe": 740.9352946078413
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2-3-1_2.glb.gz",
@@ -6655,7 +6355,6 @@
         "safe": 240.8477762336804
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1-0_8.glb.gz",
@@ -6677,7 +6376,6 @@
         "safe": 604.241201080033
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1-1.glb.gz",
@@ -6699,7 +6397,6 @@
         "safe": 1111.7197871209976
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1-1_2.glb.gz",
@@ -6721,7 +6418,6 @@
         "safe": 218.86373456647564
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1_5-0_8.glb.gz",
@@ -6743,7 +6439,6 @@
         "safe": 669.4725937471145
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1_5-1.glb.gz",
@@ -6765,7 +6460,6 @@
         "safe": 877.6560491940254
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-1_5-1_2.glb.gz",
@@ -6787,7 +6481,6 @@
         "safe": 255.3753347488542
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2-0_8.glb.gz",
@@ -6809,7 +6502,6 @@
         "safe": 663.7489240964958
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2-1.glb.gz",
@@ -6831,7 +6523,6 @@
         "safe": 721.2770817139236
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2-1_2.glb.gz",
@@ -6853,7 +6544,6 @@
         "safe": 282.56385602665074
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2_5-0_8.glb.gz",
@@ -6875,7 +6565,6 @@
         "safe": 694.0167088609196
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2_5-1.glb.gz",
@@ -6897,7 +6586,6 @@
         "safe": 629.7136383124638
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-2_5-1_2.glb.gz",
@@ -6919,7 +6607,6 @@
         "safe": 284.37583123926686
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-3-0_8.glb.gz",
@@ -6941,7 +6628,6 @@
         "safe": 768.8462233648833
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-3-1.glb.gz",
@@ -6963,7 +6649,6 @@
         "safe": 551.5748968911823
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-2_5-3-1_2.glb.gz",
@@ -6985,7 +6670,6 @@
         "safe": 317.88903561881864
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1-0_8.glb.gz",
@@ -7007,7 +6691,6 @@
         "safe": 638.05420199486
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1-1.glb.gz",
@@ -7029,7 +6712,6 @@
         "safe": 988.3547657754149
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1-1_2.glb.gz",
@@ -7051,7 +6733,6 @@
         "safe": 265.4804712307611
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1_5-0_8.glb.gz",
@@ -7073,7 +6754,6 @@
         "safe": 667.2748208507602
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1_5-1.glb.gz",
@@ -7095,7 +6775,6 @@
         "safe": 762.1073109564655
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-1_5-1_2.glb.gz",
@@ -7117,7 +6796,6 @@
         "safe": 299.9750943501043
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2-0_8.glb.gz",
@@ -7139,7 +6817,6 @@
         "safe": 697.8906764913885
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2-1.glb.gz",
@@ -7161,7 +6838,6 @@
         "safe": 628.3944419814972
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2-1_2.glb.gz",
@@ -7183,7 +6859,6 @@
         "safe": 265.2277932286696
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2_5-0_8.glb.gz",
@@ -7205,7 +6880,6 @@
         "safe": 755.7218772023074
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2_5-1.glb.gz",
@@ -7227,7 +6901,6 @@
         "safe": 517.1488929475032
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-2_5-1_2.glb.gz",
@@ -7249,7 +6922,6 @@
         "safe": 273.13910834494834
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/9-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-3-0_8.glb.gz",
@@ -7271,7 +6943,6 @@
         "safe": 667.7723769148901
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/9-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-3-1.glb.gz",
@@ -7293,7 +6964,6 @@
         "safe": 420.35485655658664
       },
       "images": {
-        "pavilion": "/datasets/approach1/9-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/9-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/9-3-3-1_2.glb.gz",
@@ -7315,7 +6985,6 @@
         "safe": 108.49077646444991
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-1-1.glb.gz",
@@ -7337,7 +7006,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-1_5-0_8.glb.gz",
@@ -7359,7 +7027,6 @@
         "safe": 216.15280192891058
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-1_5-1.glb.gz",
@@ -7381,7 +7048,6 @@
         "safe": 13.00556366383713
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2-0_8.glb.gz",
@@ -7403,7 +7069,6 @@
         "safe": 327.28820835392287
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2-1.glb.gz",
@@ -7425,7 +7090,6 @@
         "safe": 1427.9296307967857
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2-1_2.glb.gz",
@@ -7447,7 +7111,6 @@
         "safe": 19.446257904611745
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2_5-0_8.glb.gz",
@@ -7469,7 +7132,6 @@
         "safe": 454.5805009000058
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2_5-1.glb.gz",
@@ -7491,7 +7153,6 @@
         "safe": 1288.50795725172
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-2_5-1_2.glb.gz",
@@ -7513,7 +7174,6 @@
         "safe": 32.71609626741101
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-3-0_8.glb.gz",
@@ -7535,7 +7195,6 @@
         "safe": 539.6942604449827
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-3-1.glb.gz",
@@ -7557,7 +7216,6 @@
         "safe": 1116.82502396162
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1-3-1_2.glb.gz",
@@ -7579,7 +7237,6 @@
         "safe": 14.137167115614577
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-1-0_8.glb.gz",
@@ -7601,7 +7258,6 @@
         "safe": 306.9053844012762
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-1-1.glb.gz",
@@ -7623,7 +7279,6 @@
         "safe": 40.863158898412735
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-1_5-0_8.glb.gz",
@@ -7645,7 +7300,6 @@
         "safe": 539.6326911384346
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-1_5-1.glb.gz",
@@ -7667,7 +7321,6 @@
         "safe": 1323.7267000888965
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-1_5-1_2.glb.gz",
@@ -7689,7 +7342,6 @@
         "safe": 83.82195098909156
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2-0_8.glb.gz",
@@ -7711,7 +7363,6 @@
         "safe": 734.8570043711583
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2-1.glb.gz",
@@ -7733,7 +7384,6 @@
         "safe": 1128.2288901266936
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2-1_2.glb.gz",
@@ -7755,7 +7405,6 @@
         "safe": 117.2718827593744
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2_5-0_8.glb.gz",
@@ -7777,7 +7426,6 @@
         "safe": 903.7916319914375
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2_5-1.glb.gz",
@@ -7799,7 +7447,6 @@
         "safe": 941.2669753628354
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-2_5-1_2.glb.gz",
@@ -7821,7 +7468,6 @@
         "safe": 152.31189442493658
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-3-0_8.glb.gz",
@@ -7843,7 +7489,6 @@
         "safe": 954.4589862413914
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-3-1.glb.gz",
@@ -7865,7 +7510,6 @@
         "safe": 771.1000066288133
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-1_5-3-1_2.glb.gz",
@@ -7887,7 +7531,6 @@
         "safe": 50.54268822715034
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1-0_8.glb.gz",
@@ -7909,7 +7552,6 @@
         "safe": 513.6254125485415
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1-1.glb.gz",
@@ -7931,7 +7573,6 @@
         "safe": 1326.0191065793833
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1-1_2.glb.gz",
@@ -7953,7 +7594,6 @@
         "safe": 128.8325493752645
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1_5-0_8.glb.gz",
@@ -7975,7 +7615,6 @@
         "safe": 848.8085586137935
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1_5-1.glb.gz",
@@ -7997,7 +7636,6 @@
         "safe": 1126.3773068675996
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-1_5-1_2.glb.gz",
@@ -8019,7 +7657,6 @@
         "safe": 181.54437781846755
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2-0_8.glb.gz",
@@ -8041,7 +7678,6 @@
         "safe": 995.4523066226725
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2-1.glb.gz",
@@ -8063,7 +7699,6 @@
         "safe": 896.6634987766314
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2-1_2.glb.gz",
@@ -8085,7 +7720,6 @@
         "safe": 274.40542856690064
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2_5-0_8.glb.gz",
@@ -8107,7 +7741,6 @@
         "safe": 1041.5822282820254
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2_5-1.glb.gz",
@@ -8129,7 +7762,6 @@
         "safe": 707.8643400729038
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-2_5-1_2.glb.gz",
@@ -8151,7 +7783,6 @@
         "safe": 278.2039085696424
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-3-0_8.glb.gz",
@@ -8173,7 +7804,6 @@
         "safe": 1007.1573020568371
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-3-1.glb.gz",
@@ -8195,7 +7825,6 @@
         "safe": 473.5826840360763
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2-3-1_2.glb.gz",
@@ -8217,7 +7846,6 @@
         "safe": 111.20039242892011
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1-0_8.glb.gz",
@@ -8239,7 +7867,6 @@
         "safe": 736.9853740151135
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1-1.glb.gz",
@@ -8261,7 +7888,6 @@
         "safe": 1184.4754971831615
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1-1_2.glb.gz",
@@ -8283,7 +7909,6 @@
         "safe": 189.76503572990924
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1_5-0_8.glb.gz",
@@ -8305,7 +7930,6 @@
         "safe": 975.3590813588492
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1_5-1.glb.gz",
@@ -8327,7 +7951,6 @@
         "safe": 939.6177141212374
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-1_5-1_2.glb.gz",
@@ -8349,7 +7972,6 @@
         "safe": 271.26479367815216
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2-0_8.glb.gz",
@@ -8371,7 +7993,6 @@
         "safe": 1033.7847108480728
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2-1.glb.gz",
@@ -8393,7 +8014,6 @@
         "safe": 683.1335500695704
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2-1_2.glb.gz",
@@ -8415,7 +8035,6 @@
         "safe": 346.4457892774843
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2_5-0_8.glb.gz",
@@ -8437,7 +8056,6 @@
         "safe": 939.6177141212374
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2_5-1.glb.gz",
@@ -8459,7 +8077,6 @@
         "safe": 426.4987764402479
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-2_5-1_2.glb.gz",
@@ -8481,7 +8098,6 @@
         "safe": 469.0326892288614
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-3-0_8.glb.gz",
@@ -8503,7 +8119,6 @@
         "safe": 826.1576042653321
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-3-1.glb.gz",
@@ -8525,7 +8140,6 @@
         "safe": 310.6449616858152
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-2_5-3-1_2.glb.gz",
@@ -8547,7 +8161,6 @@
         "safe": 149.86608397509193
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1-0_8.glb.gz",
@@ -8569,7 +8182,6 @@
         "safe": 876.5079397517572
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1-1.glb.gz",
@@ -8591,7 +8203,6 @@
         "safe": 1064.8203941088987
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1-1_2.glb.gz",
@@ -8613,7 +8224,6 @@
         "safe": 258.00278392545613
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1_5-0_8.glb.gz",
@@ -8635,7 +8245,6 @@
         "safe": 986.6136059343562
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1_5-1.glb.gz",
@@ -8657,7 +8266,6 @@
         "safe": 760.0654996740941
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-1_5-1_2.glb.gz",
@@ -8679,7 +8287,6 @@
         "safe": 367.8132770016629
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2-0_8.glb.gz",
@@ -8701,7 +8308,6 @@
         "safe": 950.0996016838275
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2-1.glb.gz",
@@ -8723,7 +8329,6 @@
         "safe": 482.2359941614483
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2-1_2.glb.gz",
@@ -8745,7 +8350,6 @@
         "safe": 462.4219017320896
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2_5-0_8.glb.gz",
@@ -8767,7 +8371,6 @@
         "safe": 774.2026667897106
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2_5-1.glb.gz",
@@ -8789,7 +8392,6 @@
         "safe": 273.14706107218296
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-2_5-1_2.glb.gz",
@@ -8811,7 +8413,6 @@
         "safe": 509.72285112194794
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/12-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-3-0_8.glb.gz",
@@ -8833,7 +8434,6 @@
         "safe": 581.0786517381656
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/12-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-3-1.glb.gz",
@@ -8855,7 +8455,6 @@
         "safe": 164.77154626935013
       },
       "images": {
-        "pavilion": "/datasets/approach1/12-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/12-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/12-3-3-1_2.glb.gz",
@@ -8877,7 +8476,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-1-0_8.glb.gz",
@@ -8899,7 +8497,6 @@
         "safe": 108.80965086389325
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-1-1.glb.gz",
@@ -8921,7 +8518,6 @@
         "safe": 16.217152775916727
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-1_5-0_8.glb.gz",
@@ -8943,7 +8539,6 @@
         "safe": 221.3839747159928
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-1_5-1.glb.gz",
@@ -8965,7 +8560,6 @@
         "safe": 17.293093232933032
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2-0_8.glb.gz",
@@ -8987,7 +8581,6 @@
         "safe": 262.6581104053234
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2-1.glb.gz",
@@ -9009,7 +8602,6 @@
         "safe": 1023.4246387492265
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2-1_2.glb.gz",
@@ -9031,7 +8623,6 @@
         "safe": 25.261446396675545
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2_5-0_8.glb.gz",
@@ -9053,7 +8644,6 @@
         "safe": 311.7696999111703
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2_5-1.glb.gz",
@@ -9075,7 +8665,6 @@
         "safe": 932.1856432881779
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-2_5-1_2.glb.gz",
@@ -9097,7 +8686,6 @@
         "safe": 44.353343726110566
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-3-0_8.glb.gz",
@@ -9119,7 +8707,6 @@
         "safe": 365.8868432529472
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-3-1.glb.gz",
@@ -9141,7 +8728,6 @@
         "safe": 832.746631935325
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1-3-1_2.glb.gz",
@@ -9163,7 +8749,6 @@
         "safe": 12.298133452062222
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-1-0_8.glb.gz",
@@ -9185,7 +8770,6 @@
         "safe": 298.9212378221438
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-1-1.glb.gz",
@@ -9207,7 +8791,6 @@
         "safe": 48.5060098387018
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-1_5-0_8.glb.gz",
@@ -9229,7 +8812,6 @@
         "safe": 421.2209803848066
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-1_5-1.glb.gz",
@@ -9251,7 +8833,6 @@
         "safe": 852.5302069878747
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-1_5-1_2.glb.gz",
@@ -9273,7 +8854,6 @@
         "safe": 85.35403901908336
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2-0_8.glb.gz",
@@ -9295,7 +8875,6 @@
         "safe": 488.50028716794674
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2-1.glb.gz",
@@ -9317,7 +8896,6 @@
         "safe": 730.0488031781537
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2-1_2.glb.gz",
@@ -9339,7 +8917,6 @@
         "safe": 124.66695152541465
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2_5-0_8.glb.gz",
@@ -9361,7 +8938,6 @@
         "safe": 492.4816286529124
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2_5-1.glb.gz",
@@ -9383,7 +8959,6 @@
         "safe": 603.9852766045823
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-2_5-1_2.glb.gz",
@@ -9405,7 +8980,6 @@
         "safe": 148.8316448277556
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-3-0_8.glb.gz",
@@ -9427,7 +9001,6 @@
         "safe": 489.9057595854027
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-3-1.glb.gz",
@@ -9449,7 +9022,6 @@
         "safe": 543.4795215261917
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-1_5-3-1_2.glb.gz",
@@ -9471,7 +9043,6 @@
         "safe": 70.59689530746022
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1-0_8.glb.gz",
@@ -9493,7 +9064,6 @@
         "safe": 409.80670995147426
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1-1.glb.gz",
@@ -9515,7 +9085,6 @@
         "safe": 871.9631117335689
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1-1_2.glb.gz",
@@ -9537,7 +9106,6 @@
         "safe": 127.01252995459079
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1_5-0_8.glb.gz",
@@ -9559,7 +9127,6 @@
         "safe": 506.8772172040698
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1_5-1.glb.gz",
@@ -9581,7 +9148,6 @@
         "safe": 722.7258519005302
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-1_5-1_2.glb.gz",
@@ -9603,7 +9169,6 @@
         "safe": 165.87527221986232
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2-0_8.glb.gz",
@@ -9625,7 +9190,6 @@
         "safe": 521.3061253301531
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2-1.glb.gz",
@@ -9647,7 +9211,6 @@
         "safe": 575.2163542095328
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2-1_2.glb.gz",
@@ -9669,7 +9232,6 @@
         "safe": 198.0661555444426
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2_5-0_8.glb.gz",
@@ -9691,7 +9253,6 @@
         "safe": 505.02640568368264
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2_5-1.glb.gz",
@@ -9713,7 +9274,6 @@
         "safe": 501.8797412743909
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-2_5-1_2.glb.gz",
@@ -9735,7 +9295,6 @@
         "safe": 199.76525981175018
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-3-0_8.glb.gz",
@@ -9757,7 +9316,6 @@
         "safe": 479.5872587023823
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-3-1.glb.gz",
@@ -9779,7 +9337,6 @@
         "safe": 422.88149688089106
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2-3-1_2.glb.gz",
@@ -9801,7 +9358,6 @@
         "safe": 117.74683847801538
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1-0_8.glb.gz",
@@ -9823,7 +9379,6 @@
         "safe": 472.8617581228909
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1-1.glb.gz",
@@ -9845,7 +9400,6 @@
         "safe": 703.7077650022499
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1-1_2.glb.gz",
@@ -9867,7 +9421,6 @@
         "safe": 163.49632565990473
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1_5-0_8.glb.gz",
@@ -9889,7 +9442,6 @@
         "safe": 471.4884097361788
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1_5-1.glb.gz",
@@ -9911,7 +9463,6 @@
         "safe": 534.2955038423985
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-1_5-1_2.glb.gz",
@@ -9933,7 +9484,6 @@
         "safe": 211.27464724011162
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2-0_8.glb.gz",
@@ -9955,7 +9505,6 @@
         "safe": 451.4464532240092
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2-1.glb.gz",
@@ -9977,7 +9526,6 @@
         "safe": 406.6625725881811
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2-1_2.glb.gz",
@@ -9999,7 +9547,6 @@
         "safe": 233.22224420141137
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2_5-0_8.glb.gz",
@@ -10021,7 +9568,6 @@
         "safe": 438.2528056433275
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2_5-1.glb.gz",
@@ -10043,7 +9589,6 @@
         "safe": 339.9464262191664
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-2_5-1_2.glb.gz",
@@ -10065,7 +9610,6 @@
         "safe": 233.89468545927815
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-3-0_8.glb.gz",
@@ -10087,7 +9631,6 @@
         "safe": 421.09067230897205
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-3-1.glb.gz",
@@ -10109,7 +9652,6 @@
         "safe": 299.8643117780551
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-2_5-3-1_2.glb.gz",
@@ -10131,7 +9673,6 @@
         "safe": 120.73368870956625
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1-0_8.glb.gz",
@@ -10153,7 +9694,6 @@
         "safe": 462.02671029385584
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1-1.glb.gz",
@@ -10175,7 +9715,6 @@
         "safe": 556.5865786109828
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1-1_2.glb.gz",
@@ -10197,7 +9736,6 @@
         "safe": 188.43771544306696
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1_5-0_8.glb.gz",
@@ -10219,7 +9757,6 @@
         "safe": 430.7147086431241
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1_5-1.glb.gz",
@@ -10241,7 +9778,6 @@
         "safe": 384.21849125877674
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-1_5-1_2.glb.gz",
@@ -10263,7 +9799,6 @@
         "safe": 243.95167016660065
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2-0_8.glb.gz",
@@ -10285,7 +9820,6 @@
         "safe": 397.97152433281826
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2-1.glb.gz",
@@ -10307,7 +9841,6 @@
         "safe": 277.3448399356486
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2-1_2.glb.gz",
@@ -10329,7 +9862,6 @@
         "safe": 236.09702653717298
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2_5-0_8.glb.gz",
@@ -10351,7 +9883,6 @@
         "safe": 376.189083085424
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2_5-1.glb.gz",
@@ -10373,7 +9904,6 @@
         "safe": 244.43943132873915
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-2_5-1_2.glb.gz",
@@ -10395,7 +9925,6 @@
         "safe": 225.9537552528701
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/19-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-3-0_8.glb.gz",
@@ -10417,7 +9946,6 @@
         "safe": 338.93221814632875
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/19-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-3-1.glb.gz",
@@ -10439,7 +9967,6 @@
         "safe": 218.23033439920763
       },
       "images": {
-        "pavilion": "/datasets/approach1/19-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/19-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/19-3-3-1_2.glb.gz",
@@ -10461,7 +9988,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-1-0_8.glb.gz",
@@ -10483,7 +10009,6 @@
         "safe": 172.02874812789355
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-1-1.glb.gz",
@@ -10505,7 +10030,6 @@
         "safe": 7.0685834705770345
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-1_5-0_8.glb.gz",
@@ -10527,7 +10051,6 @@
         "safe": 358.86127065891594
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-1_5-1.glb.gz",
@@ -10549,7 +10072,6 @@
         "safe": 1310.2357863970524
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-1_5-1_2.glb.gz",
@@ -10571,7 +10093,6 @@
         "safe": 24.2566460600602
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2-0_8.glb.gz",
@@ -10593,7 +10114,6 @@
         "safe": 645.2792754161648
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2-1.glb.gz",
@@ -10615,7 +10135,6 @@
         "safe": 1160.2590257007862
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2-1_2.glb.gz",
@@ -10637,7 +10156,6 @@
         "safe": 29.836438356282304
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2_5-0_8.glb.gz",
@@ -10659,7 +10177,6 @@
         "safe": 479.5238082644739
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2_5-1.glb.gz",
@@ -10681,7 +10198,6 @@
         "safe": 934.1417211432222
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-2_5-1_2.glb.gz",
@@ -10703,7 +10219,6 @@
         "safe": 33.33846869425169
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-3-0_8.glb.gz",
@@ -10725,7 +10240,6 @@
         "safe": 560.7515034750754
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-3-1.glb.gz",
@@ -10747,7 +10261,6 @@
         "safe": 788.5490788557291
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1-3-1_2.glb.gz",
@@ -10769,7 +10282,6 @@
         "safe": 14.137167115614531
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1-0_8.glb.gz",
@@ -10791,7 +10303,6 @@
         "safe": 474.1269945154064
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1-1.glb.gz",
@@ -10813,7 +10324,6 @@
         "safe": 1540.0602625388665
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1-1_2.glb.gz",
@@ -10835,7 +10345,6 @@
         "safe": 53.1516642630446
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1_5-0_8.glb.gz",
@@ -10857,7 +10366,6 @@
         "safe": 881.5698929642083
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1_5-1.glb.gz",
@@ -10879,7 +10387,6 @@
         "safe": 1035.1692270729018
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-1_5-1_2.glb.gz",
@@ -10901,7 +10408,6 @@
         "safe": 103.83939360062793
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2-0_8.glb.gz",
@@ -10923,7 +10429,6 @@
         "safe": 733.277042495096
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2-1.glb.gz",
@@ -10945,7 +10450,6 @@
         "safe": 781.9132313619308
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2-1_2.glb.gz",
@@ -10967,7 +10471,6 @@
         "safe": 151.3136659688883
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2_5-0_8.glb.gz",
@@ -10989,7 +10492,6 @@
         "safe": 705.3264870481888
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2_5-1.glb.gz",
@@ -11011,7 +10513,6 @@
         "safe": 612.4961679209308
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-2_5-1_2.glb.gz",
@@ -11033,7 +10534,6 @@
         "safe": 203.53921732796982
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-3-0_8.glb.gz",
@@ -11055,7 +10555,6 @@
         "safe": 655.8870840161261
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-3-1.glb.gz",
@@ -11077,7 +10576,6 @@
         "safe": 516.4432836522606
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-1_5-3-1_2.glb.gz",
@@ -11099,7 +10597,6 @@
         "safe": 65.0543229091354
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1-0_8.glb.gz",
@@ -11121,7 +10618,6 @@
         "safe": 801.5136182339559
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1-1.glb.gz",
@@ -11143,7 +10639,6 @@
         "safe": 1062.7253779218888
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1-1_2.glb.gz",
@@ -11165,7 +10660,6 @@
         "safe": 146.35111460840085
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1_5-0_8.glb.gz",
@@ -11187,7 +10681,6 @@
         "safe": 1150.4995455420546
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1_5-1.glb.gz",
@@ -11209,7 +10702,6 @@
         "safe": 741.2804711402896
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-1_5-1_2.glb.gz",
@@ -11231,7 +10723,6 @@
         "safe": 554.7275979523517
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2-0_8.glb.gz",
@@ -11253,7 +10744,6 @@
         "safe": 738.0698771815655
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2-1.glb.gz",
@@ -11275,7 +10765,6 @@
         "safe": 521.3825785803713
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2-1_2.glb.gz",
@@ -11297,7 +10786,6 @@
         "safe": 350.572554989827
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2_5-0_8.glb.gz",
@@ -11319,7 +10807,6 @@
         "safe": 639.5454201655657
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2_5-1.glb.gz",
@@ -11341,7 +10828,6 @@
         "safe": 418.0645466699642
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-2_5-1_2.glb.gz",
@@ -11363,7 +10849,6 @@
         "safe": 376.96404879998164
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-3-0_8.glb.gz",
@@ -11385,7 +10870,6 @@
         "safe": 562.3790497410494
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-3-1.glb.gz",
@@ -11407,7 +10891,6 @@
         "safe": 334.10109912432017
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2-3-1_2.glb.gz",
@@ -11429,7 +10912,6 @@
         "safe": 128.9244656401356
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1-0_8.glb.gz",
@@ -11451,7 +10933,6 @@
         "safe": 994.5241773921584
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1-1.glb.gz",
@@ -11473,7 +10954,6 @@
         "safe": 894.4904641239111
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1-1_2.glb.gz",
@@ -11495,7 +10975,6 @@
         "safe": 517.6637148694251
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1_5-0_8.glb.gz",
@@ -11517,7 +10996,6 @@
         "safe": 778.732686378743
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1_5-1.glb.gz",
@@ -11539,7 +11017,6 @@
         "safe": 559.7023362255675
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-1_5-1_2.glb.gz",
@@ -11561,7 +11038,6 @@
         "safe": 412.1461319049285
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2-0_8.glb.gz",
@@ -11583,7 +11059,6 @@
         "safe": 669.089903902174
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2-1.glb.gz",
@@ -11605,7 +11080,6 @@
         "safe": 385.74269967916274
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2-1_2.glb.gz",
@@ -11627,7 +11101,6 @@
         "safe": 419.81658032649193
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2_5-0_8.glb.gz",
@@ -11649,7 +11122,6 @@
         "safe": 536.9281172640295
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2_5-1.glb.gz",
@@ -11671,7 +11143,6 @@
         "safe": 294.67635193529435
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-2_5-1_2.glb.gz",
@@ -11693,7 +11164,6 @@
         "safe": 363.3200339797336
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-3-0_8.glb.gz",
@@ -11715,7 +11185,6 @@
         "safe": 442.634748838842
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-3-1.glb.gz",
@@ -11737,7 +11206,6 @@
         "safe": 252.34654797331729
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-2_5-3-1_2.glb.gz",
@@ -11759,7 +11227,6 @@
         "safe": 356.3532199833128
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1-0_8.glb.gz",
@@ -11781,7 +11248,6 @@
         "safe": 1091.6272184419822
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1-1.glb.gz",
@@ -11803,7 +11269,6 @@
         "safe": 703.0939920671286
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1-1_2.glb.gz",
@@ -11825,7 +11290,6 @@
         "safe": 727.7358268082585
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1_5-0_8.glb.gz",
@@ -11847,7 +11311,6 @@
         "safe": 683.1808771722932
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1_5-1.glb.gz",
@@ -11869,7 +11332,6 @@
         "safe": 378.96260765996345
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-1_5-1_2.glb.gz",
@@ -11891,7 +11353,6 @@
         "safe": 429.8505750142743
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2-0_8.glb.gz",
@@ -11913,7 +11374,6 @@
         "safe": 502.8357567022826
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2-1.glb.gz",
@@ -11935,7 +11395,6 @@
         "safe": 263.8300896999797
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2-1_2.glb.gz",
@@ -11957,7 +11416,6 @@
         "safe": 346.1369884397725
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2_5-0_8.glb.gz",
@@ -11979,7 +11437,6 @@
         "safe": 378.9626076599634
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2_5-1.glb.gz",
@@ -12001,7 +11458,6 @@
         "safe": 190.53824730119413
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-2_5-1_2.glb.gz",
@@ -12023,7 +11479,6 @@
         "safe": 286.61251944559757
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/22-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-3-0_8.glb.gz",
@@ -12045,7 +11500,6 @@
         "safe": 338.6671555436287
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/22-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-3-1.glb.gz",
@@ -12067,7 +11521,6 @@
         "safe": 167.64205025832393
       },
       "images": {
-        "pavilion": "/datasets/approach1/22-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/22-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/22-3-3-1_2.glb.gz",
@@ -12089,7 +11542,6 @@
         "safe": 147.96327951775308
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-1-1.glb.gz",
@@ -12111,7 +11563,6 @@
         "safe": 13.16559667509172
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-1_5-0_8.glb.gz",
@@ -12133,7 +11584,6 @@
         "safe": 372.4320482597588
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-1_5-1.glb.gz",
@@ -12155,7 +11605,6 @@
         "safe": 19.164670557633887
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-2-0_8.glb.gz",
@@ -12177,7 +11626,6 @@
         "safe": 599.0195696287997
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-2-1.glb.gz",
@@ -12199,7 +11647,6 @@
         "safe": 13.108394512964813
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-2_5-0_8.glb.gz",
@@ -12221,7 +11668,6 @@
         "safe": 900.1961343189101
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-2_5-1.glb.gz",
@@ -12243,7 +11689,6 @@
         "safe": 1078.9558028397819
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-2_5-1_2.glb.gz",
@@ -12265,7 +11710,6 @@
         "safe": 35.89660980140172
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-3-0_8.glb.gz",
@@ -12287,7 +11731,6 @@
         "safe": 559.3254801541977
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-3-1.glb.gz",
@@ -12309,7 +11752,6 @@
         "safe": 945.88073594805
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1-3-1_2.glb.gz",
@@ -12331,7 +11773,6 @@
         "safe": 26.0816708232352
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-1-0_8.glb.gz",
@@ -12353,7 +11794,6 @@
         "safe": 453.8242533305977
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-1-1.glb.gz",
@@ -12375,7 +11815,6 @@
         "safe": 54.736037064529846
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-1_5-0_8.glb.gz",
@@ -12397,7 +11836,6 @@
         "safe": 869.4643781959884
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-1_5-1.glb.gz",
@@ -12419,7 +11857,6 @@
         "safe": 1140.208371287524
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-1_5-1_2.glb.gz",
@@ -12441,7 +11878,6 @@
         "safe": 105.57707175394137
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2-0_8.glb.gz",
@@ -12463,7 +11899,6 @@
         "safe": 766.101046212792
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2-1.glb.gz",
@@ -12485,7 +11920,6 @@
         "safe": 915.6263946817717
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2-1_2.glb.gz",
@@ -12507,7 +11941,6 @@
         "safe": 161.42528984261037
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2_5-0_8.glb.gz",
@@ -12529,7 +11962,6 @@
         "safe": 828.4279670991738
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2_5-1.glb.gz",
@@ -12551,7 +11983,6 @@
         "safe": 723.8546394249485
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-2_5-1_2.glb.gz",
@@ -12573,7 +12004,6 @@
         "safe": 170.39606732513096
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-3-0_8.glb.gz",
@@ -12595,7 +12025,6 @@
         "safe": 865.9073906394489
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-3-1.glb.gz",
@@ -12617,7 +12046,6 @@
         "safe": 581.8457499125145
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-1_5-3-1_2.glb.gz",
@@ -12639,7 +12067,6 @@
         "safe": 81.42814825637886
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1-0_8.glb.gz",
@@ -12661,7 +12088,6 @@
         "safe": 817.1901286032145
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1-1.glb.gz",
@@ -12683,7 +12109,6 @@
         "safe": 1154.841898492207
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1-1_2.glb.gz",
@@ -12705,7 +12130,6 @@
         "safe": 125.3398262505722
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1_5-0_8.glb.gz",
@@ -12727,7 +12151,6 @@
         "safe": 1195.4003646910535
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1_5-1.glb.gz",
@@ -12749,7 +12172,6 @@
         "safe": 879.6215821422966
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-1_5-1_2.glb.gz",
@@ -12771,7 +12193,6 @@
         "safe": 553.2078255735341
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2-0_8.glb.gz",
@@ -12793,7 +12214,6 @@
         "safe": 903.5004883945076
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2-1.glb.gz",
@@ -12815,7 +12235,6 @@
         "safe": 636.6705820168881
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2-1_2.glb.gz",
@@ -12837,7 +12256,6 @@
         "safe": 287.3638645289436
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2_5-0_8.glb.gz",
@@ -12859,7 +12277,6 @@
         "safe": 889.0549493782638
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2_5-1.glb.gz",
@@ -12881,7 +12298,6 @@
         "safe": 478.23604007515377
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-2_5-1_2.glb.gz",
@@ -12903,7 +12319,6 @@
         "safe": 370.5202760739764
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-3-0_8.glb.gz",
@@ -12925,7 +12340,6 @@
         "safe": 769.3882469506883
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-3-1.glb.gz",
@@ -12947,7 +12361,6 @@
         "safe": 365.2505299626818
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2-3-1_2.glb.gz",
@@ -12969,7 +12382,6 @@
         "safe": 245.27533695757572
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1-0_8.glb.gz",
@@ -12991,7 +12403,6 @@
         "safe": 967.2659111315718
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1-1.glb.gz",
@@ -13013,7 +12424,6 @@
         "safe": 981.8938748119297
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1-1_2.glb.gz",
@@ -13035,7 +12445,6 @@
         "safe": 512.5526222395395
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1_5-0_8.glb.gz",
@@ -13057,7 +12466,6 @@
         "safe": 875.3219346294658
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1_5-1.glb.gz",
@@ -13079,7 +12487,6 @@
         "safe": 690.9434467373993
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-1_5-1_2.glb.gz",
@@ -13101,7 +12508,6 @@
         "safe": 357.64045266044513
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2-0_8.glb.gz",
@@ -13123,7 +12529,6 @@
         "safe": 856.4894509307692
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2-1.glb.gz",
@@ -13145,7 +12550,6 @@
         "safe": 482.07133809174695
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2-1_2.glb.gz",
@@ -13167,7 +12571,6 @@
         "safe": 404.83968940026443
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2_5-0_8.glb.gz",
@@ -13189,7 +12592,6 @@
         "safe": 708.7647674964426
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2_5-1.glb.gz",
@@ -13211,7 +12613,6 @@
         "safe": 344.7304751483037
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-2_5-1_2.glb.gz",
@@ -13233,7 +12634,6 @@
         "safe": 346.04019585704674
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-3-0_8.glb.gz",
@@ -13255,7 +12655,6 @@
         "safe": 570.1626399003073
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-3-1.glb.gz",
@@ -13277,7 +12676,6 @@
         "safe": 200.36895897743096
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-2_5-3-1_2.glb.gz",
@@ -13299,7 +12697,6 @@
         "safe": 344.19573887408336
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1-0_8.glb.gz",
@@ -13321,7 +12718,6 @@
         "safe": 1108.3830666693088
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1-1.glb.gz",
@@ -13343,7 +12739,6 @@
         "safe": 803.0005663926187
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1-1_2.glb.gz",
@@ -13365,7 +12760,6 @@
         "safe": 671.9395872375684
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1_5-0_8.glb.gz",
@@ -13387,7 +12781,6 @@
         "safe": 839.9219901578225
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1_5-1.glb.gz",
@@ -13409,7 +12802,6 @@
         "safe": 529.2715023015246
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-1_5-1_2.glb.gz",
@@ -13431,7 +12823,6 @@
         "safe": 382.2262862689614
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2-0_8.glb.gz",
@@ -13453,7 +12844,6 @@
         "safe": 698.7566330358281
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2-1.glb.gz",
@@ -13475,7 +12865,6 @@
         "safe": 352.99009145743537
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2-1_2.glb.gz",
@@ -13497,7 +12886,6 @@
         "safe": 353.39779154144844
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2_5-0_8.glb.gz",
@@ -13519,7 +12907,6 @@
         "safe": 542.0106989056247
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2_5-1.glb.gz",
@@ -13541,7 +12928,6 @@
         "safe": 213.14856800434544
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-2_5-1_2.glb.gz",
@@ -13563,7 +12949,6 @@
         "safe": 403.1367255617616
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/42-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-3-0_8.glb.gz",
@@ -13585,7 +12970,6 @@
         "safe": 464.52540969095946
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/42-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-3-1.glb.gz",
@@ -13607,7 +12991,6 @@
         "safe": 136.06957433228806
       },
       "images": {
-        "pavilion": "/datasets/approach1/42-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/42-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/42-3-3-1_2.glb.gz",
@@ -13629,7 +13012,6 @@
         "safe": 147.10848188427371
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-1-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-1-1.glb.gz",
@@ -13651,7 +13033,6 @@
         "safe": 13.725217334619872
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-1_5-0_8.glb.gz",
@@ -13673,7 +13054,6 @@
         "safe": 218.81546568454198
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-1_5-1.glb.gz",
@@ -13695,7 +13075,6 @@
         "safe": 18.985684233603905
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-2-0_8.glb.gz",
@@ -13717,7 +13096,6 @@
         "safe": 318.849329055496
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-2-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-2-1.glb.gz",
@@ -13739,7 +13117,6 @@
         "safe": 33.25259201264096
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-2_5-0_8.glb.gz",
@@ -13761,7 +13138,6 @@
         "safe": 404.6883537597571
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-2_5-1.glb.gz",
@@ -13783,7 +13159,6 @@
         "safe": 1304.0309928566878
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-2_5-1_2.glb.gz",
@@ -13805,7 +13180,6 @@
         "safe": 26.19239922913151
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-3-0_8.glb.gz",
@@ -13827,7 +13201,6 @@
         "safe": 462.6152585284158
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-3-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-3-1.glb.gz",
@@ -13849,7 +13222,6 @@
         "safe": 1126.5978769175438
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1-3-1_2.glb.gz",
@@ -13871,7 +13243,6 @@
         "safe": 35.337210574979665
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-1-0_8.glb.gz",
@@ -13893,7 +13264,6 @@
         "safe": 317.4968107113563
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-1-1.glb.gz",
@@ -13915,7 +13285,6 @@
         "safe": 63.60057140723121
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-1_5-0_8.glb.gz",
@@ -13937,7 +13306,6 @@
         "safe": 535.4031952547475
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-1_5-1.glb.gz",
@@ -13959,7 +13327,6 @@
         "safe": 1270.4882535940947
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-1_5-1_2.glb.gz",
@@ -13981,7 +13348,6 @@
         "safe": 97.78642497243531
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2-0_8.glb.gz",
@@ -14003,7 +13369,6 @@
         "safe": 635.2770914089302
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2-1.glb.gz",
@@ -14025,7 +13390,6 @@
         "safe": 1075.0642735004672
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2-1_2.glb.gz",
@@ -14047,7 +13411,6 @@
         "safe": 114.87643799926703
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2_5-0_8.glb.gz",
@@ -14069,7 +13432,6 @@
         "safe": 697.2104340134874
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2_5-1.glb.gz",
@@ -14091,7 +13453,6 @@
         "safe": 932.9087382375599
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-2_5-1_2.glb.gz",
@@ -14113,7 +13474,6 @@
         "safe": 158.46225914093327
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-3-0_8.glb.gz",
@@ -14135,7 +13495,6 @@
         "safe": 733.8881484527194
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-3-1.glb.gz",
@@ -14157,7 +13516,6 @@
         "safe": 806.5512498470691
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-1_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-1_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-1_5-3-1_2.glb.gz",
@@ -14179,7 +13537,6 @@
         "safe": 106.03121055741073
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-1-0_8.glb.gz",
@@ -14201,7 +13558,6 @@
         "safe": 542.7942642577536
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-1-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-1-1.glb.gz",
@@ -14223,7 +13579,6 @@
         "safe": 143.03038462480524
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-1_5-0_8.glb.gz",
@@ -14245,7 +13600,6 @@
         "safe": 694.621759325092
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-1_5-1.glb.gz",
@@ -14267,7 +13621,6 @@
         "safe": 1063.120513089592
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-1_5-1_2.glb.gz",
@@ -14289,7 +13642,6 @@
         "safe": 175.318609248086
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2-0_8.glb.gz",
@@ -14311,7 +13663,6 @@
         "safe": 776.5711336053852
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2-1.glb.gz",
@@ -14333,7 +13684,6 @@
         "safe": 856.1348126497803
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2-1_2.glb.gz",
@@ -14355,7 +13705,6 @@
         "safe": 271.8746465728291
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2_5-0_8.glb.gz",
@@ -14377,7 +13726,6 @@
         "safe": 797.0350946056973
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2_5-1.glb.gz",
@@ -14399,7 +13747,6 @@
         "safe": 730.0007578493035
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-2_5-1_2.glb.gz",
@@ -14421,7 +13768,6 @@
         "safe": 311.0064464287226
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-3-0_8.glb.gz",
@@ -14443,7 +13789,6 @@
         "safe": 785.821411182132
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-3-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-3-1.glb.gz",
@@ -14465,7 +13810,6 @@
         "safe": 620.2123674456479
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2-3-1_2.glb.gz",
@@ -14487,7 +13831,6 @@
         "safe": 116.45243678690287
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1-0_8.glb.gz",
@@ -14509,7 +13852,6 @@
         "safe": 675.9907844765656
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1-1.glb.gz",
@@ -14531,7 +13873,6 @@
         "safe": 1076.7299287227365
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1-1_2.glb.gz",
@@ -14553,7 +13894,6 @@
         "safe": 202.0847082927581
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1_5-0_8.glb.gz",
@@ -14575,7 +13915,6 @@
         "safe": 770.6940328640144
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1_5-1.glb.gz",
@@ -14597,7 +13936,6 @@
         "safe": 797.7916661389429
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-1_5-1_2.glb.gz",
@@ -14619,7 +13957,6 @@
         "safe": 279.9800916966985
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2-0_8.glb.gz",
@@ -14641,7 +13978,6 @@
         "safe": 797.8161328030428
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2-1.glb.gz",
@@ -14663,7 +13999,6 @@
         "safe": 620.3703592491795
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2-1_2.glb.gz",
@@ -14685,7 +14020,6 @@
         "safe": 336.2813404457196
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2_5-0_8.glb.gz",
@@ -14707,7 +14041,6 @@
         "safe": 753.6563760003153
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2_5-1.glb.gz",
@@ -14729,7 +14062,6 @@
         "safe": 495.05498337156035
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-2_5-1_2.glb.gz",
@@ -14751,7 +14083,6 @@
         "safe": 352.85868436285165
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-3-0_8.glb.gz",
@@ -14773,7 +14104,6 @@
         "safe": 699.7948201967953
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-3-1-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-3-1.glb.gz",
@@ -14795,7 +14125,6 @@
         "safe": 382.4800631747571
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-2_5-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-2_5-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-2_5-3-1_2.glb.gz",
@@ -14817,7 +14146,6 @@
         "safe": 158.70059457426038
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1-0_8.glb.gz",
@@ -14839,7 +14167,6 @@
         "safe": 707.8378549139464
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1-1-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1-1.glb.gz",
@@ -14861,7 +14188,6 @@
         "safe": 884.1309266689769
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1-1_2.glb.gz",
@@ -14883,7 +14209,6 @@
         "safe": 271.93163267430197
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1_5-0_8.glb.gz",
@@ -14905,7 +14230,6 @@
         "safe": 755.298294261416
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1_5-1.glb.gz",
@@ -14927,7 +14251,6 @@
         "safe": 635.7976943731788
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-1_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-3-1_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-1_5-1_2.glb.gz",
@@ -14949,7 +14272,6 @@
         "safe": 336.9439212356905
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2-0_8.glb.gz",
@@ -14971,7 +14293,6 @@
         "safe": 695.5835961522404
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2-1-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2-1.glb.gz",
@@ -14993,7 +14314,6 @@
         "safe": 450.6394993960044
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2-1_2.glb.gz",
@@ -15015,7 +14335,6 @@
         "safe": 352.0721272733372
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2_5-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2_5-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2_5-0_8.glb.gz",
@@ -15037,7 +14356,6 @@
         "safe": 628.7291108153715
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2_5-1-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2_5-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2_5-1.glb.gz",
@@ -15059,7 +14377,6 @@
         "safe": 330.0068492934596
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-2_5-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-3-2_5-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-2_5-1_2.glb.gz",
@@ -15081,7 +14398,6 @@
         "safe": 322.3939338982825
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-3-0_8-pavilion.jpg",
         "site": "/datasets/approach1/48-3-3-0_8-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-3-0_8.glb.gz",
@@ -15103,7 +14419,6 @@
         "safe": 520.0956150447583
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-3-1-pavilion.jpg",
         "site": "/datasets/approach1/48-3-3-1-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-3-1.glb.gz",
@@ -15125,7 +14440,6 @@
         "safe": 260.69163282943373
       },
       "images": {
-        "pavilion": "/datasets/approach1/48-3-3-1_2-pavilion.jpg",
         "site": "/datasets/approach1/48-3-3-1_2-site.jpg"
       },
       "model": "/datasets/approach1/models/48-3-3-1_2.glb.gz",
@@ -15838,5 +15152,79 @@
       "status": "invalid",
       "error": "Expected one calculated area from RESTRICTED AREA FOR PUBLIC, received 0"
     }
-  ]
+  ],
+  "surroundings": {
+    "origin": [
+      7.676157061668252,
+      42.94173301133731,
+      0
+    ],
+    "source": "SITE.3dm",
+    "vertices": 139716,
+    "materials": 8,
+    "skippedCurves": 7,
+    "siteCamera": {
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "distance": 110
+    },
+    "model": "/datasets/approach1/models/site-context.glb.gz",
+    "samplePositions": {
+      "0": [
+        -0.21874069769753834,
+        0,
+        21.63684313852904
+      ],
+      "2": [
+        3.2109273638630436,
+        0,
+        -4.961457260171052
+      ],
+      "3": [
+        8.522007463221115,
+        0,
+        35.45098529511353
+      ],
+      "6": [
+        -9.393177558548912,
+        0,
+        -8.405116420816128
+      ],
+      "9": [
+        0.13447788618840217,
+        0,
+        31.902855209061332
+      ],
+      "12": [
+        -3.8605908198282712,
+        0,
+        15.113483817452227
+      ],
+      "19": [
+        -10.691330578565896,
+        0,
+        -25.82988897797268
+      ],
+      "22": [
+        2.5952404681288614,
+        0,
+        25.844371071265066
+      ],
+      "42": [
+        1.3447123022285004,
+        0,
+        7.350928989575415
+      ],
+      "48": [
+        0.00350541115923253,
+        0,
+        -20.026016344476986
+      ]
+    },
+    "triangles": 230637,
+    "objects": 602
+  }
 }

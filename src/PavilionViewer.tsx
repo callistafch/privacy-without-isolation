@@ -1,48 +1,45 @@
-import { createElement, useEffect, useRef, useState } from 'react';
+import {createElement,useEffect,useRef,useState} from 'react';
 import '@google/model-viewer';
-import { Button } from './components/ui/button';
-
-type ViewerElement = HTMLElement & { cameraOrbit: string; jumpCameraToGoal: () => void };
-
-export default function PavilionViewer({model, poster, iteration}: {model:string;poster:string;iteration:number}) {
-  const viewer = useRef<ViewerElement|null>(null);
-  const [failed,setFailed] = useState(false);
-  const [source,setSource] = useState<string>();
-  useEffect(()=>{
-    const controller=new AbortController();
-    let objectUrl:string|undefined;
-    setFailed(false);setSource(undefined);
-    fetch(model,{signal:controller.signal}).then(async response=>{
-      if(!response.ok)throw new Error('Model download failed');
-      let bytes=await response.arrayBuffer();
-      const header=new Uint8Array(bytes,0,Math.min(bytes.byteLength,2));
-      if(header[0]===31&&header[1]===139){
-        const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-        bytes=await new Response(stream).arrayBuffer();
-      }
-      if(controller.signal.aborted)return;
-      objectUrl=URL.createObjectURL(new Blob([bytes],{type:'model/gltf-binary'}));
-      setSource(objectUrl);
-    }).catch(()=>{if(!controller.signal.aborted)setFailed(true);});
-    return ()=>{controller.abort();if(objectUrl)URL.revokeObjectURL(objectUrl);};
-  },[model]);
-  useEffect(()=>{
-    const element=viewer.current;
-    if(!element)return;
-    setFailed(false);
-    const error=()=>setFailed(true);
-    element.addEventListener('error',error);
-    return ()=>element.removeEventListener('error',error);
-  },[model]);
-  return <div className="pavilion-viewer">
-    {createElement('model-viewer', {
-      ref:viewer, src:source, poster, alt:'Rotatable pavilion geometry for saved iteration '+iteration,
-      'camera-controls':true, 'touch-action':'pan-y', 'shadow-intensity':'0.7',
-      'camera-orbit':'35deg 70deg auto', 'field-of-view':'35deg',
-      'interaction-prompt':'auto', 'ar':false,
-      style:{display:'block',width:'100%',height:'100%',background:'#f3f3ef'},
-    })}
-    <div className="viewer-tools"><span>Drag to rotate · Scroll or pinch to zoom</span><Button variant="ghost" onClick={()=>{if(viewer.current){viewer.current.cameraOrbit='35deg 70deg auto';viewer.current.jumpCameraToGoal();}}}>Reset view</Button></div>
-    {failed&&<p className="viewer-error" role="alert">The 3D model could not load. The saved image is shown.</p>}
-  </div>;
+import {Button} from './components/ui/button';
+import {combineGlb,fetchGlb,loadSite,type SiteContext,type Vec3} from './gltfContext';
+type ViewerElement=HTMLElement&{cameraOrbit:string;cameraTarget:string;jumpCameraToGoal:()=>void};
+type Props={model:string;context:SiteContext;position:Vec3;height:number;radius:number;iteration:number};
+const targetText=(p:Vec3)=>p.map(value=>value+'m').join(' ');
+export default function PavilionViewer({model,context,position,height,radius,iteration}:Props){
+ const viewer=useRef<ViewerElement|null>(null);
+ const [source,setSource]=useState<string>();
+ const [phase,setPhase]=useState<'loading'|'ready'|'failed'>('loading');
+ const [retry,setRetry]=useState(0);
+ const px=position[0],py=position[1],pz=position[2];
+ const focus=targetText([px,py+height+1.8,pz]);
+ const orbit='35deg 70deg '+Math.max(14,radius*5)+'m';
+ useEffect(()=>{
+  const controller=new AbortController();let url:string|undefined;
+  setPhase('loading');setSource(undefined);
+  Promise.all([loadSite(context.model),fetchGlb(model,controller.signal)]).then(([site,pavilion])=>{
+   if(controller.signal.aborted)return;
+   const bytes=combineGlb(site,pavilion,[px,py,pz]);
+   url=URL.createObjectURL(new Blob([bytes],{type:'model/gltf-binary'}));setSource(url);
+  }).catch(()=>{if(!controller.signal.aborted)setPhase('failed');});
+  return ()=>{controller.abort();if(url)URL.revokeObjectURL(url);};
+ },[model,context.model,px,py,pz,retry]);
+ useEffect(()=>{
+  const element=viewer.current;if(!element)return;
+  const loaded=()=>setPhase('ready'),failed=()=>setPhase('failed');
+  element.addEventListener('load',loaded);element.addEventListener('error',failed);
+  if(source)element.setAttribute('src',source);else element.removeAttribute('src');
+  return ()=>{element.removeEventListener('load',loaded);element.removeEventListener('error',failed);};
+ },[source]);
+ function frameSite(){if(viewer.current){viewer.current.cameraTarget=targetText(context.siteCamera.target);viewer.current.cameraOrbit='35deg 35deg '+context.siteCamera.distance+'m';viewer.current.jumpCameraToGoal();}}
+ function framePavilion(){if(viewer.current){viewer.current.cameraTarget=focus;viewer.current.cameraOrbit=orbit;viewer.current.jumpCameraToGoal();}}
+ return <div className="pavilion-viewer" aria-busy={phase==='loading'}>
+  {createElement('model-viewer',{ref:viewer,alt:'Rotatable pavilion and site surroundings for saved iteration '+iteration,
+   'camera-controls':true,'touch-action':'pan-y','camera-orbit':orbit,'camera-target':focus,'field-of-view':'35deg',
+   'min-camera-orbit':'auto 10deg 3m','max-camera-orbit':'auto 85deg 600m','shadow-intensity':'0',
+   'interaction-prompt':'none',loading:'eager',reveal:'auto',
+   style:{display:'block',width:'100%',height:'100%',background:'#f3f3ef'}})}
+  {phase==='loading'&&<p className="viewer-loading" role="status">Loading interactive 3D site…</p>}
+  {phase==='failed'&&<div className="viewer-error" role="alert">The 3D scene could not load. <Button variant="ghost" onClick={()=>setRetry(n=>n+1)}>Retry 3D view</Button></div>}
+  <div className="viewer-tools"><span>Drag to rotate · Scroll or pinch to zoom</span><div><Button variant="ghost" onClick={frameSite}>View site</Button><Button variant="ghost" onClick={framePavilion}>Reset view</Button></div></div>
+ </div>;
 }

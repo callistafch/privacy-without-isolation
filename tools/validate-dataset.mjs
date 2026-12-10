@@ -18,7 +18,8 @@ for(const row of data.iterations){
  for(const key of ['playground','restricted','safe'])if(!Number.isFinite(row.areas[key])||row.areas[key]<0)throw Error('Invalid area');
  if(!row.model||!row.model.startsWith('/datasets/approach1/models/')||!row.model.endsWith('.glb.gz'))throw Error('Missing rotatable pavilion geometry');
  if(metadataOnly)continue;
- for(const key of ['pavilion','site']){
+ if('pavilion' in row.images)throw Error('Perspective screenshots must not be in the dataset');
+ for(const key of ['site']){
   const file=path.resolve('public','.'+row.images[key]);
   if(!file.startsWith(base+path.sep))throw Error('Invalid image path');
   if((await stat(file)).size<1000)throw Error('Empty viewport');
@@ -43,4 +44,13 @@ if(data.complete){
  for(const sample of samples)for(const height of sizes)for(const radius of sizes)for(const wall of walls){if(!keys.has(JSON.stringify([sample,height,radius,wall])))throw Error('Missing requested combination');}
  for(const row of data.failed??[])if(!row.error)throw Error('Missing Grasshopper error explanation');
  console.log('Verified all 750 requested combinations are accounted for.');
+}
+
+if(!data.surroundings?.model||!data.axes.samplePosition.every(i=>data.surroundings.samplePositions[i]?.length===3&&data.surroundings.samplePositions[i].every(Number.isFinite)))throw Error('Missing site coordinate mapping');
+if(!metadataOnly){
+ const site=gunzipSync(await readFile(path.resolve('public','.'+data.surroundings.model)));
+ if(site.toString('ascii',0,4)!=='glTF'||site.readUInt32LE(8)!==site.length)throw Error('Invalid shared surroundings geometry');
+ const scene=JSON.parse(site.toString('utf8',20,20+site.readUInt32LE(12)));
+ if(!scene.meshes?.[0]?.primitives?.length)throw Error('Empty surroundings geometry');
+ console.log('Verified shared 3D surroundings and all ten sample coordinates; no perspective screenshots.');
 }

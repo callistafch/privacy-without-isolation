@@ -82,12 +82,12 @@ def main():
                 if not all(math.isfinite(result['areas'][key]) and result['areas'][key]>=0 for key in ['playground','restricted','safe']):raise RuntimeError('Invalid numeric area output')
                 folder=output/'media'/identity
                 folder.mkdir(exist_ok=True)
-                for view in ['pavilion','site']:
+                for view in ['site']:
                     raw=base64.b64decode(result['images'][view].split(',',1)[1])
                     Image.open(io.BytesIO(raw)).convert('RGB').save(folder/(view+'.jpg'),quality=88,optimize=True)
                 raw_model=ROOT/'public'/result['model'].lstrip('/')
                 (folder/'pavilion.glb.gz').write_bytes(gzip.compress(raw_model.read_bytes(),compresslevel=9,mtime=0))
-                record={'id':identity,'parameters':parameters,'status':'ready','areas':result['areas'],'images':{'pavilion':'media/'+identity+'/pavilion.jpg','site':'media/'+identity+'/site.jpg'},'model':'media/'+identity+'/pavilion.glb.gz','calculatedAt':result['calculatedAt'],'source':'APPROACH 1.gh'}
+                record={'id':identity,'parameters':parameters,'status':'ready','areas':result['areas'],'images':{'site':'media/'+identity+'/site.jpg'},'model':'media/'+identity+'/pavilion.glb.gz','calculatedAt':result['calculatedAt'],'source':'APPROACH 1.gh'}
                 if raw_model.resolve().is_relative_to((ROOT/'public/datasets/approach1/models').resolve()):raw_model.unlink(missing_ok=True)
             database.execute('UPDATE iterations SET status=?,result=? WHERE id=?',(record['status'],json.dumps(record),identity));database.commit()
             sample_manifest(parameters['samplePosition'])

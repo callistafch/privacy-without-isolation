@@ -8,7 +8,7 @@ All 750 requested combinations were calculated in Rhino using APPROACH 1.gh. The
 
 The grid uses sample positions 0, 2, 3, 6, 9, 12, 19, 22, 42, 48; platform height and radius 1.0-3.0 m in 0.5 m steps; and wall height 0.8-1.2 m in 0.2 m steps. No other combinations are included.
 
-Every complete result includes an exported rotatable GLB pavilion, perspective image, site top view, and three exact area outputs in square meters. The index.json manifest and combinations.csv report account for all 750 combinations. All 2,058 model/image assets were validated and their uploaded Git blob checksums matched the local files.
+Every complete result includes an exported rotatable GLB pavilion, a site top view, and three exact area outputs in square meters. The interactive preview combines the pavilion with one shared 3D export of the visible Rhino site: trees, landscape, paths, fences, roads, and adjacent buildings. Sample positions use the actual Grasshopper point coordinates. Site materials use lightweight colors sampled from the source textures. View site frames the park; Reset view returns to the selected pavilion. No perspective screenshots are loaded or stored in the website dataset. The index.json manifest and combinations.csv report account for all 750 combinations. The 686 pavilion models, 686 top views, and shared surroundings model are validated. The site asset is downloaded once and reused across parameter changes; pavilion geometry and calculated areas are unchanged.
 
 For an unavailable combination, the page clearly labels the nearest valid saved option. The requested slider values remain visible, and the actual parameters used for the displayed model, views, and results are listed separately. Visitors do not need Rhino or a local bridge.
 

@@ -4,9 +4,7 @@ React, TypeScript, Vite, Tailwind CSS, and shadcn/ui exhibition website.
 
 ## Approach 1
 
-The sliders request Sample Position 0–50 (step 1), Platform Height 1.0–3.0 m (step 0.2), Platform Radius 1.0–3.0 m (step 0.2), and Wall Height 0.6–1.2 m (step 0.1).
-
-The revised dataset was recomputed from APPROACH 1.gh in Rhino. It contains 70 successful sample sets from 77 attempted one-parameter sweeps around the defaults. Seven sets produced missing calculation outputs and are excluded. This is not the full Cartesian product of 43,197 combinations.
+The selected grid uses sample positions 0, 2, 3, 6, 9, 12, 19, 22, 42, 48; platform height and radius 1.0–3.0 m in 0.5 m steps; and wall height 0.8–1.2 m in 0.2 m steps. This defines 750 combinations. Only data matching this grid is included. The full export is resumable with tools/export-full-grid.py; unavailable Grasshopper outputs are recorded explicitly.
 
 Unsaved requested combinations select the nearest valid saved option using normalized parameter distance. The original requested slider values stay visible. The exact saved parameters used for the pavilion, site image, and area values are listed separately. No area values are interpolated.
 

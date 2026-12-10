@@ -10,10 +10,11 @@ for(const row of data.iterations){
  if(seen.has(row.id))throw Error('Duplicate iteration');
  seen.add(row.id);
  for(const key of ['samplePosition','platformHeight','platformRadius','wallHeight'])if(!Number.isFinite(row.parameters[key]))throw Error('Invalid parameter');
- for(const [key,min,max,step] of [['samplePosition',0,50,1],['platformHeight',1,3,.2],['platformRadius',1,3,.2],['wallHeight',.6,1.2,.1]]){
+ for(const [key,min,max,step] of [['samplePosition',0,48,1],['platformHeight',1,3,.5],['platformRadius',1,3,.5],['wallHeight',.8,1.2,.2]]){
   const value=row.parameters[key];
   if(value<min||value>max||Math.abs((value-min)/step-Math.round((value-min)/step))>1e-6)throw Error('Parameter outside requested range or step: '+key);
  }
+ if(![0,2,3,6,9,12,19,22,42,48].includes(row.parameters.samplePosition))throw Error('Unrequested sample position');
  for(const key of ['playground','restricted','safe'])if(!Number.isFinite(row.areas[key])||row.areas[key]<0)throw Error('Invalid area');
  if(!row.model||!row.model.startsWith('/datasets/approach1/models/')||!row.model.endsWith('.glb.gz'))throw Error('Missing rotatable pavilion geometry');
  if(metadataOnly)continue;

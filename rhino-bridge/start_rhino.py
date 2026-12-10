@@ -53,11 +53,18 @@ def solve(job):
  p=job["parameters"]
  for key,guid in SLIDERS.items():
   slider=ghdoc.FindObject(Guid(guid),False)
+  if key in ["platformHeight","platformRadius"]:
+   slider.Slider.Type=Grasshopper.GUI.Base.GH_SliderAccuracy.Float
+   slider.Slider.DecimalPlaces=1
   raw=p[key]*5 if key in ["platformHeight","platformRadius"] else p[key]
   slider.SetSliderValue(Decimal.Parse(str(raw),System.Globalization.CultureInfo.InvariantCulture))
   slider.ExpireSolution(False)
  ghdoc.Enabled=True
  ghdoc.NewSolution(False)
+ for key,guid in SLIDERS.items():
+  actual=get_number(ghdoc.FindObject(Guid(guid),False))
+  if abs(actual-p[key])>0.000001:
+   raise Exception("Slider precision mismatch for "+key+": requested "+str(p[key])+", evaluated "+str(actual))
  errors=[]
  for obj in ghdoc.Objects:
   try:

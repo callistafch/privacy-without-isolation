@@ -62,7 +62,7 @@ def export():
   f.write(struct.pack('<III',0x46546c67,2,12+8+len(encoded)+8+len(raw)))
   f.write(struct.pack('<II',len(encoded),0x4e4f534a));f.write(encoded)
   f.write(struct.pack('<II',len(raw),0x004e4942));f.write(raw)
- metadata={'model':'/datasets/approach1/models/site-context.glb.gz','samplePositions':positions,'siteCamera':{'target':[0,1,0],'distance':110},'source':'SITE.3dm','origin':origin,'objects':objects,'triangles':triangles,'vertices':vertices,'materials':len(materials),'skippedCurves':skipped}
+ metadata={'model':'/datasets/approach1/models/site-context.glb.gz','samplePositions':positions,'siteCamera':{'target':[0,1,0],'distance':150},'source':'SITE.3dm','origin':origin,'objects':objects,'triangles':triangles,'vertices':vertices,'materials':len(materials),'skippedCurves':skipped}
  with open(os.path.join(WORK,'site-context.json'),'w') as f:json.dump(metadata,f,indent=2)
  print('Shared site exported: '+str(objects)+' objects, '+str(triangles)+' triangles')
 

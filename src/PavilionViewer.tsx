@@ -12,7 +12,8 @@ export default function PavilionViewer({model,context,position,height,radius,ite
  const [retry,setRetry]=useState(0);
  const px=position[0],py=position[1],pz=position[2];
  const focus=targetText([px,py+height+1.8,pz]);
- const orbit='35deg 70deg '+Math.max(14,radius*5)+'m';
+ const bearing=Math.atan2(-px,-pz)*180/Math.PI;
+ const orbit=bearing+'deg 70deg '+Math.max(18,radius*5+5)+'m';
  useEffect(()=>{
   const controller=new AbortController();let url:string|undefined;
   setPhase('loading');setSource(undefined);

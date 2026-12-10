@@ -4,7 +4,7 @@
   "framework": "vite",
   "rewrites": [
     {
-      "destination": "https://raw.githubusercontent.com/callistafch/privacy-without-isolation/d07152f6db99c2ffa42e3144e045fe1e441f25d9/public/datasets/approach1/:path*",
+      "destination": "https://raw.githubusercontent.com/callistafch/privacy-without-isolation/a8ae1414d23afb13a5acc7f60c708d312a45800e/public/datasets/approach1/:path*",
       "source": "/datasets/approach1/:path*"
     },
     {
@@ -25,6 +25,19 @@
         }
       ],
       "source": "/datasets/approach1/models/:path*.glb.gz"
+    },
+    {
+      "headers": [
+        {
+          "value": "gzip",
+          "key": "Content-Encoding"
+        },
+        {
+          "value": "model/gltf-binary",
+          "key": "Content-Type"
+        }
+      ],
+      "source": "/datasets/approach1/areas/:path*.glb.gz"
     }
   ]
 }

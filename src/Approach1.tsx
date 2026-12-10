@@ -1,10 +1,10 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Button } from './components/ui/button';
-import type {SiteContext} from './gltfContext';
+import type {AreaKey,AreaVisibility,SiteContext,ViewMode} from './gltfContext';
 const PavilionViewer=lazy(()=>import('./PavilionViewer'));
 
 type Parameters = {samplePosition:number;platformHeight:number;platformRadius:number;wallHeight:number};
-type Iteration = {id:string;parameters:Parameters;areas:{playground:number;restricted:number;safe:number};images:{site:string};model:string;calculatedAt:number;source:string};
+type Iteration = {id:string;parameters:Parameters;areas:{playground:number;restricted:number;safe:number};images:{site:string};model:string;areaModel:string;calculatedAt:number;source:string};
 type Dataset = {schemaVersion:number;iterations:Iteration[];surroundings:SiteContext;failed?:{parameters:Parameters;error:string}[];totalCombinations?:number;complete?:boolean;repositoryUrl?:string};
 const samplePositions=[0,2,3,6,9,12,19,22,42,48];
 const controls:{key:keyof Parameters;label:string;unit:string;min:number;max:number;step:number}[]=[
@@ -20,7 +20,7 @@ function validateDataset(value:Dataset):Dataset {
  if(!value.surroundings?.model||!samplePositions.every(i=>value.surroundings.samplePositions?.[i]?.length===3&&value.surroundings.samplePositions[i].every(Number.isFinite)))throw new Error('The shared site surroundings are incomplete.');
  const seen=new Set<string>();
  for(const row of value.iterations){
-  if(!row.id||seen.has(row.id)||!controls.every(c=>Number.isFinite(row.parameters?.[c.key]))||!['playground','restricted','safe'].every(key=>Number.isFinite(row.areas?.[key as keyof Iteration['areas']]))||!row.model||!row.images?.site)throw new Error('The iteration dataset is incomplete.');
+  if(!row.id||seen.has(row.id)||!controls.every(c=>Number.isFinite(row.parameters?.[c.key]))||!['playground','restricted','safe'].every(key=>Number.isFinite(row.areas?.[key as keyof Iteration['areas']]))||!row.model||!row.areaModel||!row.images?.site)throw new Error('The iteration dataset is incomplete.');
   seen.add(row.id);
  }
  return value;
@@ -31,6 +31,9 @@ function preload(src:string){
 function readHistory():string[]{try{const value=JSON.parse(localStorage.getItem(historyKey)??'[]');return Array.isArray(value)?value.filter((id:unknown):id is string=>typeof id==='string').slice(-100):[]}catch{return []}}
 export default function Approach1(){
  const [dataset,setDataset]=useState<Dataset|null>(null);
+ const [viewMode,setViewMode]=useState<ViewMode>('site');
+ const [visibleAreas,setVisibleAreas]=useState<AreaVisibility>({playground:true,restricted:true,safe:true});
+ const toggleArea=(key:AreaKey)=>setVisibleAreas(previous=>({...previous,[key]:!previous[key]}));
  const [selected,setSelected]=useState<Iteration|null>(null);
  const [requested,setRequested]=useState<Parameters>(defaults);
  const [displayed,setDisplayed]=useState<Iteration|null>(null);
@@ -92,7 +95,7 @@ export default function Approach1(){
  return <article className="approach-one" aria-label="Approach 1 parametric study">
   <div className="approach-workspace">
    <div className="rhino-views" aria-busy={loading}>
-    <figure>{displayed&&dataset?<Suspense fallback={<div className="dataset-view-placeholder pavilion">Loading interactive 3D site…</div>}><PavilionViewer key={displayed.id} model={displayed.model} context={dataset.surroundings} position={dataset.surroundings.samplePositions[displayed.parameters.samplePosition]} iteration={iterationNumber}/></Suspense>:<div className="dataset-view-placeholder pavilion">{error?'3D view unavailable':'Loading interactive 3D site…'}</div>}<figcaption>Pavilion and surroundings{displayed?' · iteration '+iterationNumber:''}{loading&&displayed?' · loading selection…':''}</figcaption></figure>
+    <figure>{displayed&&dataset?<Suspense fallback={<div className="dataset-view-placeholder pavilion">Loading interactive 3D site…</div>}><PavilionViewer key={displayed.id} model={displayed.model} areaModel={displayed.areaModel} areas={displayed.areas} mode={viewMode} onModeChange={setViewMode} visibleAreas={visibleAreas} onAreaToggle={toggleArea} context={dataset.surroundings} position={dataset.surroundings.samplePositions[displayed.parameters.samplePosition]} iteration={iterationNumber}/></Suspense>:<div className="dataset-view-placeholder pavilion">{error?'3D view unavailable':'Loading interactive 3D site…'}</div>}<figcaption>{viewMode==='site'?'Pavilion, surroundings, and calculated areas':'Pavilion only'}{displayed?' · iteration '+iterationNumber:''}{loading&&displayed?' · loading selection…':''}</figcaption></figure>
     <figure>{displayed?<img src={displayed.images.site} alt={'Calculated site top view for saved iteration '+iterationNumber}/>:<div className="dataset-view-placeholder site">{error?'Top view unavailable':'Loading site top view…'}</div>}<figcaption>Site top view{displayed?' · iteration '+iterationNumber:''}</figcaption></figure>
    </div>
    <aside className="parameter-panel">

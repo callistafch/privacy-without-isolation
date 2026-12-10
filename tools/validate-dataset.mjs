@@ -17,6 +17,7 @@ for(const row of data.iterations){
  if(![0,2,3,6,9,12,19,22,42,48].includes(row.parameters.samplePosition))throw Error('Unrequested sample position');
  for(const key of ['playground','restricted','safe'])if(!Number.isFinite(row.areas[key])||row.areas[key]<0)throw Error('Invalid area');
  if(!row.model||!row.model.startsWith('/datasets/approach1/models/')||!row.model.endsWith('.glb.gz'))throw Error('Missing rotatable pavilion geometry');
+ if(!row.areaModel?.startsWith('/datasets/approach1/areas/')||!row.areaModel.endsWith('.glb.gz'))throw Error('Missing calculated area geometry');
  if(metadataOnly)continue;
  if('pavilion' in row.images)throw Error('Perspective screenshots must not be in the dataset');
  for(const key of ['site']){
@@ -33,6 +34,15 @@ for(const row of data.iterations){
  if(model.toString('ascii',0,4)!=='glTF'||model.readUInt32LE(4)!==2||model.readUInt32LE(8)!==model.length)throw Error('Invalid GLB model');
  const scene=JSON.parse(model.toString('utf8',20,20+model.readUInt32LE(12)));
  if(!scene.meshes?.[0]?.primitives?.length)throw Error('Empty pavilion geometry');
+ const region=gunzipSync(await readFile(path.resolve('public','.'+row.areaModel)));
+ if(region.toString('ascii',0,4)!=='glTF'||region.readUInt32LE(8)!==region.length)throw Error('Invalid result-area geometry');
+ const areas=JSON.parse(region.toString('utf8',20,20+region.readUInt32LE(12)));
+ if(areas.asset.extras?.iterationId!==row.id||areas.nodes.length!==3)throw Error('Area geometry is for the wrong iteration');
+ for(const key of ['playground','restricted','safe']){
+  const audit=areas.asset.extras.geometry[key];
+  if(!audit||Math.abs(audit.exactArea-row.areas[key])>Math.max(.00001,row.areas[key]*1e-8)||Math.abs(audit.meshArea-row.areas[key])>Math.max(.005,row.areas[key]*.0005))throw Error('Area geometry differs from saved calculation');
+  if(!areas.nodes.some(n=>n.extras?.areaKey===key))throw Error('Missing calculated area layer');
+ }
 }
 console.log('Validated '+data.iterations.length+' iterations'+(metadataOnly?' (metadata)':': exact ranges, areas, images, and actual 3D geometry')+'.');
 

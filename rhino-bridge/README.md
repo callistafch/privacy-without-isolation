@@ -9,3 +9,5 @@ The requested grid and resumable exporter are in tools/export-full-grid.py. Heig
 export_site.py exports visible static site geometry once for all iterations. It uses the authored site origin and the actual Grasshopper sample point list to align each local pavilion. The generated site-context metadata and texture-color inputs live in the workspace work/site directory. The public manifest stores the shared model URL and coordinate map.
 
 The local HTTP server is an optional authoring aid. Visitors use only the public GitHub/Vercel assets.
+
+Area-only export: run export_areas.py inside Rhino with the same source definition. It exports the actual input geometry of the three Area components for the saved valid rows. It verifies numeric outputs, mesh area tolerance, and parameter precision, and checkpoints in work/areas. A work/areas/stop.flag file stops the timer cleanly.

@@ -40,7 +40,7 @@ export default function PavilionViewer({model,areaModel,areas,context,position,i
    if(site&&regions)site=decodeGlb(combineGlb(site,selectAreaLayers(regions,{playground,restricted,safe}),placement,'Calculated areas at their saved site position'));
    const bytes=site?combineGlb(site,pavilion,placement):encodeGlb(pavilion);
    url=URL.createObjectURL(new Blob([bytes],{type:'model/gltf-binary'}));setSource(url);
-  }).catch(()=>{if(!cancelled)setPhase('failed');});
+  }).catch(error=>{if(!cancelled){console.error('3D preview failed',error);setPhase('failed');}});
   return ()=>{cancelled=true;if(url)URL.revokeObjectURL(url);};
  },[model,areaModel,context.model,px,py,pz,bearing,retry,mode,playground,restricted,safe]);
  useEffect(()=>{

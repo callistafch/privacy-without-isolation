@@ -62,6 +62,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179384
+      },
+      "areaModel": "/datasets/approach2/areas/1-1_8-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.8887300491333,
+            54.396629333496094,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 20.77817030892038,
+        "empty": false,
+        "exactArea": 20.77817323201257
       }
     },
     {
@@ -100,6 +120,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179384
+      },
+      "areaModel": "/datasets/approach2/areas/1-1_8-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.8887300491333,
+            54.396629333496094,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 20.77817030892038,
+        "empty": false,
+        "exactArea": 20.77817323201257
       }
     },
     {
@@ -138,6 +178,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179384
+      },
+      "areaModel": "/datasets/approach2/areas/1-1_8-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            6.408945560455322,
+            52.635990142822266,
+            0.0
+          ],
+          [
+            8.8795166015625,
+            54.396629333496094,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 2.5983331574152544,
+        "empty": false,
+        "exactArea": 2.5983299588214845
       }
     },
     {
@@ -176,6 +236,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179328
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -214,6 +280,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179328
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -252,6 +324,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 177516
+      },
+      "areaModel": "/datasets/approach2/areas/1-2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.136624813079834,
+            48.333778381347656,
+            0.0
+          ],
+          [
+            8.672526359558105,
+            54.26036834716797,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 20.930760887212728,
+        "empty": false,
+        "exactArea": 20.93076652308334
       }
     },
     {
@@ -290,6 +382,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 177516
+      },
+      "areaModel": "/datasets/approach2/areas/1-2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.136624813079834,
+            48.333778381347656,
+            0.0
+          ],
+          [
+            8.672526359558105,
+            54.26036834716797,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 20.930760887212728,
+        "empty": false,
+        "exactArea": 20.93076652308334
       }
     },
     {
@@ -328,6 +440,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 177516
+      },
+      "areaModel": "/datasets/approach2/areas/1-2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            6.226455211639404,
+            51.457454681396484,
+            0.0
+          ],
+          [
+            8.330062866210938,
+            54.26036834716797,
+            0.0
+          ]
+        ],
+        "vertices": 6,
+        "triangles": 4,
+        "meshArea": 3.849886439781585,
+        "empty": false,
+        "exactArea": 3.849888677462186
       }
     },
     {
@@ -366,6 +498,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 177458
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -404,6 +542,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 177458
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -442,6 +586,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170538
+      },
+      "areaModel": "/datasets/approach2/areas/1-2_2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.8887300491333,
+            53.7899284362793,
+            0.0
+          ]
+        ],
+        "vertices": 6,
+        "triangles": 4,
+        "meshArea": 17.64370229900669,
+        "empty": false,
+        "exactArea": 17.643709135616504
       }
     },
     {
@@ -480,6 +644,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170538
+      },
+      "areaModel": "/datasets/approach2/areas/1-2_2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.8887300491333,
+            53.7899284362793,
+            0.0
+          ]
+        ],
+        "vertices": 6,
+        "triangles": 4,
+        "meshArea": 17.64370229900669,
+        "empty": false,
+        "exactArea": 17.643709135616504
       }
     },
     {
@@ -518,6 +702,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170538
+      },
+      "areaModel": "/datasets/approach2/areas/1-2_2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            6.408945560455322,
+            52.635990142822266,
+            0.0
+          ],
+          [
+            7.8707051277160645,
+            53.154991149902344,
+            0.0
+          ]
+        ],
+        "vertices": 3,
+        "triangles": 1,
+        "meshArea": 0.12788671667567542,
+        "empty": false,
+        "exactArea": 0.127886679074122
       }
     },
     {
@@ -556,6 +760,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170480
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -594,6 +804,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170480
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -632,6 +848,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171646
+      },
+      "areaModel": "/datasets/approach2/areas/1-2_4-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.460522651672363,
+            53.72854995727539,
+            0.0
+          ]
+        ],
+        "vertices": 5,
+        "triangles": 3,
+        "meshArea": 15.314846062078686,
+        "empty": false,
+        "exactArea": 15.31485121954309
       }
     },
     {
@@ -670,6 +906,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171646
+      },
+      "areaModel": "/datasets/approach2/areas/1-2_4-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            3.082674503326416,
+            48.51400375366211,
+            0.0
+          ],
+          [
+            8.460522651672363,
+            53.72854995727539,
+            0.0
+          ]
+        ],
+        "vertices": 5,
+        "triangles": 3,
+        "meshArea": 15.314846062078686,
+        "empty": false,
+        "exactArea": 15.31485121954309
       }
     },
     {
@@ -708,6 +964,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171646
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -746,6 +1008,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171590
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -784,6 +1052,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171590
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -824,6 +1098,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 183884
+      },
+      "areaModel": "/datasets/approach2/areas/2-1_8-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.319125175476074,
+            47.85734176635742,
+            0.0
+          ],
+          [
+            9.503917694091797,
+            54.87306594848633,
+            0.0
+          ]
+        ],
+        "vertices": 11,
+        "triangles": 9,
+        "meshArea": 31.040225327157714,
+        "empty": false,
+        "exactArea": 31.04022629059496
       }
     },
     {
@@ -864,6 +1158,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 183884
+      },
+      "areaModel": "/datasets/approach2/areas/2-1_8-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.319125175476074,
+            47.85734176635742,
+            0.0
+          ],
+          [
+            9.503917694091797,
+            54.87306594848633,
+            0.0
+          ]
+        ],
+        "vertices": 11,
+        "triangles": 9,
+        "meshArea": 31.040225327157714,
+        "empty": false,
+        "exactArea": 31.04022629059496
       }
     },
     {
@@ -904,6 +1218,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 183884
+      },
+      "areaModel": "/datasets/approach2/areas/2-1_8-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            5.6453962326049805,
+            50.98101806640625,
+            0.0
+          ],
+          [
+            9.503917694091797,
+            54.87306594848633,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 8.451516885823366,
+        "empty": false,
+        "exactArea": 8.451514936980189
       }
     },
     {
@@ -943,6 +1277,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 183768
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -982,6 +1322,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 183768
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1022,6 +1368,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179524
+      },
+      "areaModel": "/datasets/approach2/areas/2-2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.234286308288574,
+            47.9846305847168,
+            0.0
+          ],
+          [
+            9.737117767333984,
+            54.31930160522461,
+            0.0
+          ]
+        ],
+        "vertices": 11,
+        "triangles": 9,
+        "meshArea": 27.883504357273523,
+        "empty": false,
+        "exactArea": 27.883512158556155
       }
     },
     {
@@ -1062,6 +1428,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179524
+      },
+      "areaModel": "/datasets/approach2/areas/2-2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.234286308288574,
+            47.9846305847168,
+            0.0
+          ],
+          [
+            9.737117767333984,
+            54.31930160522461,
+            0.0
+          ]
+        ],
+        "vertices": 11,
+        "triangles": 9,
+        "meshArea": 27.883504357273523,
+        "empty": false,
+        "exactArea": 27.883512158556155
       }
     },
     {
@@ -1102,6 +1488,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179524
+      },
+      "areaModel": "/datasets/approach2/areas/2-2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            5.5605573654174805,
+            52.10661697387695,
+            0.0
+          ],
+          [
+            9.391406059265137,
+            54.10378646850586,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 3.1695865208121177,
+        "empty": false,
+        "exactArea": 3.169584838201928
       }
     },
     {
@@ -1141,6 +1547,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179408
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1180,6 +1592,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 179408
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1220,6 +1638,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178584
+      },
+      "areaModel": "/datasets/approach2/areas/2-2_2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.149447441101074,
+            47.75146484375,
+            0.0
+          ],
+          [
+            9.605753898620605,
+            54.37223815917969,
+            0.0
+          ]
+        ],
+        "vertices": 10,
+        "triangles": 8,
+        "meshArea": 27.512845866162024,
+        "empty": false,
+        "exactArea": 27.51284619081442
       }
     },
     {
@@ -1260,6 +1698,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178584
+      },
+      "areaModel": "/datasets/approach2/areas/2-2_2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.149447441101074,
+            47.75146484375,
+            0.0
+          ],
+          [
+            9.605753898620605,
+            54.37223815917969,
+            0.0
+          ]
+        ],
+        "vertices": 10,
+        "triangles": 8,
+        "meshArea": 27.512845866162024,
+        "empty": false,
+        "exactArea": 27.51284619081442
       }
     },
     {
@@ -1300,6 +1758,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178584
+      },
+      "areaModel": "/datasets/approach2/areas/2-2_2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            5.4757184982299805,
+            50.875144958496094,
+            0.0
+          ],
+          [
+            9.149734497070312,
+            53.737300872802734,
+            0.0
+          ]
+        ],
+        "vertices": 7,
+        "triangles": 5,
+        "meshArea": 3.849966569809112,
+        "empty": false,
+        "exactArea": 3.8499669627840127
       }
     },
     {
@@ -1339,6 +1817,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178468
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1378,6 +1862,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178468
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1418,6 +1908,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 169654
+      },
+      "areaModel": "/datasets/approach2/areas/2-2_4-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.064608573913574,
+            47.878753662109375,
+            0.0
+          ],
+          [
+            9.478589057922363,
+            54.363800048828125,
+            0.0
+          ]
+        ],
+        "vertices": 7,
+        "triangles": 5,
+        "meshArea": 23.878539004375853,
+        "empty": false,
+        "exactArea": 23.878539389637588
       }
     },
     {
@@ -1458,6 +1968,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 169654
+      },
+      "areaModel": "/datasets/approach2/areas/2-2_4-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            2.064608573913574,
+            47.878753662109375,
+            0.0
+          ],
+          [
+            9.478589057922363,
+            54.363800048828125,
+            0.0
+          ]
+        ],
+        "vertices": 7,
+        "triangles": 5,
+        "meshArea": 23.878539004375853,
+        "empty": false,
+        "exactArea": 23.878539389637588
       }
     },
     {
@@ -1497,6 +2027,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 169654
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1536,6 +2072,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 169540
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1575,6 +2117,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 169540
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1615,6 +2163,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178388
+      },
+      "areaModel": "/datasets/approach2/areas/3-1_8-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.9373503923416138,
+            47.799346923828125,
+            0.0
+          ],
+          [
+            10.034053802490234,
+            55.11128234863281,
+            0.0
+          ]
+        ],
+        "vertices": 12,
+        "triangles": 10,
+        "meshArea": 35.92331067752389,
+        "empty": false,
+        "exactArea": 35.92331662332356
       }
     },
     {
@@ -1655,6 +2223,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178388
+      },
+      "areaModel": "/datasets/approach2/areas/3-1_8-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.9373503923416138,
+            47.799346923828125,
+            0.0
+          ],
+          [
+            10.034053802490234,
+            55.11128234863281,
+            0.0
+          ]
+        ],
+        "vertices": 12,
+        "triangles": 10,
+        "meshArea": 35.92331067752389,
+        "empty": false,
+        "exactArea": 35.92331662332356
       }
     },
     {
@@ -1695,6 +2283,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178388
+      },
+      "areaModel": "/datasets/approach2/areas/3-1_8-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            5.2636213302612305,
+            51.457454681396484,
+            0.0
+          ],
+          [
+            10.024840354919434,
+            55.11128234863281,
+            0.0
+          ]
+        ],
+        "vertices": 11,
+        "triangles": 9,
+        "meshArea": 9.592456021928228,
+        "empty": false,
+        "exactArea": 9.592458384581672
       }
     },
     {
@@ -1734,6 +2342,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178214
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1773,6 +2387,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 178214
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1813,6 +2433,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 174588
+      },
+      "areaModel": "/datasets/approach2/areas/3-2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.8100920915603638,
+            47.719940185546875,
+            0.0
+          ],
+          [
+            10.161312103271484,
+            54.583988189697266,
+            0.0
+          ]
+        ],
+        "vertices": 10,
+        "triangles": 8,
+        "meshArea": 33.89981633674847,
+        "empty": false,
+        "exactArea": 33.899822301050754
       }
     },
     {
@@ -1853,6 +2493,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 174588
+      },
+      "areaModel": "/datasets/approach2/areas/3-2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.8100920915603638,
+            47.719940185546875,
+            0.0
+          ],
+          [
+            10.161312103271484,
+            54.583988189697266,
+            0.0
+          ]
+        ],
+        "vertices": 10,
+        "triangles": 8,
+        "meshArea": 33.89981633674847,
+        "empty": false,
+        "exactArea": 33.899822301050754
       }
     },
     {
@@ -1893,6 +2553,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 174588
+      },
+      "areaModel": "/datasets/approach2/areas/3-2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            5.1363630294799805,
+            51.457454681396484,
+            0.0
+          ],
+          [
+            9.81559944152832,
+            54.368473052978516,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 7.1446939457555345,
+        "empty": false,
+        "exactArea": 7.144697380648502
       }
     },
     {
@@ -1932,6 +2612,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 174416
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -1971,6 +2657,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 174416
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -2011,6 +2703,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170756
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_2-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.7367843389511108,
+            47.64053726196289,
+            0.0
+          ],
+          [
+            10.288570404052734,
+            55.03961181640625,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 32.8912546270592,
+        "empty": false,
+        "exactArea": 32.89126951515506
       }
     },
     {
@@ -2051,6 +2763,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170758
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_2-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.7367843389511108,
+            47.64053726196289,
+            0.0
+          ],
+          [
+            10.288570404052734,
+            55.03961181640625,
+            0.0
+          ]
+        ],
+        "vertices": 8,
+        "triangles": 6,
+        "meshArea": 32.8912546270592,
+        "empty": false,
+        "exactArea": 32.89126951515506
       }
     },
     {
@@ -2091,6 +2823,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170756
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_2-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            4.826614856719971,
+            51.76252365112305,
+            0.0
+          ],
+          [
+            9.270545959472656,
+            54.01421356201172,
+            0.0
+          ]
+        ],
+        "vertices": 7,
+        "triangles": 5,
+        "meshArea": 3.874286615260644,
+        "empty": false,
+        "exactArea": 3.8742907722041595
       }
     },
     {
@@ -2130,6 +2882,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170586
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -2169,6 +2927,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170586
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -2209,6 +2973,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171152
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_4-5.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.6095260381698608,
+            47.56113052368164,
+            0.0
+          ],
+          [
+            9.987621307373047,
+            53.96647262573242,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 32.225086839712276,
+        "empty": false,
+        "exactArea": 32.22508717128164
       }
     },
     {
@@ -2249,6 +3033,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171152
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_4-10.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            1.6095260381698608,
+            47.56113052368164,
+            0.0
+          ],
+          [
+            9.987621307373047,
+            53.96647262573242,
+            0.0
+          ]
+        ],
+        "vertices": 9,
+        "triangles": 7,
+        "meshArea": 32.225086839712276,
+        "empty": false,
+        "exactArea": 32.22508717128164
       }
     },
     {
@@ -2289,6 +3093,26 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 171150
+      },
+      "areaModel": "/datasets/approach2/areas/3-2_4-15.glb.gz",
+      "areaGeometry": {
+        "worldBounds": [
+          [
+            4.699356555938721,
+            52.41033172607422,
+            0.0
+          ],
+          [
+            6.055608749389648,
+            53.39308547973633,
+            0.0
+          ]
+        ],
+        "vertices": 4,
+        "triangles": 2,
+        "meshArea": 0.6071967874531765,
+        "empty": false,
+        "exactArea": 0.6071958116111307
       }
     },
     {
@@ -2328,6 +3152,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170980
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     },
     {
@@ -2367,6 +3197,12 @@
         "maximumSimplificationErrorMeters": 0.003,
         "coordinateRoundingMeters": 0.001,
         "triangles": 170980
+      },
+      "areaModel": null,
+      "areaGeometry": {
+        "meshArea": 0,
+        "exactArea": 0,
+        "empty": true
       }
     }
   ],
@@ -2445,5 +3281,6 @@
     "triangles": 230637,
     "objects": 602
   },
-  "repositoryUrl": "https://github.com/callistafch/privacy-without-isolation/tree/main/public/datasets/approach2"
+  "repositoryUrl": "https://github.com/callistafch/privacy-without-isolation/tree/main/public/datasets/approach2",
+  "playgroundPreviewsComplete": true
 }

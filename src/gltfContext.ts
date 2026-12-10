@@ -1,11 +1,20 @@
 export type Vec3 = [number, number, number];
 export type SiteContext = {model:string;samplePositions:Record<string,Vec3>;siteCamera:{target:Vec3;distance:number};source:string};
-type Accessor = {bufferView?:number;sparse?:unknown;[key:string]:unknown};
+type Accessor = {bufferView?:number;sparse?:unknown;min?:number[];max?:number[];[key:string]:unknown};
 type BufferView = {buffer:number;byteOffset?:number;byteLength:number;[key:string]:unknown};
 type Primitive = {attributes:Record<string,number>;indices?:number;material?:number;[key:string]:unknown};
 type Node = {mesh?:number;children?:number[];[key:string]:unknown};
 type Document = {asset:{version:string;generator?:string};buffers:{byteLength:number;uri?:string}[];bufferViews:BufferView[];accessors:Accessor[];materials:unknown[];meshes:{primitives:Primitive[]}[];nodes:Node[];scenes:{nodes:number[]}[];scene?:number;images?:unknown[];skins?:unknown[];animations?:unknown[];extensionsRequired?:string[]};
 export type Glb = {document:Document;binary:Uint8Array};
+export function pavilionFrame(pavilion:Glb,position:Vec3):{target:Vec3;distance:number} {
+ const bounds=pavilion.document.meshes.flatMap(mesh=>mesh.primitives.map(p=>pavilion.document.accessors[p.attributes.POSITION]));
+ if(!bounds.length||bounds.some(a=>a.min?.length!==3||a.max?.length!==3))throw Error('Pavilion framing bounds are missing');
+ const low=[0,1,2].map(i=>Math.min(...bounds.map(a=>a.min![i])));
+ const high=[0,1,2].map(i=>Math.max(...bounds.map(a=>a.max![i])));
+ const target=position.map((v,i)=>v+(low[i]+high[i])/2) as Vec3;
+ const diameter=Math.hypot(...high.map((v,i)=>v-low[i]));
+ return {target,distance:Math.max(18,diameter/2/Math.sin(17.5*Math.PI/180)*1.12)};
+}
 export function decodeGlb(bytes:ArrayBuffer):Glb {
  const view=new DataView(bytes);
  if(bytes.byteLength<28||view.getUint32(0,true)!==0x46546c67||view.getUint32(4,true)!==2||view.getUint32(8,true)!==bytes.byteLength)throw Error('Invalid 3D geometry file');

@@ -1,29 +1,30 @@
 import {createElement,useEffect,useRef,useState} from 'react';
 import '@google/model-viewer';
 import {Button} from './components/ui/button';
-import {combineGlb,fetchGlb,loadSite,type SiteContext,type Vec3} from './gltfContext';
+import {combineGlb,fetchGlb,loadSite,pavilionFrame,type SiteContext,type Vec3} from './gltfContext';
 type ViewerElement=HTMLElement&{cameraOrbit:string;cameraTarget:string;jumpCameraToGoal:()=>void};
-type Props={model:string;context:SiteContext;position:Vec3;height:number;radius:number;iteration:number};
+type Props={model:string;context:SiteContext;position:Vec3;iteration:number};
 const targetText=(p:Vec3)=>p.map(value=>value+'m').join(' ');
-export default function PavilionViewer({model,context,position,height,radius,iteration}:Props){
+export default function PavilionViewer({model,context,position,iteration}:Props){
  const viewer=useRef<ViewerElement|null>(null);
  const [source,setSource]=useState<string>();
  const [phase,setPhase]=useState<'loading'|'ready'|'failed'>('loading');
  const [retry,setRetry]=useState(0);
  const px=position[0],py=position[1],pz=position[2];
- const focus=targetText([px,py+height+1.8,pz]);
  const bearing=Math.atan2(-px,-pz)*180/Math.PI;
- const orbit=bearing+'deg 70deg '+Math.max(18,radius*5+5)+'m';
+ const [frame,setFrame]=useState({target:targetText([px,py+2,pz]),orbit:bearing+'deg 65deg 20m'});
  useEffect(()=>{
   const controller=new AbortController();let url:string|undefined;
   setPhase('loading');setSource(undefined);
   Promise.all([loadSite(context.model),fetchGlb(model,controller.signal)]).then(([site,pavilion])=>{
    if(controller.signal.aborted)return;
+   const camera=pavilionFrame(pavilion,[px,py,pz]);
+   setFrame({target:targetText(camera.target),orbit:bearing+'deg 65deg '+camera.distance+'m'});
    const bytes=combineGlb(site,pavilion,[px,py,pz]);
    url=URL.createObjectURL(new Blob([bytes],{type:'model/gltf-binary'}));setSource(url);
   }).catch(()=>{if(!controller.signal.aborted)setPhase('failed');});
   return ()=>{controller.abort();if(url)URL.revokeObjectURL(url);};
- },[model,context.model,px,py,pz,retry]);
+ },[model,context.model,px,py,pz,bearing,retry]);
  useEffect(()=>{
   const element=viewer.current;if(!element)return;
   const loaded=()=>setPhase('ready'),failed=()=>setPhase('failed');
@@ -32,10 +33,10 @@ export default function PavilionViewer({model,context,position,height,radius,ite
   return ()=>{element.removeEventListener('load',loaded);element.removeEventListener('error',failed);};
  },[source]);
  function frameSite(){if(viewer.current){viewer.current.cameraTarget=targetText(context.siteCamera.target);viewer.current.cameraOrbit='35deg 35deg '+context.siteCamera.distance+'m';viewer.current.jumpCameraToGoal();}}
- function framePavilion(){if(viewer.current){viewer.current.cameraTarget=focus;viewer.current.cameraOrbit=orbit;viewer.current.jumpCameraToGoal();}}
+ function framePavilion(){if(viewer.current){viewer.current.cameraTarget=frame.target;viewer.current.cameraOrbit=frame.orbit;viewer.current.jumpCameraToGoal();}}
  return <div className="pavilion-viewer" aria-busy={phase==='loading'}>
   {createElement('model-viewer',{ref:viewer,alt:'Rotatable pavilion and site surroundings for saved iteration '+iteration,
-   'camera-controls':true,'touch-action':'pan-y','camera-orbit':orbit,'camera-target':focus,'field-of-view':'35deg',
+   'camera-controls':true,'touch-action':'pan-y','camera-orbit':frame.orbit,'camera-target':frame.target,'field-of-view':'35deg',
    'min-camera-orbit':'auto 10deg 3m','max-camera-orbit':'auto 85deg 600m','shadow-intensity':'0',
    'interaction-prompt':'none',loading:'eager',reveal:'auto',
    style:{display:'block',width:'100%',height:'100%',background:'#f3f3ef'}})}

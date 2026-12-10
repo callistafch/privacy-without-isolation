@@ -8,6 +8,10 @@
       "source": "/datasets/approach1/:path*"
     },
     {
+      "source": "/datasets/approach2/:path*",
+      "destination": "https://raw.githubusercontent.com/callistafch/privacy-without-isolation/bb4ee45613c4f6b40b702665a50c42684c9544da/public/datasets/approach2/:path*"
+    },
+    {
       "destination": "/index.html",
       "source": "/(.*)"
     }
@@ -38,6 +42,19 @@
         }
       ],
       "source": "/datasets/approach1/areas/:path*.glb.gz"
+    },
+    {
+      "source": "/datasets/approach2/models/:path*.glb.gz",
+      "headers": [
+        {
+          "key": "Content-Encoding",
+          "value": "gzip"
+        },
+        {
+          "key": "Content-Type",
+          "value": "model/gltf-binary"
+        }
+      ]
     }
   ]
 }

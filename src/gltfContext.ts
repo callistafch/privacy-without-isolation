@@ -57,7 +57,11 @@ export function encodeGlb(glb:Glb):ArrayBuffer {
  return result;
 }
 export function selectAreaLayers(areas:Glb,visible:AreaVisibility):Glb {
- return {...areas,document:{...areas.document,scenes:areas.document.scenes.map(scene=>({...scene,nodes:scene.nodes.filter(i=>{
+ const materials=areas.document.materials.map(material=>{
+  const value=material as {pbrMetallicRoughness:{baseColorFactor:number[];[key:string]:unknown};[key:string]:unknown};
+  return {...value,alphaMode:'OPAQUE',pbrMetallicRoughness:{...value.pbrMetallicRoughness,baseColorFactor:[...value.pbrMetallicRoughness.baseColorFactor.slice(0,3),1]}};
+ });
+ return {...areas,document:{...areas.document,materials,scenes:areas.document.scenes.map(scene=>({...scene,nodes:scene.nodes.filter(i=>{
   const key=(areas.document.nodes[i].extras as {areaKey?:AreaKey}|undefined)?.areaKey;
   return key!==undefined&&visible[key];
  })}))}};

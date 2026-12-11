@@ -1,6 +1,6 @@
 import {createElement,useEffect,useRef,useState} from 'react';
 import '@google/model-viewer';
-import {loadSite,encodeGlb,type Vec3} from './gltfContext';
+import type {Vec3} from './gltfContext';
 import {Button} from './components/ui/button';
 type Camera={eye:Vec3;target:Vec3};
 type Config={model:string;main:Camera;pov1:Camera;pov2:Camera};
@@ -22,7 +22,7 @@ function View({source,camera,pov,label}:{source:string;camera:Camera;pov?:boolea
 }
 export default function Final(){
  const [config,setConfig]=useState<Config|null>(null),[source,setSource]=useState(''),[error,setError]=useState('');
- useEffect(()=>{let cancelled=false,url='';fetch('/datasets/final/index.json').then(r=>{if(!r.ok)throw Error('Final model data could not load.');return r.json();}).then(async(c:Config)=>{const model=await loadSite(c.model);if(cancelled)return;url=URL.createObjectURL(new Blob([encodeGlb(model)],{type:'model/gltf-binary'}));setConfig(c);setSource(url);}).catch(()=>{if(!cancelled)setError('The final model could not load. Please refresh to retry.');});return()=>{cancelled=true;if(url)URL.revokeObjectURL(url);};},[]);
+ useEffect(()=>{let cancelled=false,url='';const controller=new AbortController();fetch('/datasets/final/index.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Final model data could not load.');return r.json();}).then(async(c:Config)=>{const response=await fetch(c.model,{signal:controller.signal});if(!response.ok)throw Error('Final model could not download.');let bytes=await response.arrayBuffer();const magic=new Uint8Array(bytes,0,Math.min(2,bytes.byteLength));if(magic[0]===31&&magic[1]===139)bytes=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();if(bytes.byteLength<28||new DataView(bytes).getUint32(0,true)!==0x46546c67)throw Error('Invalid final model.');if(cancelled)return;url=URL.createObjectURL(new Blob([bytes],{type:'model/gltf-binary'}));setConfig(c);setSource(url);}).catch(()=>{if(!cancelled)setError('The final model could not load. Please refresh to retry.');});return()=>{cancelled=true;controller.abort();if(url)URL.revokeObjectURL(url);};},[]);
  return <article className="final-page"><blockquote>“A comfortable and safe public space is one where a mother never has to choose between her own well-being and her children’s safety, offering her the privacy and peace she needs while allowing her to remain close and connected to her children as they play and explore”</blockquote>
  {config&&source?<View source={source} camera={config.main} label="Final design — interactive 3D preview"/>:<div className="final-placeholder" role="status">{error||'Loading final 3D preview…'}</div>}
  <div className="final-bottom">{config&&source&&<><View source={source} camera={config.pov1} pov label="POV approach 1"/><View source={source} camera={config.pov2} pov label="POV approach 2"/></>}
